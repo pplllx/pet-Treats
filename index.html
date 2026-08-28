@@ -81,12 +81,19 @@
             <p class="section-intro">从日常小食到训练奖励，<br />选一份适合它的自然心意。</p>
           </div>
 
-          <div class="filter-row" aria-label="商品分类">
-            <button class="filter-button is-active" type="button" data-filter="all">全部精选 <span>08</span></button>
-            <button class="filter-button" type="button" data-filter="chicken">鸡肉风味 <span>02</span></button>
-            <button class="filter-button" type="button" data-filter="freeze-dried">纯肉冻干 <span>02</span></button>
-            <button class="filter-button" type="button" data-filter="dental">洁齿时光 <span>02</span></button>
-            <button class="filter-button" type="button" data-filter="training">训练奖励 <span>02</span></button>
+          <div class="filter-stack" aria-label="商品筛选">
+            <div class="filter-group">
+              <span class="filter-label">宠物</span>
+              <div class="filter-row" id="petFilterRow" aria-label="按宠物筛选"></div>
+            </div>
+            <div class="filter-group">
+              <span class="filter-label">食品</span>
+              <div class="filter-row" id="foodFilterRow" aria-label="按食品分类筛选"></div>
+            </div>
+          </div>
+
+          <div class="hot-products" id="hotProducts" aria-label="全站热销榜">
+            <div class="hot-heading"><span>全站热销榜</span><small>不随筛选变化</small></div>
           </div>
 
           <div class="product-grid" id="productGrid" aria-live="polite"></div>

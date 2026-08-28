@@ -6,6 +6,7 @@ const products = [
     categoryLabel: '鸡肉风味',
     price: 42,
     sales: 1286,
+    petTypes: ['cat', 'dog'],
     size: '80g',
     sellingPoint: '一整块鸡胸肉，慢慢烘出自然肉香。',
     ingredients: '100% 新鲜鸡胸肉',
@@ -21,6 +22,7 @@ const products = [
     categoryLabel: '鸡肉风味',
     price: 36,
     sales: 934,
+    petTypes: ['cat', 'dog'],
     size: '90g',
     sellingPoint: '鸡肉与南瓜的温柔搭配，软糯好入口。',
     ingredients: '鸡胸肉、南瓜、燕麦',
@@ -36,6 +38,7 @@ const products = [
     categoryLabel: '纯肉冻干',
     price: 49,
     sales: 1780,
+    petTypes: ['cat', 'dog'],
     size: '60g',
     sellingPoint: '低温冻干，保留鸡胸肉原本的鲜香。',
     ingredients: '100% 新鲜鸡胸肉',
@@ -51,6 +54,7 @@ const products = [
     categoryLabel: '纯肉冻干',
     price: 59,
     sales: 1168,
+    petTypes: ['cat', 'dog'],
     size: '45g',
     sellingPoint: '来自深海的好味道，鲜香一口就记住。',
     ingredients: '100% 新鲜三文鱼',
@@ -66,6 +70,7 @@ const products = [
     categoryLabel: '洁齿时光',
     price: 39,
     sales: 762,
+    petTypes: ['dog'],
     size: '6 支',
     sellingPoint: '自然海藻配方，边玩边享受咀嚼时光。',
     ingredients: '海藻粉、鸡肉、木薯淀粉',
@@ -81,6 +86,7 @@ const products = [
     categoryLabel: '洁齿时光',
     price: 45,
     sales: 688,
+    petTypes: ['dog'],
     size: '4 枚',
     sellingPoint: '燕麦与椰蓉的温和配方，给牙齿刚刚好的陪伴。',
     ingredients: '燕麦、椰蓉、鸡肉、木薯淀粉',
@@ -96,6 +102,7 @@ const products = [
     categoryLabel: '训练奖励',
     price: 29,
     sales: 2146,
+    petTypes: ['cat', 'dog'],
     size: '100g',
     sellingPoint: '一口大小，训练时刻的轻盈小奖励。',
     ingredients: '鸡胸肉、马铃薯淀粉',
@@ -111,6 +118,7 @@ const products = [
     categoryLabel: '训练奖励',
     price: 32,
     sales: 1005,
+    petTypes: ['cat', 'dog'],
     size: '90g',
     sellingPoint: '奶酪的醇厚遇上南瓜的清甜，值得每一次做得好。',
     ingredients: '南瓜、奶酪、鸡肉、燕麦',
@@ -122,6 +130,7 @@ const products = [
 ];
 
 const state = {
+  activePetType: 'all',
   activeCategory: 'all',
   cart: {},
   selectedProductId: null,
@@ -154,9 +163,32 @@ const authState = {
 };
 
 const productById = Object.fromEntries(products.map((product) => [product.id, product]));
+const petTypeOptions = [
+  { id: 'all', label: '全部宠物' },
+  { id: 'cat', label: '猫猫' },
+  { id: 'dog', label: '狗狗' }
+];
 const money = (value) => `¥${value.toLocaleString('zh-CN')}`;
 const getCartCount = (cart) => Object.values(cart).reduce((count, quantity) => count + quantity, 0);
 const getCartTotal = (cart) => Object.entries(cart).reduce((total, [productId, quantity]) => total + (productById[productId]?.price || 0) * quantity, 0);
+
+function filterProducts(items, petType = 'all', category = 'all') {
+  return (Array.isArray(items) ? items : []).filter((product) => {
+    const matchesPet = petType === 'all' || product.petTypes?.includes(petType);
+    const matchesCategory = category === 'all' || product.category === category;
+    return matchesPet && matchesCategory;
+  });
+}
+
+function getAvailableCategories(items, petType = 'all') {
+  return [...new Set(filterProducts(items, petType, 'all').map((product) => product.category))];
+}
+
+function getTopSellingProducts(items, limit = 3) {
+  return [...(Array.isArray(items) ? items : [])]
+    .sort((first, second) => second.sales - first.sales)
+    .slice(0, limit);
+}
 
 function changeCartQuantity(cart, productId, delta) {
   const nextCart = { ...cart };
@@ -592,9 +624,9 @@ function renderAccountSummary() {
 
 function renderProducts() {
   const grid = byId('productGrid');
-  const visibleProducts = state.activeCategory === 'all'
-    ? products
-    : products.filter((product) => product.category === state.activeCategory);
+  renderPetFilters();
+  renderFoodFilters();
+  const visibleProducts = filterProducts(products, state.activePetType, state.activeCategory);
 
   if (!visibleProducts.length) {
     grid.innerHTML = '<p class="empty-products">这个分类暂时没有商品，换个分类看看吧。</p>';
@@ -615,6 +647,51 @@ function renderProducts() {
         <div class="product-bottom"><strong class="product-price">${money(product.price)}</strong><button class="product-add" type="button" data-add="${product.id}" aria-label="将 ${escapeHtml(product.name)} 加入购物袋">+</button></div>
       </div>
     </article>
+  `).join('');
+}
+
+function renderPetFilters() {
+  const row = byId('petFilterRow');
+  if (!row) return;
+
+  row.innerHTML = petTypeOptions.map((option) => {
+    const count = filterProducts(products, option.id, 'all').length;
+    return `<button class="filter-button" type="button" data-pet-filter="${option.id}" aria-pressed="${state.activePetType === option.id}">${option.label} <span>${String(count).padStart(2, '0')}</span></button>`;
+  }).join('');
+  row.querySelector(`[data-pet-filter="${state.activePetType}"]`)?.classList.add('is-active');
+}
+
+function renderFoodFilters() {
+  const row = byId('foodFilterRow');
+  if (!row) return;
+
+  const availableCategories = getAvailableCategories(products, state.activePetType);
+  const allProducts = filterProducts(products, state.activePetType, 'all');
+  const categoryLabels = Object.fromEntries(products.map((product) => [product.category, product.categoryLabel]));
+  const options = [{ id: 'all', label: '全部食品', count: allProducts.length }, ...availableCategories.map((category) => ({
+    id: category,
+    label: categoryLabels[category],
+    count: filterProducts(products, state.activePetType, category).length
+  }))];
+
+  if (!options.some((option) => option.id === state.activeCategory)) {
+    state.activeCategory = 'all';
+  }
+
+  row.innerHTML = options.map((option) => `<button class="filter-button" type="button" data-filter="${option.id}" aria-pressed="${state.activeCategory === option.id}">${escapeHtml(option.label)} <span>${String(option.count).padStart(2, '0')}</span></button>`).join('');
+  row.querySelector(`[data-filter="${state.activeCategory}"]`)?.classList.add('is-active');
+}
+
+function renderHotProducts() {
+  const container = byId('hotProducts');
+  if (!container) return;
+
+  container.innerHTML = getTopSellingProducts(products, 3).map((product, index) => `
+    <button class="hot-product" type="button" data-product="${product.id}" aria-label="查看热销第 ${index + 1} 名 ${escapeHtml(product.name)} 详情">
+      <span class="hot-rank">0${index + 1}</span>
+      <span class="hot-product-copy"><strong>${escapeHtml(product.name)}</strong><small>${escapeHtml(product.categoryLabel)} · 月销 ${product.sales.toLocaleString('zh-CN')}</small></span>
+      <span class="hot-arrow" aria-hidden="true">↗</span>
+    </button>
   `).join('');
 }
 
@@ -1282,10 +1359,18 @@ function checkout() {
 }
 
 function setCategory(category) {
+  if (!getAvailableCategories(products, state.activePetType).includes(category) && category !== 'all') {
+    return;
+  }
+
   state.activeCategory = category;
-  document.querySelectorAll('[data-filter]').forEach((button) => {
-    button.classList.toggle('is-active', button.dataset.filter === category);
-  });
+  renderProducts();
+}
+
+function setPetType(petType) {
+  if (!petTypeOptions.some((option) => option.id === petType)) return;
+  state.activePetType = petType;
+  state.activeCategory = 'all';
   renderProducts();
 }
 
@@ -1423,6 +1508,12 @@ function handleClick(event) {
     return;
   }
 
+  const petFilterButton = event.target.closest('[data-pet-filter]');
+  if (petFilterButton) {
+    setPetType(petFilterButton.dataset.petFilter);
+    return;
+  }
+
   const productButton = event.target.closest('[data-product]');
   if (productButton) {
     openProductModal(productButton.dataset.product);
@@ -1509,6 +1600,7 @@ function handleSubmit(event) {
 
 function init() {
   renderProducts();
+  renderHotProducts();
   renderCart();
   syncCurrentUserFromStorage();
   renderAccountSummary();
@@ -1532,6 +1624,9 @@ if (typeof document !== 'undefined') {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = {
     products,
+    filterProducts,
+    getAvailableCategories,
+    getTopSellingProducts,
     getCartCount,
     getCartTotal,
     changeCartQuantity,

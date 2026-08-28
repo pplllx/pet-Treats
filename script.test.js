@@ -3,6 +3,9 @@ const assert = require('node:assert/strict');
 
 const {
   products,
+  filterProducts,
+  getAvailableCategories,
+  getTopSellingProducts,
   getCartCount,
   getCartTotal,
   changeCartQuantity,
@@ -39,6 +42,34 @@ test('商品数据包含 8 个商品且覆盖四个分类', () => {
 
 test('每个商品都包含非负销量', () => {
   assert.ok(products.every((product) => Number.isFinite(product.sales) && product.sales >= 0));
+});
+
+test('商品数据包含宠物类型且犬猫通用商品在两类宠物下可见', () => {
+  assert.ok(products.every((product) => Array.isArray(product.petTypes)));
+  assert.equal(filterProducts(products, 'all', 'all').length, 8);
+  assert.equal(filterProducts(products, 'cat', 'all').length, 6);
+  assert.equal(filterProducts(products, 'dog', 'all').length, 8);
+  assert.ok(filterProducts(products, 'cat', 'all').every((product) => product.petTypes.includes('cat')));
+  assert.ok(filterProducts(products, 'dog', 'all').every((product) => product.petTypes.includes('dog')));
+  assert.ok(filterProducts(products, 'cat', 'all').every((product) => product.category !== 'dental'));
+});
+
+test('食品分类只返回当前宠物可用的分类并按切换重置为全部', () => {
+  assert.deepEqual(getAvailableCategories(products, 'cat'), ['chicken', 'freeze-dried', 'training']);
+  assert.deepEqual(getAvailableCategories(products, 'dog'), ['chicken', 'freeze-dried', 'dental', 'training']);
+  assert.deepEqual(getAvailableCategories(products, 'all'), ['chicken', 'freeze-dried', 'dental', 'training']);
+  assert.equal(filterProducts(products, 'cat', 'dental').length, 0);
+});
+
+test('热销榜始终按全站销量排序，不受宠物筛选影响', () => {
+  assert.deepEqual(
+    getTopSellingProducts(products, 3).map((product) => product.id),
+    ['training-chicken-bites', 'freeze-dried-chicken', 'chicken-breast']
+  );
+  assert.deepEqual(
+    getTopSellingProducts(filterProducts(products, 'cat', 'all'), 3).map((product) => product.id),
+    ['training-chicken-bites', 'freeze-dried-chicken', 'chicken-breast']
+  );
 });
 
 test('购物车数量和总价按商品单价重新计算', () => {
