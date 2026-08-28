@@ -10,6 +10,7 @@ const {
   registerAccount,
   authenticateAccount,
   createAddress,
+  validateAddressInput,
   saveAddress,
   deleteAddress,
   getDefaultAddress,
@@ -67,4 +68,20 @@ test('游客或无地址时禁止结算，有默认地址时允许结算', () =>
   assert.equal(canCheckout({ isGuest: true, cartCount: 1, addresses: [address] }).allowed, false);
   assert.equal(canCheckout({ isGuest: false, cartCount: 1, addresses: [] }).allowed, false);
   assert.equal(canCheckout({ isGuest: false, cartCount: 1, addresses: [address] }).allowed, true);
+});
+
+test('地址手机号校验拒绝格式错误的号码', () => {
+  const saved = createAddress({ recipient: '林一', phone: '13800138000', region: '上海市 上海市 徐汇区', detail: '漕溪北路 1 号', isDefault: true });
+  const next = { recipient: '林二', phone: '123456', region: '上海市 上海市 静安区', detail: '南京西路 2 号', isDefault: false };
+  assert.equal(validateAddressInput(next).valid, false);
+  assert.equal(saveAddress([saved], next).length, 1);
+  assert.equal(saveAddress([saved], next)[0].phone, '13800138000');
+});
+
+test('saveAddress 会把多个默认地址收敛为一个', () => {
+  const first = createAddress({ recipient: '林一', phone: '13800138000', region: '上海市 上海市 徐汇区', detail: '漕溪北路 1 号', isDefault: true });
+  const second = createAddress({ recipient: '林二', phone: '13900139000', region: '上海市 上海市 静安区', detail: '南京西路 2 号', isDefault: true });
+  const saved = saveAddress([first, second], { recipient: '林三', phone: '13700137000', region: '上海市 上海市 黄浦区', detail: '人民大道 3 号', isDefault: false });
+  assert.equal(saved.filter((address) => address.isDefault).length, 1);
+  assert.equal(getDefaultAddress(saved).id, first.id);
 });

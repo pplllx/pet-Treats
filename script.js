@@ -177,6 +177,26 @@ function createUniqueId() {
   return `address_${Date.now()}_${Math.random().toString(16).slice(2)}`;
 }
 
+function sanitizeAddressRecord(address) {
+  return {
+    ...address,
+    recipient: normalizeText(address?.recipient),
+    phone: normalizeText(address?.phone),
+    region: normalizeText(address?.region),
+    detail: normalizeText(address?.detail),
+    isDefault: Boolean(address?.isDefault)
+  };
+}
+
+function normalizeAddressDefaults(addresses, preferredDefaultId = null) {
+  const targetDefaultId = preferredDefaultId ?? addresses.find((address) => address.isDefault)?.id ?? null;
+
+  return addresses.map((address) => ({
+    ...address,
+    isDefault: address.id === targetDefaultId
+  }));
+}
+
 function validateCredentials(username, password, confirmation) {
   const normalizedUsername = normalizeText(username);
   const normalizedPassword = String(password ?? '');
@@ -196,6 +216,35 @@ function validateCredentials(username, password, confirmation) {
 
   if (normalizedConfirmation !== undefined && normalizedPassword !== normalizedConfirmation) {
     return { valid: false, message: '两次输入的密码不一致' };
+  }
+
+  return { valid: true, message: '' };
+}
+
+function validateAddressInput(addressInput) {
+  const recipient = normalizeText(addressInput?.recipient);
+  const phone = normalizeText(addressInput?.phone);
+  const region = normalizeText(addressInput?.region);
+  const detail = normalizeText(addressInput?.detail);
+
+  if (!recipient) {
+    return { valid: false, message: '收货人不能为空' };
+  }
+
+  if (!phone) {
+    return { valid: false, message: '手机号不能为空' };
+  }
+
+  if (!/^1[3-9]\d{9}$/.test(phone)) {
+    return { valid: false, message: '手机号格式不正确' };
+  }
+
+  if (!region) {
+    return { valid: false, message: '地区不能为空' };
+  }
+
+  if (!detail) {
+    return { valid: false, message: '详细地址不能为空' };
   }
 
   return { valid: true, message: '' };
@@ -241,44 +290,38 @@ function createAddress(addressInput) {
 }
 
 function saveAddress(addresses, addressInput, editingId) {
-  const existingAddress = editingId ? addresses.find((address) => address.id === editingId) : null;
-  const normalizedAddress = createAddress(addressInput);
-  const normalizedId = editingId || addressInput?.id || normalizedAddress.id;
-  const nextIsDefault = editingId ? Boolean(addressInput?.isDefault) || Boolean(existingAddress?.isDefault) : Boolean(addressInput?.isDefault);
-  const nextAddress = { ...normalizedAddress, id: normalizedId, isDefault: nextIsDefault };
+  const sanitizedAddresses = normalizeAddressDefaults(addresses.map(sanitizeAddressRecord));
+  const existingAddress = editingId ? sanitizedAddresses.find((address) => address.id === editingId) : null;
+  const validation = validateAddressInput(addressInput);
 
-  if (!editingId) {
-    if (!nextAddress.isDefault) {
-      return [...addresses, nextAddress];
-    }
-
-    return addresses.map((address) => ({ ...address, isDefault: false })).concat(nextAddress);
+  if (!validation.valid) {
+    return sanitizedAddresses;
   }
 
-  const nextAddresses = addresses.map((address) => {
-    if (address.id === editingId) {
-      return nextAddress;
-    }
+  const normalizedAddress = createAddress(addressInput);
+  const normalizedId = editingId || addressInput?.id || normalizedAddress.id;
+  const nextAddress = {
+    ...normalizedAddress,
+    id: normalizedId,
+    isDefault: editingId ? Boolean(addressInput?.isDefault) || Boolean(existingAddress?.isDefault) : Boolean(addressInput?.isDefault)
+  };
+  const nextAddresses = editingId
+    ? sanitizedAddresses.map((address) => (address.id === editingId ? nextAddress : { ...address }))
+    : [...sanitizedAddresses, nextAddress];
+  const preferredDefaultId = nextAddress.isDefault ? nextAddress.id : nextAddresses.find((address) => address.isDefault)?.id ?? null;
 
-    if (nextAddress.isDefault) {
-      return { ...address, isDefault: false };
-    }
-
-    return { ...address };
-  });
-
-  return nextAddresses;
+  return normalizeAddressDefaults(nextAddresses, preferredDefaultId);
 }
 
 function deleteAddress(addresses, addressId) {
-  const removedAddress = addresses.find((address) => address.id === addressId);
-  const remainingAddresses = addresses.filter((address) => address.id !== addressId).map((address) => ({ ...address }));
+  const sanitizedAddresses = normalizeAddressDefaults(addresses.map(sanitizeAddressRecord));
+  const removedAddress = sanitizedAddresses.find((address) => address.id === addressId);
+  const remainingAddresses = sanitizedAddresses.filter((address) => address.id !== addressId);
+  const preferredDefaultId = removedAddress?.isDefault && remainingAddresses.length > 0
+    ? remainingAddresses[0].id
+    : remainingAddresses.find((address) => address.isDefault)?.id ?? null;
 
-  if (removedAddress?.isDefault && remainingAddresses.length > 0) {
-    return remainingAddresses.map((address, index) => ({ ...address, isDefault: index === 0 }));
-  }
-
-  return remainingAddresses;
+  return normalizeAddressDefaults(remainingAddresses, preferredDefaultId);
 }
 
 function getDefaultAddress(addresses) {
@@ -627,6 +670,7 @@ if (typeof module !== 'undefined' && module.exports) {
     getCartTotal,
     changeCartQuantity,
     validateCredentials,
+    validateAddressInput,
     registerAccount,
     authenticateAccount,
     createAddress,
