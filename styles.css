@@ -211,6 +211,7 @@ h2 { margin-bottom: 0; font-size: clamp(31px, 3.5vw, 50px); line-height: 1.25; }
 .field input::placeholder { color: #97a39c; }
 .field input:hover { border-color: rgba(30, 41, 36, .22); }
 .field input:focus { outline: 0; border-color: rgba(165, 83, 91, .55); box-shadow: 0 0 0 4px rgba(165, 83, 91, .12); background: #fff; }
+.field input:focus-visible { outline: 2px solid var(--berry); outline-offset: 3px; }
 .field-error, #authMessage, #addressMessage { min-height: 20px; margin: 0; color: var(--berry); font-size: 11px; line-height: 1.6; }
 .auth-modal #authMessage, .account-modal #addressMessage { padding: 0 2px 2px; }
 .modal-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; padding-top: 4px; }
