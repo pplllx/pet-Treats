@@ -7,6 +7,7 @@ const {
   getCartTotal,
   changeCartQuantity,
   canDismissAuthModal,
+  getCheckoutGate,
   parseStoredAccounts,
   mergeAccountRecord,
   validateCredentials,
@@ -71,6 +72,31 @@ test('游客或无地址时禁止结算，有默认地址时允许结算', () =>
   assert.equal(canCheckout({ isGuest: true, cartCount: 1, addresses: [address] }).allowed, false);
   assert.equal(canCheckout({ isGuest: false, cartCount: 1, addresses: [] }).allowed, false);
   assert.equal(canCheckout({ isGuest: false, cartCount: 1, addresses: [address] }).allowed, true);
+});
+
+test('checkout 门禁会先关闭购物袋并保留正确的恢复意图', () => {
+  const address = createAddress({ recipient: '林一', phone: '13800138000', region: '上海市 上海市 徐汇区', detail: '漕溪北路 1 号', isDefault: true });
+  const guestGate = getCheckoutGate({
+    currentUser: null,
+    isGuest: false,
+    cartCount: 1,
+    addresses: [address],
+    cartOpen: true
+  });
+  const addressGate = getCheckoutGate({
+    currentUser: { username: 'moss' },
+    isGuest: false,
+    cartCount: 1,
+    addresses: [],
+    cartOpen: true
+  });
+
+  assert.equal(guestGate.action, 'auth');
+  assert.equal(guestGate.closeCartBeforeGate, true);
+  assert.equal(guestGate.reopenCartAfterGate, true);
+  assert.equal(addressGate.action, 'account');
+  assert.equal(addressGate.closeCartBeforeGate, true);
+  assert.equal(addressGate.reopenCartAfterGate, false);
 });
 
 test('地址手机号校验拒绝格式错误的号码', () => {

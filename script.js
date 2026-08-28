@@ -359,6 +359,29 @@ function canCheckout({ isGuest, cartCount, addresses }) {
   return { allowed: true, reason: null };
 }
 
+function getCheckoutGate({ currentUser, isGuest, cartCount, addresses, cartOpen }) {
+  if (cartCount <= 0) {
+    return { action: 'none', reason: '购物袋为空', closeCartBeforeGate: false, reopenCartAfterGate: false };
+  }
+
+  if (!currentUser || isGuest) {
+    return { action: 'auth', reason: '登录后才能购买', closeCartBeforeGate: Boolean(cartOpen), reopenCartAfterGate: true };
+  }
+
+  const checkoutState = canCheckout({ isGuest, cartCount, addresses });
+
+  if (!checkoutState.allowed) {
+    return {
+      action: 'account',
+      reason: checkoutState.reason,
+      closeCartBeforeGate: Boolean(cartOpen),
+      reopenCartAfterGate: false
+    };
+  }
+
+  return { action: 'checkout', reason: null, closeCartBeforeGate: false, reopenCartAfterGate: false };
+}
+
 function canDismissAuthModal(reason, force = false) {
   return force || reason !== 'entry';
 }
@@ -1047,24 +1070,28 @@ function closeSuccessModal() {
 }
 
 function checkout() {
-  const cartCount = getCartCount(state.cart);
+  const checkoutGate = getCheckoutGate({
+    currentUser: authState.currentUser,
+    isGuest: authState.guest,
+    cartCount: getCartCount(state.cart),
+    addresses: getCurrentUserAddresses(),
+    cartOpen: state.cartOpen
+  });
 
-  if (cartCount === 0) return;
+  if (checkoutGate.action === 'none') return;
 
-  if (!authState.currentUser || authState.guest) {
+  if (checkoutGate.closeCartBeforeGate) {
+    closeCart({ restore: false });
+  }
+
+  if (checkoutGate.action === 'auth') {
     openAuthModal('checkout', byId('checkoutButton'));
     return;
   }
 
-  const checkoutState = canCheckout({
-    isGuest: authState.guest,
-    cartCount,
-    addresses: getCurrentUserAddresses()
-  });
-
-  if (!checkoutState.allowed) {
+  if (checkoutGate.action === 'account') {
     openAccountModal('checkout', byId('checkoutButton'));
-    setAddressMessage(checkoutState.reason);
+    setAddressMessage(checkoutGate.reason);
     return;
   }
 
@@ -1315,6 +1342,7 @@ if (typeof module !== 'undefined' && module.exports) {
     getCartTotal,
     changeCartQuantity,
     canDismissAuthModal,
+    getCheckoutGate,
     parseStoredAccounts,
     mergeAccountRecord,
     validateCredentials,
