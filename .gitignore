@@ -20,6 +20,7 @@ playwright-report/
 *.log
 *.tmp
 tmp/
+.worktrees/
 
 # Local editor settings
 .idea/
