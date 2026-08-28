@@ -135,6 +135,7 @@ const state = {
 
 const ACCOUNTS_STORAGE_KEY = 'mossPawAccounts';
 const CURRENT_USER_STORAGE_KEY = 'mossPawCurrentUser';
+const STORAGE_ERROR_MESSAGE = '本地数据保存失败';
 const authState = {
   currentUser: null,
   guest: false,
@@ -142,6 +143,10 @@ const authState = {
   authReason: null,
   accountOpen: false,
   editingAddressId: null,
+  checkoutGate: {
+    reopenCartAfterGate: false,
+    focusTarget: null
+  },
   focusReturn: {
     auth: null,
     account: null
@@ -375,15 +380,48 @@ function getCheckoutGate({ currentUser, isGuest, cartCount, addresses, cartOpen 
       action: 'account',
       reason: checkoutState.reason,
       closeCartBeforeGate: Boolean(cartOpen),
-      reopenCartAfterGate: false
+      reopenCartAfterGate: true
     };
   }
 
   return { action: 'checkout', reason: null, closeCartBeforeGate: false, reopenCartAfterGate: false };
 }
 
+function getGateDismissalIntent({ reason, reopenCartAfterGate, cartCount }) {
+  const reopenCart = reason === 'checkout' && Boolean(reopenCartAfterGate) && cartCount > 0;
+  return {
+    reopenCart,
+    restoreModalTrigger: !reopenCart
+  };
+}
+
+function getPostAuthAction({ reason, checkoutAllowed }) {
+  if (reason === 'account') return 'account';
+  if (reason === 'checkout') return checkoutAllowed ? 'reopen-cart' : 'account';
+  return 'none';
+}
+
+function selectFocusReturnTarget(candidates, isVisible = () => true) {
+  return (Array.isArray(candidates) ? candidates : []).find((candidate) => (
+    candidate
+      && candidate.isConnected !== false
+      && !candidate.disabled
+      && !candidate.hidden
+      && !candidate.inert
+      && isVisible(candidate)
+  )) || null;
+}
+
 function canDismissAuthModal(reason, force = false) {
   return force || reason !== 'entry';
+}
+
+function getAuthDismissalState(reason) {
+  const dismissible = reason !== 'entry';
+  return {
+    showCloseButton: dismissible,
+    closeOnBackdrop: dismissible
+  };
 }
 
 function normalizeAccountRecord(account) {
@@ -449,16 +487,46 @@ function getStorage() {
   }
 }
 
+function safeStorageGet(storage, key) {
+  try {
+    return { ok: true, value: storage.getItem(key) };
+  } catch {
+    return { ok: false, value: null };
+  }
+}
+
+function safeStorageSet(storage, key, value) {
+  try {
+    storage.setItem(key, value);
+    return { ok: true };
+  } catch {
+    return { ok: false };
+  }
+}
+
+function safeStorageRemove(storage, key) {
+  try {
+    storage.removeItem(key);
+    return { ok: true };
+  } catch {
+    return { ok: false };
+  }
+}
+
 function readAccounts() {
   const storage = getStorage();
-  return parseStoredAccounts(storage?.getItem(ACCOUNTS_STORAGE_KEY) ?? '');
+  const result = safeStorageGet(storage, ACCOUNTS_STORAGE_KEY);
+  return {
+    ok: result.ok,
+    accounts: parseStoredAccounts(result.value ?? '')
+  };
 }
 
 function writeAccounts(accounts) {
   const storage = getStorage();
 
   if (!storage) {
-    return;
+    return { ok: false };
   }
 
   const normalizedAccounts = (Array.isArray(accounts) ? accounts : [])
@@ -466,29 +534,32 @@ function writeAccounts(accounts) {
     .map(normalizeAccountRecord)
     .filter((account) => account.username);
 
-  storage.setItem(ACCOUNTS_STORAGE_KEY, JSON.stringify(normalizedAccounts));
+  return safeStorageSet(storage, ACCOUNTS_STORAGE_KEY, JSON.stringify(normalizedAccounts));
 }
 
 function readCurrentUser() {
   const storage = getStorage();
-  return normalizeText(storage?.getItem(CURRENT_USER_STORAGE_KEY) ?? '') || null;
+  const result = safeStorageGet(storage, CURRENT_USER_STORAGE_KEY);
+  return {
+    ok: result.ok,
+    username: normalizeText(result.value ?? '') || null
+  };
 }
 
 function persistCurrentUser(username) {
   const storage = getStorage();
 
   if (!storage) {
-    return;
+    return { ok: false };
   }
 
   const normalizedUsername = normalizeText(username);
 
   if (!normalizedUsername) {
-    storage.removeItem(CURRENT_USER_STORAGE_KEY);
-    return;
+    return safeStorageRemove(storage, CURRENT_USER_STORAGE_KEY);
   }
 
-  storage.setItem(CURRENT_USER_STORAGE_KEY, normalizedUsername);
+  return safeStorageSet(storage, CURRENT_USER_STORAGE_KEY, normalizedUsername);
 }
 
 function getCurrentUserAddresses() {
@@ -631,11 +702,27 @@ function updateAccountTriggerState(isOpen) {
   byId('accountTrigger').setAttribute('aria-expanded', String(isOpen));
 }
 
+function isVisibleFocusTarget(element) {
+  return typeof element.focus === 'function'
+    && element.getClientRects().length > 0
+    && !element.closest('[inert]');
+}
+
+function getPreferredCartFocusTarget(preferredTarget = null) {
+  return selectFocusReturnTarget([
+    preferredTarget,
+    state.focusReturn.cart,
+    ...document.querySelectorAll('[data-open-cart]'),
+    byId('accountTrigger'),
+    document.querySelector('.brand')
+  ], isVisibleFocusTarget);
+}
+
 function restoreFocus(surface) {
   const collection = state.focusReturn[surface] !== undefined ? state.focusReturn : authState.focusReturn;
   const element = collection[surface];
   collection[surface] = null;
-  if (element && element.isConnected && !element.hasAttribute('disabled')) element.focus();
+  selectFocusReturnTarget([element], isVisibleFocusTarget)?.focus();
 }
 
 function setCurrentUser(account) {
@@ -647,16 +734,20 @@ function setCurrentUser(account) {
 }
 
 function syncCurrentUserFromStorage() {
-  const username = readCurrentUser();
+  const currentUserResult = readCurrentUser();
+  const username = currentUserResult.username;
 
-  if (!username) {
+  if (!currentUserResult.ok || !username) {
     setCurrentUser(null);
     return;
   }
 
-  const currentAccount = readAccounts().find((account) => account.username === username) || null;
+  const accountsResult = readAccounts();
+  const currentAccount = accountsResult.ok
+    ? accountsResult.accounts.find((account) => account.username === username) || null
+    : null;
 
-  if (!currentAccount) {
+  if (accountsResult.ok && !currentAccount) {
     persistCurrentUser(null);
   }
 
@@ -739,8 +830,19 @@ function renderAccountCenter() {
 
 function openAuthModal(reason = 'entry', trigger = document.activeElement) {
   const modal = byId('authModal');
+  const dismissalState = getAuthDismissalState(reason);
+  const closeButton = modal.querySelector('button[data-close-auth]');
+  const backdrop = modal.querySelector('.modal-backdrop');
   authState.focusReturn.auth = trigger;
   authState.authReason = reason;
+
+  closeButton.hidden = !dismissalState.showCloseButton;
+  closeButton.disabled = !dismissalState.showCloseButton;
+  if (dismissalState.closeOnBackdrop) {
+    backdrop.setAttribute('data-close-auth', '');
+  } else {
+    backdrop.removeAttribute('data-close-auth');
+  }
 
   if (!modal.classList.contains('is-visible')) {
     resetAuthForm();
@@ -762,7 +864,8 @@ function openAuthModal(reason = 'entry', trigger = document.activeElement) {
 }
 
 function closeAuthModal({ restore = true, clearReason = true, force = false } = {}) {
-  if (!canDismissAuthModal(authState.authReason, force)) {
+  const reason = authState.authReason;
+  if (!canDismissAuthModal(reason, force)) {
     return false;
   }
 
@@ -777,7 +880,7 @@ function closeAuthModal({ restore = true, clearReason = true, force = false } = 
   }
 
   if (restore) {
-    restoreFocus('auth');
+    restoreAfterGateOrFocus('auth', reason);
   }
 
   return true;
@@ -810,6 +913,7 @@ function openAccountModal(reason = 'account', trigger = document.activeElement) 
 }
 
 function closeAccountModal({ restore = true, clearReason = true } = {}) {
+  const reason = authState.authReason;
   const modal = byId('accountModal');
   authState.accountOpen = false;
   authState.editingAddressId = null;
@@ -826,16 +930,30 @@ function closeAccountModal({ restore = true, clearReason = true } = {}) {
   }
 
   if (restore) {
-    restoreFocus('account');
+    restoreAfterGateOrFocus('account', reason);
   }
 }
 
 function updateCurrentAccount(nextAccount) {
-  const nextAccounts = mergeAccountRecord(readAccounts(), nextAccount);
-  writeAccounts(nextAccounts);
+  const accountsResult = readAccounts();
+  if (!accountsResult.ok) {
+    return { ok: false, account: authState.currentUser };
+  }
+
+  const nextAccounts = mergeAccountRecord(accountsResult.accounts, nextAccount);
+  const writeResult = writeAccounts(nextAccounts);
+  if (!writeResult.ok) {
+    return { ok: false, account: authState.currentUser };
+  }
+
   const persistedAccount = nextAccounts.find((account) => account.username === nextAccount.username) || nextAccount;
   setCurrentUser(persistedAccount);
-  return persistedAccount;
+  return { ok: true, account: persistedAccount };
+}
+
+function findAddressCardById(cards, addressId) {
+  if (!addressId) return null;
+  return [...cards].find((card) => card?.dataset?.addressCardId === addressId) || null;
 }
 
 function focusAddressCard(addressId) {
@@ -844,7 +962,7 @@ function focusAddressCard(addressId) {
   }
 
   window.requestAnimationFrame(() => {
-    const card = document.querySelector(`[data-address-card-id="${addressId}"]`);
+    const card = findAddressCardById(document.querySelectorAll('[data-address-card-id]'), addressId);
     if (card) {
       card.focus();
       return;
@@ -891,10 +1009,15 @@ function handleAddressSubmit(event) {
   }
 
   const nextAddresses = saveAddress(getCurrentUserAddresses(), addressInput, authState.editingAddressId);
-  updateCurrentAccount({
+  const updateResult = updateCurrentAccount({
     ...authState.currentUser,
     addresses: nextAddresses
   });
+  if (!updateResult.ok) {
+    setAddressMessage(STORAGE_ERROR_MESSAGE);
+    return;
+  }
+
   resetAddressForm();
   renderAccountCenter();
   setAddressMessage('地址已保存');
@@ -916,12 +1039,19 @@ function resumePostAuthFlow() {
       cartCount: getCartCount(state.cart),
       addresses: getCurrentUserAddresses()
     });
+    const postAuthAction = getPostAuthAction({
+      reason,
+      checkoutAllowed: checkoutState.allowed
+    });
 
-    if (!checkoutState.allowed && checkoutState.reason) {
-      openAccountModal('checkout', byId('checkoutButton'));
+    if (postAuthAction === 'account') {
+      openAccountModal('checkout', authState.checkoutGate.focusTarget);
       setAddressMessage(checkoutState.reason);
-    } else if (!state.cartOpen) {
-      openCart(byId('checkoutButton'));
+      return;
+    }
+
+    if (postAuthAction === 'reopen-cart') {
+      restoreAfterGateOrFocus('auth', reason);
     }
   }
 
@@ -930,10 +1060,17 @@ function resumePostAuthFlow() {
 
 function handleAuthSubmit(event) {
   event.preventDefault();
-  const accounts = readAccounts();
+  const accountsResult = readAccounts();
   const username = byId('authUsername').value;
   const password = byId('authPassword').value;
   const confirmation = byId('authConfirmation').value;
+
+  if (!accountsResult.ok) {
+    setAuthMessage(STORAGE_ERROR_MESSAGE);
+    return;
+  }
+
+  const accounts = accountsResult.accounts;
 
   if (authState.authMode === 'register') {
     const result = registerAccount(accounts, username, password, confirmation);
@@ -943,8 +1080,15 @@ function handleAuthSubmit(event) {
       return;
     }
 
-    writeAccounts(result.accounts);
-    persistCurrentUser(result.account.username);
+    const accountsWrite = writeAccounts(result.accounts);
+    const currentUserWrite = accountsWrite.ok
+      ? persistCurrentUser(result.account.username)
+      : { ok: false };
+    if (!accountsWrite.ok || !currentUserWrite.ok) {
+      setAuthMessage(STORAGE_ERROR_MESSAGE);
+      return;
+    }
+
     setCurrentUser(result.account);
     resumePostAuthFlow();
     return;
@@ -959,7 +1103,11 @@ function handleAuthSubmit(event) {
     return;
   }
 
-  persistCurrentUser(account.username);
+  if (!persistCurrentUser(account.username).ok) {
+    setAuthMessage(STORAGE_ERROR_MESSAGE);
+    return;
+  }
+
   setCurrentUser(account);
   resumePostAuthFlow();
 }
@@ -988,6 +1136,29 @@ function closeCart({ restore = true } = {}) {
   syncBodyLock();
   if (restore) {
     restoreFocus('cart');
+  }
+}
+
+function restoreAfterGateOrFocus(surface, reason) {
+  const intent = getGateDismissalIntent({
+    reason,
+    reopenCartAfterGate: authState.checkoutGate.reopenCartAfterGate,
+    cartCount: getCartCount(state.cart)
+  });
+  const focusTarget = authState.checkoutGate.focusTarget;
+
+  if (reason === 'checkout') {
+    authState.checkoutGate.reopenCartAfterGate = false;
+    authState.checkoutGate.focusTarget = null;
+  }
+
+  if (intent.reopenCart) {
+    openCart(getPreferredCartFocusTarget(focusTarget));
+    return;
+  }
+
+  if (intent.restoreModalTrigger) {
+    restoreFocus(surface);
   }
 }
 
@@ -1080,26 +1251,34 @@ function checkout() {
 
   if (checkoutGate.action === 'none') return;
 
+  const cartFocusTarget = getPreferredCartFocusTarget(state.focusReturn.cart);
+
+  if (checkoutGate.action === 'auth' || checkoutGate.action === 'account') {
+    authState.checkoutGate.reopenCartAfterGate = checkoutGate.reopenCartAfterGate;
+    authState.checkoutGate.focusTarget = cartFocusTarget;
+  }
+
   if (checkoutGate.closeCartBeforeGate) {
     closeCart({ restore: false });
   }
 
   if (checkoutGate.action === 'auth') {
-    openAuthModal('checkout', byId('checkoutButton'));
+    openAuthModal('checkout', cartFocusTarget);
     return;
   }
 
   if (checkoutGate.action === 'account') {
-    openAccountModal('checkout', byId('checkoutButton'));
+    openAccountModal('checkout', cartFocusTarget);
     setAddressMessage(checkoutGate.reason);
     return;
   }
 
   const defaultAddress = getDefaultAddress(getCurrentUserAddresses());
+  const successFocusTarget = cartFocusTarget;
   state.cart = {};
   renderCart();
   closeCart({ restore: false });
-  openSuccessModal(document.activeElement, defaultAddress?.recipient ?? '');
+  openSuccessModal(successFocusTarget, defaultAddress?.recipient ?? '');
 }
 
 function setCategory(category) {
@@ -1144,19 +1323,25 @@ function handleClick(event) {
 
   if (event.target.closest('#guestEntry')) {
     const reason = authState.authReason;
+    if (!persistCurrentUser(null).ok) {
+      setAuthMessage(STORAGE_ERROR_MESSAGE);
+      return;
+    }
+
     authState.guest = true;
-    persistCurrentUser(null);
     renderAccountSummary();
     closeAuthModal({ restore: false, force: true });
 
-    if (reason === 'checkout' && !state.cartOpen) {
-      openCart(byId('checkoutButton'));
-    }
+    restoreAfterGateOrFocus('auth', reason);
     return;
   }
 
   if (event.target.closest('#logoutButton')) {
-    persistCurrentUser(null);
+    if (!persistCurrentUser(null).ok) {
+      setAddressMessage(STORAGE_ERROR_MESSAGE);
+      return;
+    }
+
     authState.guest = false;
     setCurrentUser(null);
     closeAccountModal({ restore: false });
@@ -1190,10 +1375,14 @@ function handleClick(event) {
 
     if (addressAction === 'delete') {
       const nextAddresses = deleteAddress(getCurrentUserAddresses(), targetAddress.id);
-      updateCurrentAccount({
+      const updateResult = updateCurrentAccount({
         ...authState.currentUser,
         addresses: nextAddresses
       });
+      if (!updateResult.ok) {
+        setAddressMessage(STORAGE_ERROR_MESSAGE);
+        return;
+      }
 
       if (authState.editingAddressId === targetAddress.id || nextAddresses.length === 0) {
         resetAddressForm();
@@ -1206,10 +1395,15 @@ function handleClick(event) {
 
     if (addressAction === 'default') {
       const nextAddresses = saveAddress(getCurrentUserAddresses(), { ...targetAddress, isDefault: true }, targetAddress.id);
-      updateCurrentAccount({
+      const updateResult = updateCurrentAccount({
         ...authState.currentUser,
         addresses: nextAddresses
       });
+      if (!updateResult.ok) {
+        setAddressMessage(STORAGE_ERROR_MESSAGE);
+        return;
+      }
+
       renderAccountCenter();
       setAddressMessage('默认地址已更新');
       focusAddressCard(targetAddress.id);
@@ -1342,7 +1536,15 @@ if (typeof module !== 'undefined' && module.exports) {
     getCartTotal,
     changeCartQuantity,
     canDismissAuthModal,
+    getAuthDismissalState,
     getCheckoutGate,
+    getGateDismissalIntent,
+    getPostAuthAction,
+    selectFocusReturnTarget,
+    safeStorageGet,
+    safeStorageSet,
+    safeStorageRemove,
+    findAddressCardById,
     parseStoredAccounts,
     mergeAccountRecord,
     validateCredentials,

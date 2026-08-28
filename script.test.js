@@ -7,7 +7,15 @@ const {
   getCartTotal,
   changeCartQuantity,
   canDismissAuthModal,
+  getAuthDismissalState,
   getCheckoutGate,
+  getGateDismissalIntent,
+  getPostAuthAction,
+  selectFocusReturnTarget,
+  safeStorageGet,
+  safeStorageSet,
+  safeStorageRemove,
+  findAddressCardById,
   parseStoredAccounts,
   mergeAccountRecord,
   validateCredentials,
@@ -96,7 +104,63 @@ test('checkout 门禁会先关闭购物袋并保留正确的恢复意图', () =>
   assert.equal(guestGate.reopenCartAfterGate, true);
   assert.equal(addressGate.action, 'account');
   assert.equal(addressGate.closeCartBeforeGate, true);
-  assert.equal(addressGate.reopenCartAfterGate, false);
+  assert.equal(addressGate.reopenCartAfterGate, true);
+});
+
+test('checkout 门禁关闭时只在购物袋仍有商品时恢复抽屉', () => {
+  assert.deepEqual(
+    getGateDismissalIntent({ reason: 'checkout', reopenCartAfterGate: true, cartCount: 2 }),
+    { reopenCart: true, restoreModalTrigger: false }
+  );
+  assert.deepEqual(
+    getGateDismissalIntent({ reason: 'checkout', reopenCartAfterGate: true, cartCount: 0 }),
+    { reopenCart: false, restoreModalTrigger: true }
+  );
+  assert.deepEqual(
+    getGateDismissalIntent({ reason: 'account', reopenCartAfterGate: true, cartCount: 2 }),
+    { reopenCart: false, restoreModalTrigger: true }
+  );
+});
+
+test('登录后缺少默认地址时继续账户门禁而不是结束 checkout 流程', () => {
+  assert.equal(getPostAuthAction({ reason: 'checkout', checkoutAllowed: false }), 'account');
+  assert.equal(getPostAuthAction({ reason: 'checkout', checkoutAllowed: true }), 'reopen-cart');
+  assert.equal(getPostAuthAction({ reason: 'account', checkoutAllowed: false }), 'account');
+});
+
+test('焦点恢复会跳过断开、禁用、inert 或不可见目标', () => {
+  const visibleCartTrigger = { id: 'mobile-cart', isConnected: true, disabled: false, hidden: false, inert: false, visible: true };
+  const selected = selectFocusReturnTarget([
+    { id: 'detached', isConnected: false, visible: true },
+    { id: 'disabled', isConnected: true, disabled: true, visible: true },
+    { id: 'inert', isConnected: true, inert: true, visible: true },
+    { id: 'hidden', isConnected: true, hidden: true, visible: true },
+    { id: 'css-hidden', isConnected: true, visible: false },
+    visibleCartTrigger
+  ], (candidate) => candidate.visible);
+
+  assert.equal(selected, visibleCartTrigger);
+});
+
+test('安全存储 helper 捕获 getItem、setItem 和 removeItem 异常', () => {
+  const throwingStorage = {
+    getItem() { throw new Error('read denied'); },
+    setItem() { throw new Error('write denied'); },
+    removeItem() { throw new Error('remove denied'); }
+  };
+
+  assert.deepEqual(safeStorageGet(throwingStorage, 'key'), { ok: false, value: null });
+  assert.deepEqual(safeStorageSet(throwingStorage, 'key', 'value'), { ok: false });
+  assert.deepEqual(safeStorageRemove(throwingStorage, 'key'), { ok: false });
+});
+
+test('地址卡片使用精确 ID 匹配而不解释坏 ID 为选择器', () => {
+  const unsafeId = 'saved\"] button, [data-address-card-id=\"other';
+  const unsafeCard = { dataset: { addressCardId: unsafeId } };
+  const otherCard = { dataset: { addressCardId: 'other' } };
+
+  assert.equal(findAddressCardById([otherCard, unsafeCard], unsafeId), unsafeCard);
+  assert.equal(findAddressCardById([otherCard], unsafeId), null);
 });
 
 test('地址手机号校验拒绝格式错误的号码', () => {
@@ -144,4 +208,9 @@ test('entry 门禁只能通过 forced 路径关闭', () => {
   assert.equal(canDismissAuthModal('entry', true), true);
   assert.equal(canDismissAuthModal('checkout'), true);
   assert.equal(canDismissAuthModal(null), true);
+});
+
+test('entry 门禁隐藏关闭按钮并移除背景关闭语义', () => {
+  assert.deepEqual(getAuthDismissalState('entry'), { showCloseButton: false, closeOnBackdrop: false });
+  assert.deepEqual(getAuthDismissalState('checkout'), { showCloseButton: true, closeOnBackdrop: true });
 });
