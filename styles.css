@@ -192,6 +192,53 @@ h2 { margin-bottom: 0; font-size: clamp(31px, 3.5vw, 50px); line-height: 1.25; }
 .detail-list dt { margin-bottom: 5px; color: var(--ink-soft); font-family: 'SFMono-Regular', Consolas, monospace; font-size: 9px; letter-spacing: .1em; }
 .detail-list dd { margin: 0; color: var(--ink); font-size: 12px; line-height: 1.5; }
 .modal-add-button { width: 100%; }
+.account-trigger { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 2px; border: 0; background: transparent; color: var(--ink); padding: 8px 0; text-align: left; }
+.account-trigger span:first-child { font-size: 12px; line-height: 1.2; }
+.account-trigger span:last-child { color: var(--ink-soft); font-family: 'SFMono-Regular', Consolas, monospace; font-size: 9px; letter-spacing: .12em; line-height: 1.2; }
+.account-trigger:hover span:last-child, .account-trigger:focus-visible span:last-child { color: var(--sage-deep); }
+.auth-modal, .account-modal { width: min(420px, 100%); max-height: min(86dvh, 780px); display: flex; flex-direction: column; position: relative; overflow: hidden; border-radius: var(--radius-lg); background: rgba(252, 251, 248, .96); box-shadow: var(--shadow); opacity: 0; transform: translateY(15px) scale(.98); transition: opacity .25s ease, transform .25s ease; z-index: 1; backdrop-filter: blur(16px); }
+.account-modal { width: min(650px, 100%); }
+.modal-layer.is-visible .auth-modal, .modal-layer.is-visible .account-modal { opacity: 1; transform: translateY(0) scale(1); }
+.auth-modal .modal-header, .account-modal .modal-header { padding: 29px 30px 22px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 20px; align-items: flex-start; }
+.auth-modal .modal-header h2, .account-modal .modal-header h2 { margin-bottom: 0; font-size: 28px; line-height: 1.15; }
+.auth-modal .modal-header .eyebrow, .account-modal .modal-header .eyebrow { margin-bottom: 11px; }
+.auth-modal form, .account-modal form { display: flex; flex-direction: column; gap: 18px; padding: 24px 30px 30px; min-height: 0; overflow: auto; }
+.auth-tabs { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 0 30px 4px; }
+.auth-tabs .button { min-height: 40px; padding-inline: 16px; }
+.field { display: grid; gap: 8px; }
+.field label { color: var(--ink); font-size: 12px; font-weight: 600; letter-spacing: .01em; }
+.field input { width: 100%; min-height: 48px; border: 1px solid rgba(30, 41, 36, .14); border-radius: 15px; padding: 0 16px; background: rgba(255,255,255,.88); color: var(--ink); font-size: 14px; transition: border-color .2s ease, box-shadow .2s ease, background .2s ease, transform .2s ease; }
+.field input::placeholder { color: #97a39c; }
+.field input:hover { border-color: rgba(30, 41, 36, .22); }
+.field input:focus { outline: 0; border-color: rgba(165, 83, 91, .55); box-shadow: 0 0 0 4px rgba(165, 83, 91, .12); background: #fff; }
+.field-error, #authMessage, #addressMessage { min-height: 20px; margin: 0; color: var(--berry); font-size: 11px; line-height: 1.6; }
+.auth-modal #authMessage, .account-modal #addressMessage { padding: 0 2px 2px; }
+.modal-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; padding-top: 4px; }
+.modal-actions .button { flex: 1 1 150px; min-height: 46px; }
+.account-summary { margin: 0; padding: 15px 18px; border: 1px solid rgba(124, 146, 127, .2); border-radius: 18px; background: linear-gradient(180deg, rgba(231, 238, 231, .72), rgba(255,255,255,.62)); color: var(--ink-soft); font-size: 12px; line-height: 1.8; }
+.account-summary strong { color: var(--ink); font-family: 'SFMono-Regular', Consolas, monospace; font-size: 11px; letter-spacing: .08em; }
+.address-panel { display: grid; gap: 15px; padding: 18px; border: 1px solid var(--line); border-radius: 22px; background: rgba(255,255,255,.68); }
+.panel-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.panel-head h3 { margin: 0; color: var(--ink); font-family: 'Songti SC', 'STSong', serif; font-size: 19px; font-weight: 600; }
+.panel-head p { margin: 0; color: var(--ink-soft); font-size: 11px; line-height: 1.6; }
+#addressList { display: grid; gap: 12px; }
+.address-card { border: 1px solid rgba(30, 41, 36, .1); border-radius: 18px; padding: 16px; background: rgba(252, 251, 248, .92); box-shadow: 0 1px 0 rgba(255,255,255,.7) inset; }
+.address-card.is-default { border-color: rgba(124, 146, 127, .4); background: linear-gradient(180deg, rgba(231, 238, 231, .92), rgba(252, 251, 248, .96)); }
+.address-card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+.address-card-name { display: flex; align-items: center; gap: 10px; min-width: 0; color: var(--ink); font-size: 14px; font-weight: 700; }
+.address-card-name strong { min-width: 0; overflow-wrap: anywhere; }
+.address-badge { display: inline-flex; align-items: center; min-height: 24px; padding: 0 10px; border-radius: 999px; background: rgba(165, 83, 91, .12); color: var(--berry); font-family: 'SFMono-Regular', Consolas, monospace; font-size: 9px; letter-spacing: .08em; white-space: nowrap; }
+.address-card-meta { display: grid; gap: 6px; color: var(--ink-soft); font-size: 12px; line-height: 1.7; }
+.address-card-meta span { overflow-wrap: anywhere; }
+.address-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.address-actions .button { min-height: 38px; padding-inline: 14px; flex: 0 1 auto; font-size: 11px; }
+.checkbox-field { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-size: 12px; line-height: 1.5; }
+.checkbox-field input { width: 18px; height: 18px; accent-color: var(--sage-deep); }
+.checkbox-field span { user-select: none; }
+.address-form { display: grid; gap: 16px; padding: 18px; border: 1px solid rgba(124, 146, 127, .18); border-radius: 22px; background: rgba(231, 238, 231, .35); }
+.address-form .field input { min-height: 46px; }
+.account-modal .modal-actions { padding-top: 0; }
+.account-modal .modal-actions .button:last-child { flex-basis: 100%; }
 .success-modal { width: min(450px, 100%); padding: 52px 42px 46px; position: relative; z-index: 1; border-radius: var(--radius-lg); background: var(--paper); text-align: center; opacity: 0; transform: translateY(15px) scale(.98); transition: opacity .25s ease, transform .25s ease; }
 .success-icon { width: 60px; height: 60px; margin: 0 auto 24px; border-radius: 50%; display: grid; place-items: center; background: var(--sage-light); color: var(--sage-deep); font-size: 28px; }
 .success-modal .eyebrow { justify-content: center; }
@@ -267,6 +314,23 @@ h2 { margin-bottom: 0; font-size: clamp(31px, 3.5vw, 50px); line-height: 1.25; }
   .cart-content { padding: 12px 22px; }
   .cart-footer { padding: 18px 22px 24px; }
   .product-modal { display: block; max-height: calc(100dvh - 30px); overflow: auto; }
+  .auth-modal, .account-modal { width: min(100%, 650px); max-height: calc(100dvh - 30px); }
+  .auth-modal .modal-header, .account-modal .modal-header { padding: 22px 20px 18px; }
+  .auth-modal .modal-header h2, .account-modal .modal-header h2 { font-size: 24px; }
+  .auth-modal form, .account-modal form { padding: 18px 20px 20px; gap: 14px; }
+  .auth-tabs { padding: 0 20px 2px; }
+  .field input { min-height: 44px; font-size: 16px; }
+  .modal-actions { gap: 10px; }
+  .modal-actions .button { flex: 1 1 100%; min-height: 44px; }
+  .account-summary, .address-panel, .address-form { padding: 15px; border-radius: 18px; }
+  .panel-head { display: block; }
+  .panel-head h3 { margin-bottom: 6px; font-size: 17px; }
+  .address-card { padding: 14px; }
+  .address-card-head { align-items: flex-start; }
+  .address-card-name { flex-wrap: wrap; }
+  .address-actions { gap: 8px; }
+  .address-actions .button { flex: 1 1 calc(50% - 8px); }
+  .account-modal .modal-actions .button:last-child { flex-basis: calc(50% - 8px); }
   .modal-image { min-height: 255px; max-height: 43dvh; }
   .modal-details { padding: 28px 24px 25px; }
   .modal-heading h2 { font-size: 28px; }
@@ -278,6 +342,10 @@ h2 { margin-bottom: 0; font-size: clamp(31px, 3.5vw, 50px); line-height: 1.25; }
   .product-grid { grid-template-columns: 1fr; }
   .product-image-button img { aspect-ratio: 1.1; }
   .product-selling { min-height: auto; }
+  .auth-modal .modal-header, .account-modal .modal-header { padding-inline: 16px; }
+  .auth-modal form, .account-modal form { padding-inline: 16px; }
+  .auth-tabs { padding-inline: 16px; }
+  .address-actions .button, .account-modal .modal-actions .button:last-child { flex-basis: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
