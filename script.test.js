@@ -6,6 +6,7 @@ const {
   filterProducts,
   getAvailableCategories,
   getTopSellingProducts,
+  renderHotProducts,
   getCartCount,
   getCartTotal,
   changeCartQuantity,
@@ -70,6 +71,26 @@ test('热销榜始终按全站销量排序，不受宠物筛选影响', () => {
     getTopSellingProducts(filterProducts(products, 'cat', 'all'), 3).map((product) => product.id),
     ['training-chicken-bites', 'freeze-dried-chicken', 'chicken-breast']
   );
+});
+
+test('热销榜渲染只更新商品列表并保留标题', () => {
+  const hotProducts = { innerHTML: '<div class="hot-heading">全站热销榜</div>' };
+  const hotProductList = { innerHTML: '' };
+  const previousDocument = global.document;
+
+  global.document = {
+    getElementById(id) {
+      return { hotProducts, hotProductList }[id] || null;
+    }
+  };
+
+  try {
+    renderHotProducts();
+    assert.equal(hotProducts.innerHTML, '<div class="hot-heading">全站热销榜</div>');
+    assert.equal((hotProductList.innerHTML.match(/class="hot-product"/g) || []).length, 3);
+  } finally {
+    global.document = previousDocument;
+  }
 });
 
 test('购物车数量和总价按商品单价重新计算', () => {

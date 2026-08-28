@@ -683,7 +683,7 @@ function renderFoodFilters() {
 }
 
 function renderHotProducts() {
-  const container = byId('hotProducts');
+  const container = byId('hotProductList');
   if (!container) return;
 
   container.innerHTML = getTopSellingProducts(products, 3).map((product, index) => `
@@ -1627,6 +1627,7 @@ if (typeof module !== 'undefined' && module.exports) {
     filterProducts,
     getAvailableCategories,
     getTopSellingProducts,
+    renderHotProducts,
     getCartCount,
     getCartTotal,
     changeCartQuantity,
