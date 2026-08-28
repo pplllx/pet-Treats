@@ -153,7 +153,8 @@ h2 { margin-bottom: 0; font-size: clamp(31px, 3.5vw, 50px); line-height: 1.25; }
 .footer-links a:hover { color: #fff; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 15px; border-top: 1px solid rgba(255,255,255,.12); padding-block: 19px; color: #748277; font-family: 'SFMono-Regular', Consolas, monospace; font-size: 8px; letter-spacing: .08em; }
 
-.drawer-backdrop, .modal-backdrop { position: fixed; inset: 0; background: rgba(24, 31, 26, .42); opacity: 0; pointer-events: none; transition: opacity .25s ease; z-index: 10; }
+.drawer-backdrop { position: fixed; inset: 0; background: rgba(24, 31, 26, .42); opacity: 0; pointer-events: none; transition: opacity .25s ease; z-index: 10; }
+.modal-backdrop { position: fixed; inset: 0; background: rgba(24, 31, 26, .42); opacity: 0; pointer-events: none; transition: opacity .25s ease; z-index: 0; }
 .drawer-backdrop.is-visible, .modal-layer.is-visible .modal-backdrop { opacity: 1; pointer-events: auto; }
 .cart-drawer { width: min(450px, 100%); height: 100dvh; position: fixed; top: 0; right: 0; z-index: 11; display: flex; flex-direction: column; background: var(--paper); transform: translateX(100%); transition: transform .36s cubic-bezier(.2,.7,.2,1); box-shadow: -16px 0 45px rgba(31, 41, 35, .12); }
 .cart-drawer.is-open { transform: translateX(0); }

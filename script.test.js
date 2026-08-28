@@ -1,5 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
 
 const {
   products,
@@ -265,4 +266,9 @@ test('entry 门禁只能通过 forced 路径关闭', () => {
 test('entry 门禁隐藏关闭按钮并移除背景关闭语义', () => {
   assert.deepEqual(getAuthDismissalState('entry'), { showCloseButton: false, closeOnBackdrop: false });
   assert.deepEqual(getAuthDismissalState('checkout'), { showCloseButton: true, closeOnBackdrop: true });
+});
+
+test('登录弹窗内容层位于遮罩层之上以确保游客按钮可点击', () => {
+  const css = fs.readFileSync('styles.css', 'utf8');
+  assert.match(css, /\.modal-backdrop\s*\{[^}]*z-index:\s*0/);
 });
