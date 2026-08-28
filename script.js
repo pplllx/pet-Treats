@@ -133,6 +133,21 @@ const state = {
   }
 };
 
+const ACCOUNTS_STORAGE_KEY = 'mossPawAccounts';
+const CURRENT_USER_STORAGE_KEY = 'mossPawCurrentUser';
+const authState = {
+  currentUser: null,
+  guest: false,
+  authMode: 'login',
+  authReason: null,
+  accountOpen: false,
+  editingAddressId: null,
+  focusReturn: {
+    auth: null,
+    account: null
+  }
+};
+
 const productById = Object.fromEntries(products.map((product) => [product.id, product]));
 const money = (value) => `¥${value.toLocaleString('zh-CN')}`;
 const getCartCount = (cart) => Object.values(cart).reduce((count, quantity) => count + quantity, 0);
@@ -344,6 +359,139 @@ function canCheckout({ isGuest, cartCount, addresses }) {
   return { allowed: true, reason: null };
 }
 
+function normalizeAccountRecord(account) {
+  return {
+    username: normalizeText(account?.username),
+    password: String(account?.password ?? ''),
+    addresses: normalizeAddressDefaults((Array.isArray(account?.addresses) ? account.addresses : []).map(sanitizeAddressRecord))
+  };
+}
+
+function parseStoredAccounts(rawValue) {
+  if (typeof rawValue !== 'string' || !rawValue.trim()) {
+    return [];
+  }
+
+  try {
+    const parsed = JSON.parse(rawValue);
+
+    if (!Array.isArray(parsed)) {
+      return [];
+    }
+
+    return parsed
+      .filter((account) => account && typeof account === 'object')
+      .map(normalizeAccountRecord)
+      .filter((account) => account.username);
+  } catch {
+    return [];
+  }
+}
+
+function mergeAccountRecord(accounts, nextAccount) {
+  const normalizedAccounts = Array.isArray(accounts)
+    ? accounts
+      .filter((account) => account && typeof account === 'object')
+      .map(normalizeAccountRecord)
+      .filter((account) => account.username)
+    : [];
+  const normalizedNextAccount = normalizeAccountRecord(nextAccount);
+
+  if (!normalizedNextAccount.username) {
+    return normalizedAccounts;
+  }
+
+  const existingIndex = normalizedAccounts.findIndex((account) => account.username === normalizedNextAccount.username);
+
+  if (existingIndex === -1) {
+    return [...normalizedAccounts, normalizedNextAccount];
+  }
+
+  return normalizedAccounts.map((account, index) => (index === existingIndex ? normalizedNextAccount : account));
+}
+
+function getStorage() {
+  if (typeof window === 'undefined') {
+    return null;
+  }
+
+  try {
+    return window.localStorage;
+  } catch {
+    return null;
+  }
+}
+
+function readAccounts() {
+  const storage = getStorage();
+  return parseStoredAccounts(storage?.getItem(ACCOUNTS_STORAGE_KEY) ?? '');
+}
+
+function writeAccounts(accounts) {
+  const storage = getStorage();
+
+  if (!storage) {
+    return;
+  }
+
+  const normalizedAccounts = (Array.isArray(accounts) ? accounts : [])
+    .filter((account) => account && typeof account === 'object')
+    .map(normalizeAccountRecord)
+    .filter((account) => account.username);
+
+  storage.setItem(ACCOUNTS_STORAGE_KEY, JSON.stringify(normalizedAccounts));
+}
+
+function readCurrentUser() {
+  const storage = getStorage();
+  return normalizeText(storage?.getItem(CURRENT_USER_STORAGE_KEY) ?? '') || null;
+}
+
+function persistCurrentUser(username) {
+  const storage = getStorage();
+
+  if (!storage) {
+    return;
+  }
+
+  const normalizedUsername = normalizeText(username);
+
+  if (!normalizedUsername) {
+    storage.removeItem(CURRENT_USER_STORAGE_KEY);
+    return;
+  }
+
+  storage.setItem(CURRENT_USER_STORAGE_KEY, normalizedUsername);
+}
+
+function getCurrentUserAddresses() {
+  return authState.currentUser?.addresses ?? [];
+}
+
+function renderAccountSummary() {
+  const accountLabel = byId('accountLabel');
+  const accountStatus = byId('accountStatus');
+  const accountName = byId('accountName');
+
+  if (authState.currentUser) {
+    accountLabel.textContent = '我的账户';
+    accountStatus.textContent = authState.currentUser.username;
+    if (accountName) accountName.textContent = authState.currentUser.username;
+    return;
+  }
+
+  if (authState.guest) {
+    accountLabel.textContent = '游客浏览';
+    accountStatus.textContent = '仅本次会话';
+    if (accountName) accountName.textContent = '游客';
+    return;
+  }
+
+  accountLabel.textContent = '账户中心';
+  accountStatus.textContent = '未登录';
+  if (accountName) accountName.textContent = '未登录';
+}
+
 function renderProducts() {
   const grid = byId('productGrid');
   const visibleProducts = state.activeCategory === 'all'
@@ -415,12 +563,19 @@ function showToast(message) {
 }
 
 function syncBodyLock() {
-  document.body.classList.toggle('is-locked', state.cartOpen || byId('productModal').classList.contains('is-visible') || byId('successModal').classList.contains('is-visible'));
+  document.body.classList.toggle(
+    'is-locked',
+    state.cartOpen
+      || authState.accountOpen
+      || byId('authModal').classList.contains('is-visible')
+      || byId('productModal').classList.contains('is-visible')
+      || byId('successModal').classList.contains('is-visible')
+  );
 }
 
 function getFocusableElements(container) {
-  return [...container.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')]
-    .filter((element) => element.getClientRects().length > 0);
+  return [...container.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+    .filter((element) => !element.closest('[hidden]') && element.getClientRects().length > 0);
 }
 
 function trapFocus(event, container) {
@@ -445,10 +600,318 @@ function updateCartTriggerState(isOpen) {
   });
 }
 
+function updateAccountTriggerState(isOpen) {
+  byId('accountTrigger').setAttribute('aria-expanded', String(isOpen));
+}
+
 function restoreFocus(surface) {
-  const element = state.focusReturn[surface];
-  state.focusReturn[surface] = null;
+  const collection = state.focusReturn[surface] !== undefined ? state.focusReturn : authState.focusReturn;
+  const element = collection[surface];
+  collection[surface] = null;
   if (element && element.isConnected && !element.hasAttribute('disabled')) element.focus();
+}
+
+function setCurrentUser(account) {
+  authState.currentUser = account ? normalizeAccountRecord(account) : null;
+  if (account) {
+    authState.guest = false;
+  }
+  renderAccountSummary();
+}
+
+function syncCurrentUserFromStorage() {
+  const username = readCurrentUser();
+
+  if (!username) {
+    setCurrentUser(null);
+    return;
+  }
+
+  const currentAccount = readAccounts().find((account) => account.username === username) || null;
+
+  if (!currentAccount) {
+    persistCurrentUser(null);
+  }
+
+  setCurrentUser(currentAccount);
+}
+
+function setAuthMessage(message = '') {
+  byId('authMessage').textContent = message;
+}
+
+function setAddressMessage(message = '') {
+  byId('addressMessage').textContent = message;
+}
+
+function renderAuthMode() {
+  const isRegisterMode = authState.authMode === 'register';
+  const confirmationInput = byId('authConfirmation');
+  const confirmationField = confirmationInput.closest('.field');
+
+  byId('authTitle').textContent = isRegisterMode ? '注册新账户' : '登录账户';
+  byId('authSubmit').textContent = isRegisterMode ? '注册并登录' : '立即登录';
+  byId('authToggle').textContent = isRegisterMode ? '切换到登录' : '切换到注册';
+  confirmationField.hidden = !isRegisterMode;
+  confirmationInput.disabled = !isRegisterMode;
+  confirmationInput.value = isRegisterMode ? confirmationInput.value : '';
+  byId('authPassword').setAttribute('autocomplete', isRegisterMode ? 'new-password' : 'current-password');
+}
+
+function resetAuthForm() {
+  byId('authForm').reset();
+  setAuthMessage('');
+  authState.authMode = 'login';
+  renderAuthMode();
+}
+
+function renderAddressForm(address = null) {
+  byId('addressRecipient').value = address?.recipient ?? '';
+  byId('addressPhone').value = address?.phone ?? '';
+  byId('addressRegion').value = address?.region ?? '';
+  byId('addressDetail').value = address?.detail ?? '';
+  byId('addressDefault').checked = Boolean(address?.isDefault);
+  byId('addressSubmit').textContent = address ? '保存修改' : '保存地址';
+  byId('addressCancel').hidden = !address;
+}
+
+function resetAddressForm() {
+  authState.editingAddressId = null;
+  renderAddressForm(null);
+}
+
+function renderAccountCenter() {
+  renderAccountSummary();
+  const addresses = getCurrentUserAddresses();
+  const editingAddress = addresses.find((address) => address.id === authState.editingAddressId) || null;
+
+  byId('addressList').innerHTML = addresses.map((address) => `
+    <article class="address-card ${address.isDefault ? 'is-default' : ''}">
+      <div class="address-card-head">
+        <div class="address-card-name">
+          <strong>${escapeHtml(address.recipient)}</strong>
+          ${address.isDefault ? '<span class="address-badge">默认地址</span>' : ''}
+        </div>
+      </div>
+      <div class="address-card-meta">
+        <span>${escapeHtml(address.phone)}</span>
+        <span>${escapeHtml(address.region)}</span>
+        <span>${escapeHtml(address.detail)}</span>
+      </div>
+      <div class="address-actions">
+        <button class="button" type="button" data-address-action="edit" data-address-id="${escapeHtml(address.id)}">编辑</button>
+        <button class="button" type="button" data-address-action="delete" data-address-id="${escapeHtml(address.id)}">删除</button>
+        <button class="button" type="button" data-address-action="default" data-address-id="${escapeHtml(address.id)}" ${address.isDefault ? 'disabled' : ''}>${address.isDefault ? '默认地址' : '设为默认'}</button>
+      </div>
+    </article>
+  `).join('');
+
+  byId('addressEmpty').hidden = addresses.length > 0;
+  renderAddressForm(editingAddress);
+}
+
+function openAuthModal(reason = 'entry', trigger = document.activeElement) {
+  const modal = byId('authModal');
+  authState.focusReturn.auth = trigger;
+  authState.authReason = reason;
+
+  if (!modal.classList.contains('is-visible')) {
+    resetAuthForm();
+  }
+
+  renderAuthMode();
+  modal.removeAttribute('inert');
+  modal.classList.add('is-visible');
+  modal.setAttribute('aria-hidden', 'false');
+
+  if (reason === 'checkout') {
+    setAuthMessage('登录后才能购买');
+  } else if (reason === 'account' && authState.guest) {
+    setAuthMessage('登录后即可管理收货地址');
+  }
+
+  syncBodyLock();
+  window.requestAnimationFrame(() => byId('authUsername').focus());
+}
+
+function closeAuthModal({ restore = true, clearReason = true } = {}) {
+  const modal = byId('authModal');
+  modal.classList.remove('is-visible');
+  modal.setAttribute('aria-hidden', 'true');
+  modal.setAttribute('inert', '');
+  syncBodyLock();
+
+  if (clearReason) {
+    authState.authReason = null;
+  }
+
+  if (restore) {
+    restoreFocus('auth');
+  }
+}
+
+function openAccountModal(reason = 'account', trigger = document.activeElement) {
+  if (!authState.currentUser) {
+    openAuthModal(reason === 'checkout' ? 'checkout' : 'account', trigger);
+    return;
+  }
+
+  authState.focusReturn.account = trigger;
+  authState.authReason = reason;
+  authState.accountOpen = true;
+  renderAccountCenter();
+
+  const modal = byId('accountModal');
+  modal.removeAttribute('inert');
+  modal.classList.add('is-visible');
+  modal.setAttribute('aria-hidden', 'false');
+  updateAccountTriggerState(true);
+  syncBodyLock();
+
+  window.requestAnimationFrame(() => {
+    const focusTarget = authState.editingAddressId || getCurrentUserAddresses().length === 0
+      ? byId('addressRecipient')
+      : modal.querySelector('[data-close-account]');
+    focusTarget?.focus();
+  });
+}
+
+function closeAccountModal({ restore = true, clearReason = true } = {}) {
+  const modal = byId('accountModal');
+  authState.accountOpen = false;
+  authState.editingAddressId = null;
+  modal.classList.remove('is-visible');
+  modal.setAttribute('aria-hidden', 'true');
+  modal.setAttribute('inert', '');
+  updateAccountTriggerState(false);
+  resetAddressForm();
+  setAddressMessage('');
+  syncBodyLock();
+
+  if (clearReason) {
+    authState.authReason = null;
+  }
+
+  if (restore) {
+    restoreFocus('account');
+  }
+}
+
+function updateCurrentAccount(nextAccount) {
+  const nextAccounts = mergeAccountRecord(readAccounts(), nextAccount);
+  writeAccounts(nextAccounts);
+  const persistedAccount = nextAccounts.find((account) => account.username === nextAccount.username) || nextAccount;
+  setCurrentUser(persistedAccount);
+  return persistedAccount;
+}
+
+function focusAddressFieldByMessage(message) {
+  if (message.includes('收货人')) {
+    byId('addressRecipient').focus();
+  } else if (message.includes('手机号')) {
+    byId('addressPhone').focus();
+  } else if (message.includes('地区')) {
+    byId('addressRegion').focus();
+  } else if (message.includes('详细地址')) {
+    byId('addressDetail').focus();
+  }
+}
+
+function handleAddressSubmit(event) {
+  event.preventDefault();
+
+  if (!authState.currentUser) {
+    openAuthModal('account', byId('accountTrigger'));
+    return;
+  }
+
+  const addressInput = {
+    recipient: byId('addressRecipient').value,
+    phone: byId('addressPhone').value,
+    region: byId('addressRegion').value,
+    detail: byId('addressDetail').value,
+    isDefault: byId('addressDefault').checked
+  };
+  const validation = validateAddressInput(addressInput);
+
+  if (!validation.valid) {
+    setAddressMessage(validation.message);
+    focusAddressFieldByMessage(validation.message);
+    return;
+  }
+
+  const nextAddresses = saveAddress(getCurrentUserAddresses(), addressInput, authState.editingAddressId);
+  updateCurrentAccount({
+    ...authState.currentUser,
+    addresses: nextAddresses
+  });
+  resetAddressForm();
+  renderAccountCenter();
+  setAddressMessage('地址已保存');
+}
+
+function resumePostAuthFlow() {
+  const reason = authState.authReason;
+  closeAuthModal({ restore: false, clearReason: false });
+
+  if (reason === 'account') {
+    openAccountModal('account', byId('accountTrigger'));
+    authState.authReason = null;
+    return;
+  }
+
+  if (reason === 'checkout') {
+    const checkoutState = canCheckout({
+      isGuest: false,
+      cartCount: getCartCount(state.cart),
+      addresses: getCurrentUserAddresses()
+    });
+
+    if (!checkoutState.allowed && checkoutState.reason) {
+      openAccountModal('checkout', byId('checkoutButton'));
+      setAddressMessage(checkoutState.reason);
+    } else if (!state.cartOpen) {
+      openCart(byId('checkoutButton'));
+    }
+  }
+
+  authState.authReason = null;
+}
+
+function handleAuthSubmit(event) {
+  event.preventDefault();
+  const accounts = readAccounts();
+  const username = byId('authUsername').value;
+  const password = byId('authPassword').value;
+  const confirmation = byId('authConfirmation').value;
+
+  if (authState.authMode === 'register') {
+    const result = registerAccount(accounts, username, password, confirmation);
+
+    if (result.error) {
+      setAuthMessage(result.error);
+      return;
+    }
+
+    writeAccounts(result.accounts);
+    persistCurrentUser(result.account.username);
+    setCurrentUser(result.account);
+    resumePostAuthFlow();
+    return;
+  }
+
+  const account = authenticateAccount(accounts, username, password);
+
+  if (!account) {
+    setAuthMessage('账号或密码不正确');
+    byId('authPassword').focus();
+    byId('authPassword').select();
+    return;
+  }
+
+  persistCurrentUser(account.username);
+  setCurrentUser(account);
+  resumePostAuthFlow();
 }
 
 function openCart(trigger = document.activeElement) {
@@ -464,7 +927,7 @@ function openCart(trigger = document.activeElement) {
   drawer.querySelector('[data-close-cart]').focus();
 }
 
-function closeCart() {
+function closeCart({ restore = true } = {}) {
   state.cartOpen = false;
   const drawer = byId('cartDrawer');
   drawer.classList.remove('is-open');
@@ -473,7 +936,9 @@ function closeCart() {
   byId('drawerBackdrop').classList.remove('is-visible');
   updateCartTriggerState(false);
   syncBodyLock();
-  restoreFocus('cart');
+  if (restore) {
+    restoreFocus('cart');
+  }
 }
 
 function addToCart(productId) {
@@ -532,11 +997,12 @@ function closeModal() {
   restoreFocus('product');
 }
 
-function openSuccessModal(trigger = document.activeElement) {
+function openSuccessModal(trigger = document.activeElement, recipient = '') {
   const modal = byId('successModal');
   state.focusReturn.success = trigger;
   const orderNumber = `MP${new Date().getFullYear()}${String(Date.now()).slice(-6)}`;
-  byId('orderNumber').textContent = orderNumber;
+  const successMessage = modal.querySelector('.success-modal > p:not(.eyebrow)');
+  successMessage.innerHTML = `模拟订单 <strong id="orderNumber">${orderNumber}</strong> 已提交，收货人 <strong>${escapeHtml(recipient)}</strong> 已确认。等它摇着尾巴，我们下次再见。`;
   modal.removeAttribute('inert');
   modal.classList.add('is-visible');
   modal.setAttribute('aria-hidden', 'false');
@@ -554,11 +1020,32 @@ function closeSuccessModal() {
 }
 
 function checkout() {
-  if (getCartCount(state.cart) === 0) return;
+  const cartCount = getCartCount(state.cart);
+
+  if (cartCount === 0) return;
+
+  if (!authState.currentUser || authState.guest) {
+    openAuthModal('checkout', byId('checkoutButton'));
+    return;
+  }
+
+  const checkoutState = canCheckout({
+    isGuest: authState.guest,
+    cartCount,
+    addresses: getCurrentUserAddresses()
+  });
+
+  if (!checkoutState.allowed) {
+    openAccountModal('checkout', byId('checkoutButton'));
+    setAddressMessage(checkoutState.reason);
+    return;
+  }
+
+  const defaultAddress = getDefaultAddress(getCurrentUserAddresses());
   state.cart = {};
   renderCart();
-  closeCart();
-  openSuccessModal(document.activeElement);
+  closeCart({ restore: false });
+  openSuccessModal(document.activeElement, defaultAddress?.recipient ?? '');
 }
 
 function setCategory(category) {
@@ -570,6 +1057,111 @@ function setCategory(category) {
 }
 
 function handleClick(event) {
+  const accountTrigger = event.target.closest('#accountTrigger');
+  if (accountTrigger) {
+    if (authState.currentUser) {
+      openAccountModal('account', accountTrigger);
+    } else {
+      openAuthModal('account', accountTrigger);
+    }
+    return;
+  }
+
+  if (event.target.closest('[data-close-auth]')) {
+    closeAuthModal();
+    return;
+  }
+
+  if (event.target.closest('[data-close-account]')) {
+    closeAccountModal();
+    return;
+  }
+
+  if (event.target.closest('#authToggle')) {
+    authState.authMode = authState.authMode === 'login' ? 'register' : 'login';
+    setAuthMessage('');
+    renderAuthMode();
+    if (authState.authMode === 'register') {
+      byId('authConfirmation').closest('.field').hidden = false;
+    }
+    byId('authUsername').focus();
+    return;
+  }
+
+  if (event.target.closest('#guestEntry')) {
+    const reason = authState.authReason;
+    authState.guest = true;
+    persistCurrentUser(null);
+    renderAccountSummary();
+    closeAuthModal({ restore: false });
+
+    if (reason === 'checkout' && !state.cartOpen) {
+      openCart(byId('checkoutButton'));
+    }
+    return;
+  }
+
+  if (event.target.closest('#logoutButton')) {
+    persistCurrentUser(null);
+    authState.guest = false;
+    setCurrentUser(null);
+    closeAccountModal({ restore: false });
+    openAuthModal('entry', byId('accountTrigger'));
+    setAuthMessage('已退出登录');
+    return;
+  }
+
+  if (event.target.closest('#addressCancel')) {
+    resetAddressForm();
+    setAddressMessage('');
+    return;
+  }
+
+  const addressActionButton = event.target.closest('[data-address-action]');
+  if (addressActionButton) {
+    const { addressAction, addressId } = addressActionButton.dataset;
+    const targetAddress = getCurrentUserAddresses().find((address) => address.id === addressId);
+
+    if (!targetAddress) {
+      return;
+    }
+
+    if (addressAction === 'edit') {
+      authState.editingAddressId = targetAddress.id;
+      renderAccountCenter();
+      setAddressMessage('');
+      window.requestAnimationFrame(() => byId('addressRecipient').focus());
+      return;
+    }
+
+    if (addressAction === 'delete') {
+      const nextAddresses = deleteAddress(getCurrentUserAddresses(), targetAddress.id);
+      updateCurrentAccount({
+        ...authState.currentUser,
+        addresses: nextAddresses
+      });
+
+      if (authState.editingAddressId === targetAddress.id || nextAddresses.length === 0) {
+        resetAddressForm();
+      }
+
+      renderAccountCenter();
+      setAddressMessage(nextAddresses.length === 0 ? '地址已删除，请重新填写常用地址' : '地址已删除');
+      return;
+    }
+
+    if (addressAction === 'default') {
+      const nextAddresses = saveAddress(getCurrentUserAddresses(), { ...targetAddress, isDefault: true }, targetAddress.id);
+      updateCurrentAccount({
+        ...authState.currentUser,
+        addresses: nextAddresses
+      });
+      renderAccountCenter();
+      setAddressMessage('默认地址已更新');
+      return;
+    }
+  }
+
   const addButton = event.target.closest('[data-add]');
   if (addButton) {
     addToCart(addButton.dataset.add);
@@ -640,23 +1232,48 @@ function handleClick(event) {
 
 function handleKeydown(event) {
   if (event.key === 'Escape') {
-    if (byId('successModal').classList.contains('is-visible')) closeSuccessModal();
+    if (byId('authModal').classList.contains('is-visible')) closeAuthModal();
+    else if (authState.accountOpen) closeAccountModal();
+    else if (byId('successModal').classList.contains('is-visible')) closeSuccessModal();
     else if (byId('productModal').classList.contains('is-visible')) closeModal();
     else if (state.cartOpen) closeCart();
     return;
   }
 
-  if (byId('successModal').classList.contains('is-visible')) trapFocus(event, byId('successModal'));
+  if (byId('authModal').classList.contains('is-visible')) trapFocus(event, byId('authModal'));
+  else if (authState.accountOpen) trapFocus(event, byId('accountModal'));
+  else if (byId('successModal').classList.contains('is-visible')) trapFocus(event, byId('successModal'));
   else if (byId('productModal').classList.contains('is-visible')) trapFocus(event, byId('productModal'));
   else if (state.cartOpen) trapFocus(event, byId('cartDrawer'));
+}
+
+function handleSubmit(event) {
+  if (event.target.id === 'authForm') {
+    handleAuthSubmit(event);
+    return;
+  }
+
+  if (event.target.id === 'accountForm') {
+    handleAddressSubmit(event);
+  }
 }
 
 function init() {
   renderProducts();
   renderCart();
+  syncCurrentUserFromStorage();
+  renderAccountSummary();
+  resetAddressForm();
+  renderAuthMode();
+  updateAccountTriggerState(false);
   byId('copyrightYear').textContent = new Date().getFullYear();
   document.addEventListener('click', handleClick);
   document.addEventListener('keydown', handleKeydown);
+  document.addEventListener('submit', handleSubmit);
+
+  if (!authState.currentUser && !authState.guest) {
+    window.requestAnimationFrame(() => openAuthModal('entry', byId('accountTrigger')));
+  }
 }
 
 if (typeof document !== 'undefined') {
@@ -669,6 +1286,8 @@ if (typeof module !== 'undefined' && module.exports) {
     getCartCount,
     getCartTotal,
     changeCartQuantity,
+    parseStoredAccounts,
+    mergeAccountRecord,
     validateCredentials,
     validateAddressInput,
     registerAccount,

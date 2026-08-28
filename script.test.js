@@ -6,6 +6,8 @@ const {
   getCartCount,
   getCartTotal,
   changeCartQuantity,
+  parseStoredAccounts,
+  mergeAccountRecord,
   validateCredentials,
   registerAccount,
   authenticateAccount,
@@ -84,4 +86,28 @@ test('saveAddress 会把多个默认地址收敛为一个', () => {
   const saved = saveAddress([first, second], { recipient: '林三', phone: '13700137000', region: '上海市 上海市 黄浦区', detail: '人民大道 3 号', isDefault: false });
   assert.equal(saved.filter((address) => address.isDefault).length, 1);
   assert.equal(getDefaultAddress(saved).id, first.id);
+});
+
+test('parseStoredAccounts 在损坏或非数组 JSON 时回退为空数组', () => {
+  assert.deepEqual(parseStoredAccounts('not-json'), []);
+  assert.deepEqual(parseStoredAccounts('{"username":"moss"}'), []);
+  assert.deepEqual(
+    parseStoredAccounts(JSON.stringify([{ username: ' moss ', password: 123456, addresses: null }])),
+    [{ username: 'moss', password: '123456', addresses: [] }]
+  );
+});
+
+test('mergeAccountRecord 按用户名替换账号并保持其他记录不变', () => {
+  const firstAddress = createAddress({ recipient: '林一', phone: '13800138000', region: '上海市 上海市 徐汇区', detail: '漕溪北路 1 号', isDefault: true });
+  const secondAddress = createAddress({ recipient: '林二', phone: '13900139000', region: '上海市 上海市 静安区', detail: '南京西路 2 号', isDefault: true });
+  const accounts = [
+    { username: 'moss', password: '123456', addresses: [firstAddress] },
+    { username: 'paw', password: '654321', addresses: [] }
+  ];
+  const merged = mergeAccountRecord(accounts, { username: 'moss', password: '123456', addresses: [secondAddress] });
+
+  assert.notEqual(merged, accounts);
+  assert.deepEqual(merged[0], { username: 'moss', password: '123456', addresses: [secondAddress] });
+  assert.deepEqual(merged[1], accounts[1]);
+  assert.deepEqual(accounts[0].addresses, [firstAddress]);
 });
