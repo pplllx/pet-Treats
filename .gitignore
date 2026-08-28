@@ -1,0 +1,32 @@
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Dependencies and package-manager artifacts
+node_modules/
+.npm/
+.yarn/
+
+# Build, coverage, and browser-test output
+dist/
+build/
+coverage/
+test-results/
+playwright-report/
+.cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+
+# Local editor settings
+.idea/
+.vscode/
+*.swp
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
