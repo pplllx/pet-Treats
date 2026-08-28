@@ -5,6 +5,7 @@ const products = [
     category: 'chicken',
     categoryLabel: '鸡肉风味',
     price: 42,
+    sales: 1286,
     size: '80g',
     sellingPoint: '一整块鸡胸肉，慢慢烘出自然肉香。',
     ingredients: '100% 新鲜鸡胸肉',
@@ -19,6 +20,7 @@ const products = [
     category: 'chicken',
     categoryLabel: '鸡肉风味',
     price: 36,
+    sales: 934,
     size: '90g',
     sellingPoint: '鸡肉与南瓜的温柔搭配，软糯好入口。',
     ingredients: '鸡胸肉、南瓜、燕麦',
@@ -33,6 +35,7 @@ const products = [
     category: 'freeze-dried',
     categoryLabel: '纯肉冻干',
     price: 49,
+    sales: 1780,
     size: '60g',
     sellingPoint: '低温冻干，保留鸡胸肉原本的鲜香。',
     ingredients: '100% 新鲜鸡胸肉',
@@ -47,6 +50,7 @@ const products = [
     category: 'freeze-dried',
     categoryLabel: '纯肉冻干',
     price: 59,
+    sales: 1168,
     size: '45g',
     sellingPoint: '来自深海的好味道，鲜香一口就记住。',
     ingredients: '100% 新鲜三文鱼',
@@ -61,6 +65,7 @@ const products = [
     category: 'dental',
     categoryLabel: '洁齿时光',
     price: 39,
+    sales: 762,
     size: '6 支',
     sellingPoint: '自然海藻配方，边玩边享受咀嚼时光。',
     ingredients: '海藻粉、鸡肉、木薯淀粉',
@@ -75,6 +80,7 @@ const products = [
     category: 'dental',
     categoryLabel: '洁齿时光',
     price: 45,
+    sales: 688,
     size: '4 枚',
     sellingPoint: '燕麦与椰蓉的温和配方，给牙齿刚刚好的陪伴。',
     ingredients: '燕麦、椰蓉、鸡肉、木薯淀粉',
@@ -89,6 +95,7 @@ const products = [
     category: 'training',
     categoryLabel: '训练奖励',
     price: 29,
+    sales: 2146,
     size: '100g',
     sellingPoint: '一口大小，训练时刻的轻盈小奖励。',
     ingredients: '鸡胸肉、马铃薯淀粉',
@@ -103,6 +110,7 @@ const products = [
     category: 'training',
     categoryLabel: '训练奖励',
     price: 32,
+    sales: 1005,
     size: '90g',
     sellingPoint: '奶酪的醇厚遇上南瓜的清甜，值得每一次做得好。',
     ingredients: '南瓜、奶酪、鸡肉、燕麦',
@@ -175,7 +183,7 @@ function renderProducts() {
         ${product.featured ? '<span class="product-badge">本季精选</span>' : ''}
       </button>
       <div class="product-info">
-        <div class="product-meta"><p class="product-category">${escapeHtml(product.categoryLabel)}</p><span class="product-size">${escapeHtml(product.size)}</span></div>
+        <div class="product-meta"><p class="product-category">${escapeHtml(product.categoryLabel)}</p><span class="product-meta-secondary"><span class="product-size">${escapeHtml(product.size)}</span><span class="product-sales">已售 ${product.sales.toLocaleString('zh-CN')}</span></span></div>
         <h3 class="product-name">${escapeHtml(product.name)}</h3>
         <p class="product-selling">${escapeHtml(product.sellingPoint)}</p>
         <div class="product-bottom"><strong class="product-price">${money(product.price)}</strong><button class="product-add" type="button" data-add="${product.id}" aria-label="将 ${escapeHtml(product.name)} 加入购物袋">+</button></div>
@@ -320,6 +328,7 @@ function openProductModal(productId) {
   byId('modalProductCategory').textContent = product.categoryLabel;
   byId('modalProductName').textContent = product.name;
   byId('modalProductPrice').textContent = money(product.price);
+  byId('modalSales').textContent = `已售 ${product.sales.toLocaleString('zh-CN')}`;
   byId('modalSellingPoint').textContent = product.sellingPoint;
   byId('modalIngredients').textContent = product.ingredients;
   byId('modalPetType').textContent = product.petType;

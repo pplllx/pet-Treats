@@ -16,6 +16,10 @@ test('商品数据包含 8 个商品且覆盖四个分类', () => {
   );
 });
 
+test('每个商品都包含非负销量', () => {
+  assert.ok(products.every((product) => Number.isFinite(product.sales) && product.sales >= 0));
+});
+
 test('购物车数量和总价按商品单价重新计算', () => {
   const cart = { 'chicken-breast': 2, 'freeze-dried-salmon': 1 };
   assert.equal(getCartCount(cart), 3);

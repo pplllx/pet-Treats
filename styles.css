@@ -98,8 +98,10 @@ h2 { margin-bottom: 0; font-size: clamp(31px, 3.5vw, 50px); line-height: 1.25; }
 .product-badge { position: absolute; top: 13px; left: 13px; border-radius: 999px; padding: 6px 9px; background: rgba(255,255,255,.83); color: var(--berry); font-family: 'SFMono-Regular', Consolas, monospace; font-size: 8px; letter-spacing: .08em; }
 .product-info { padding: 17px 4px 0; }
 .product-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.product-meta-secondary { display: inline-flex; align-items: center; gap: 9px; white-space: nowrap; }
 .product-category { margin: 0; color: var(--berry); font-family: 'SFMono-Regular', Consolas, monospace; font-size: 9px; letter-spacing: .1em; }
 .product-size { color: var(--ink-soft); font-size: 10px; }
+.product-sales { color: #8c9790; font-size: 9px; }
 .product-name { margin: 0; font-family: 'Songti SC', 'STSong', serif; font-size: 17px; font-weight: 600; letter-spacing: -.025em; }
 .product-selling { min-height: 37px; margin: 8px 0 17px; color: var(--ink-soft); font-size: 11px; line-height: 1.65; }
 .product-bottom { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
@@ -180,7 +182,9 @@ h2 { margin-bottom: 0; font-size: clamp(31px, 3.5vw, 50px); line-height: 1.25; }
 .modal-heading { border-bottom: 1px solid var(--line); padding-bottom: 21px; }
 .modal-heading .product-category { margin-bottom: 11px; }
 .modal-heading h2 { margin-bottom: 10px; font-size: 32px; }
-.modal-heading > strong { color: var(--berry); font-size: 22px; }
+.modal-price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.modal-heading > .modal-price-row strong { color: var(--berry); font-size: 22px; }
+.modal-price-row span { color: var(--ink-soft); font-size: 10px; }
 .modal-selling-point { margin: 22px 0; color: var(--ink-soft); font-size: 13px; line-height: 1.9; }
 .detail-list { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; margin: 0 0 30px; }
 .detail-list div { min-width: 0; }
