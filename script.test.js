@@ -6,6 +6,7 @@ const {
   getCartCount,
   getCartTotal,
   changeCartQuantity,
+  canDismissAuthModal,
   parseStoredAccounts,
   mergeAccountRecord,
   validateCredentials,
@@ -110,4 +111,11 @@ test('mergeAccountRecord 按用户名替换账号并保持其他记录不变', (
   assert.deepEqual(merged[0], { username: 'moss', password: '123456', addresses: [secondAddress] });
   assert.deepEqual(merged[1], accounts[1]);
   assert.deepEqual(accounts[0].addresses, [firstAddress]);
+});
+
+test('entry 门禁只能通过 forced 路径关闭', () => {
+  assert.equal(canDismissAuthModal('entry'), false);
+  assert.equal(canDismissAuthModal('entry', true), true);
+  assert.equal(canDismissAuthModal('checkout'), true);
+  assert.equal(canDismissAuthModal(null), true);
 });

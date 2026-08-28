@@ -100,3 +100,63 @@ Manual browser verification was not run in this task turn, so remaining confiden
 - `script.test.js`
 
 `script.test.js` changed because the task explicitly required TDD for any new pure logic added during the browser-integration work.
+
+## Fix Round 1
+
+### Review items addressed
+
+1. `authReason === 'entry'` is now a mandatory gate and ignores normal close button, backdrop, and Escape dismissal.
+2. Successful login and explicit guest entry now use a forced close path so the mandatory gate can still exit intentionally.
+3. Logout now reopens the mandatory entry gate.
+4. Setting a default address now restores keyboard focus to the rerendered default address card via a stable `data-address-card-id` target.
+5. Added a focused pure test for the gate-dismiss decision helper.
+
+### TDD RED
+
+Command:
+
+```bash
+node --test script.test.js
+```
+
+Output:
+
+```text
+TAP version 13
+# Subtest: entry 门禁只能通过 forced 路径关闭
+not ok 13 - entry 门禁只能通过 forced 路径关闭
+  ---
+  failureType: 'testCodeFailure'
+  error: 'canDismissAuthModal is not a function'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  ...
+1..13
+# tests 13
+# pass 12
+# fail 1
+```
+
+### TDD GREEN + verification
+
+Command:
+
+```bash
+node --test script.test.js && node --check script.js && git diff --check
+```
+
+Output:
+
+```text
+TAP version 13
+# Subtest: entry 门禁只能通过 forced 路径关闭
+ok 13 - entry 门禁只能通过 forced 路径关闭
+1..13
+# tests 13
+# pass 13
+# fail 0
+```
+
+`node --check script.js` produced no output and exited `0`.
+
+`git diff --check` produced no output and exited `0`.

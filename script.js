@@ -359,6 +359,10 @@ function canCheckout({ isGuest, cartCount, addresses }) {
   return { allowed: true, reason: null };
 }
 
+function canDismissAuthModal(reason, force = false) {
+  return force || reason !== 'entry';
+}
+
 function normalizeAccountRecord(account) {
   return {
     username: normalizeText(account?.username),
@@ -686,7 +690,7 @@ function renderAccountCenter() {
   const editingAddress = addresses.find((address) => address.id === authState.editingAddressId) || null;
 
   byId('addressList').innerHTML = addresses.map((address) => `
-    <article class="address-card ${address.isDefault ? 'is-default' : ''}">
+    <article class="address-card ${address.isDefault ? 'is-default' : ''}" data-address-card-id="${escapeHtml(address.id)}" tabindex="-1">
       <div class="address-card-head">
         <div class="address-card-name">
           <strong>${escapeHtml(address.recipient)}</strong>
@@ -734,7 +738,11 @@ function openAuthModal(reason = 'entry', trigger = document.activeElement) {
   window.requestAnimationFrame(() => byId('authUsername').focus());
 }
 
-function closeAuthModal({ restore = true, clearReason = true } = {}) {
+function closeAuthModal({ restore = true, clearReason = true, force = false } = {}) {
+  if (!canDismissAuthModal(authState.authReason, force)) {
+    return false;
+  }
+
   const modal = byId('authModal');
   modal.classList.remove('is-visible');
   modal.setAttribute('aria-hidden', 'true');
@@ -748,6 +756,8 @@ function closeAuthModal({ restore = true, clearReason = true } = {}) {
   if (restore) {
     restoreFocus('auth');
   }
+
+  return true;
 }
 
 function openAccountModal(reason = 'account', trigger = document.activeElement) {
@@ -805,6 +815,23 @@ function updateCurrentAccount(nextAccount) {
   return persistedAccount;
 }
 
+function focusAddressCard(addressId) {
+  if (!addressId) {
+    return;
+  }
+
+  window.requestAnimationFrame(() => {
+    const card = document.querySelector(`[data-address-card-id="${addressId}"]`);
+    if (card) {
+      card.focus();
+      return;
+    }
+
+    const fallback = byId('addressRecipient') || byId('accountTrigger');
+    fallback?.focus();
+  });
+}
+
 function focusAddressFieldByMessage(message) {
   if (message.includes('收货人')) {
     byId('addressRecipient').focus();
@@ -852,7 +879,7 @@ function handleAddressSubmit(event) {
 
 function resumePostAuthFlow() {
   const reason = authState.authReason;
-  closeAuthModal({ restore: false, clearReason: false });
+  closeAuthModal({ restore: false, clearReason: false, force: true });
 
   if (reason === 'account') {
     openAccountModal('account', byId('accountTrigger'));
@@ -1093,7 +1120,7 @@ function handleClick(event) {
     authState.guest = true;
     persistCurrentUser(null);
     renderAccountSummary();
-    closeAuthModal({ restore: false });
+    closeAuthModal({ restore: false, force: true });
 
     if (reason === 'checkout' && !state.cartOpen) {
       openCart(byId('checkoutButton'));
@@ -1158,6 +1185,7 @@ function handleClick(event) {
       });
       renderAccountCenter();
       setAddressMessage('默认地址已更新');
+      focusAddressCard(targetAddress.id);
       return;
     }
   }
@@ -1286,6 +1314,7 @@ if (typeof module !== 'undefined' && module.exports) {
     getCartCount,
     getCartTotal,
     changeCartQuantity,
+    canDismissAuthModal,
     parseStoredAccounts,
     mergeAccountRecord,
     validateCredentials,
