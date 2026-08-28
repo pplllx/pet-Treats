@@ -31,7 +31,8 @@ const {
   saveAddress,
   deleteAddress,
   getDefaultAddress,
-  canCheckout
+  canCheckout,
+  getCheckoutAddressSelection
 } = require('./script.js');
 
 test('商品数据包含 8 个商品且覆盖四个分类', () => {
@@ -135,6 +136,16 @@ test('游客或无地址时禁止结算，有默认地址时允许结算', () =>
   assert.equal(canCheckout({ isGuest: false, cartCount: 1, addresses: [address] }).allowed, true);
 });
 
+test('结算地址默认选中默认地址，也支持切换其他地址', () => {
+  const first = createAddress({ recipient: '林一', phone: '13800138000', region: '上海市 上海市 徐汇区', detail: '漕溪北路 1 号', isDefault: true });
+  const second = createAddress({ recipient: '林二', phone: '13900139000', region: '上海市 上海市 静安区', detail: '南京西路 2 号', isDefault: false });
+
+  assert.equal(getCheckoutAddressSelection([first, second]).selectedAddressId, first.id);
+  assert.equal(getCheckoutAddressSelection([first, second], second.id).selectedAddressId, second.id);
+  assert.equal(getCheckoutAddressSelection([first, second], 'missing').selectedAddressId, first.id);
+  assert.equal(getCheckoutAddressSelection([]).selectedAddress, null);
+});
+
 test('checkout 门禁会先关闭购物袋并保留正确的恢复意图', () => {
   const address = createAddress({ recipient: '林一', phone: '13800138000', region: '上海市 上海市 徐汇区', detail: '漕溪北路 1 号', isDefault: true });
   const guestGate = getCheckoutGate({
@@ -160,6 +171,24 @@ test('checkout 门禁会先关闭购物袋并保留正确的恢复意图', () =>
   assert.equal(addressGate.reopenCartAfterGate, true);
 });
 
+test('已有收货地址时结算先进入地址确认，而不是直接下单', () => {
+  const address = createAddress({ recipient: '林一', phone: '13800138000', region: '上海市 上海市 徐汇区', detail: '漕溪北路 1 号', isDefault: true });
+  const gate = getCheckoutGate({
+    currentUser: { username: 'moss' },
+    isGuest: false,
+    cartCount: 1,
+    addresses: [address],
+    cartOpen: true
+  });
+
+  assert.deepEqual(gate, {
+    action: 'confirm-address',
+    reason: null,
+    closeCartBeforeGate: true,
+    reopenCartAfterGate: true
+  });
+});
+
 test('checkout 门禁关闭时只在购物袋仍有商品时恢复抽屉', () => {
   assert.deepEqual(
     getGateDismissalIntent({ reason: 'checkout', reopenCartAfterGate: true, cartCount: 2 }),
@@ -177,7 +206,7 @@ test('checkout 门禁关闭时只在购物袋仍有商品时恢复抽屉', () =>
 
 test('登录后缺少默认地址时继续账户门禁而不是结束 checkout 流程', () => {
   assert.equal(getPostAuthAction({ reason: 'checkout', checkoutAllowed: false }), 'account');
-  assert.equal(getPostAuthAction({ reason: 'checkout', checkoutAllowed: true }), 'reopen-cart');
+  assert.equal(getPostAuthAction({ reason: 'checkout', checkoutAllowed: true }), 'confirm-address');
   assert.equal(getPostAuthAction({ reason: 'account', checkoutAllowed: false }), 'account');
 });
 

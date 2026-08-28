@@ -135,10 +135,13 @@ const state = {
   cart: {},
   selectedProductId: null,
   cartOpen: false,
+  checkoutAddressOpen: false,
+  checkoutSelectedAddressId: null,
   focusReturn: {
     cart: null,
     product: null,
-    success: null
+    success: null,
+    checkoutAddress: null
   }
 };
 
@@ -380,6 +383,19 @@ function getDefaultAddress(addresses) {
   return addresses.find((address) => address.isDefault) || null;
 }
 
+function getCheckoutAddressSelection(addresses, selectedAddressId = null) {
+  const availableAddresses = Array.isArray(addresses) ? addresses : [];
+  const selectedAddress = availableAddresses.find((address) => address.id === selectedAddressId)
+    || getDefaultAddress(availableAddresses)
+    || availableAddresses[0]
+    || null;
+
+  return {
+    selectedAddressId: selectedAddress?.id ?? null,
+    selectedAddress
+  };
+}
+
 function canCheckout({ isGuest, cartCount, addresses }) {
   if (cartCount <= 0) {
     return { allowed: false, reason: '购物袋为空' };
@@ -405,18 +421,16 @@ function getCheckoutGate({ currentUser, isGuest, cartCount, addresses, cartOpen 
     return { action: 'auth', reason: '登录后才能购买', closeCartBeforeGate: Boolean(cartOpen), reopenCartAfterGate: true };
   }
 
-  const checkoutState = canCheckout({ isGuest, cartCount, addresses });
-
-  if (!checkoutState.allowed) {
+  if (!Array.isArray(addresses) || addresses.length === 0) {
     return {
       action: 'account',
-      reason: checkoutState.reason,
+      reason: '请先填写收货地址',
       closeCartBeforeGate: Boolean(cartOpen),
       reopenCartAfterGate: true
     };
   }
 
-  return { action: 'checkout', reason: null, closeCartBeforeGate: false, reopenCartAfterGate: false };
+  return { action: 'confirm-address', reason: null, closeCartBeforeGate: Boolean(cartOpen), reopenCartAfterGate: true };
 }
 
 function getGateDismissalIntent({ reason, reopenCartAfterGate, cartCount }) {
@@ -429,7 +443,7 @@ function getGateDismissalIntent({ reason, reopenCartAfterGate, cartCount }) {
 
 function getPostAuthAction({ reason, checkoutAllowed }) {
   if (reason === 'account') return 'account';
-  if (reason === 'checkout') return checkoutAllowed ? 'reopen-cart' : 'account';
+  if (reason === 'checkout') return checkoutAllowed ? 'confirm-address' : 'account';
   return 'none';
 }
 
@@ -742,6 +756,7 @@ function syncBodyLock() {
     'is-locked',
     state.cartOpen
       || authState.accountOpen
+      || state.checkoutAddressOpen
       || byId('authModal').classList.contains('is-visible')
       || byId('productModal').classList.contains('is-visible')
       || byId('successModal').classList.contains('is-visible')
@@ -905,6 +920,70 @@ function renderAccountCenter() {
   renderAddressForm(editingAddress);
 }
 
+function setCheckoutAddressMessage(message = '') {
+  byId('checkoutAddressMessage').textContent = message;
+}
+
+function renderCheckoutAddressSelection(selectedAddressId = state.checkoutSelectedAddressId) {
+  const addresses = getCurrentUserAddresses();
+  const selection = getCheckoutAddressSelection(addresses, selectedAddressId);
+  const list = byId('checkoutAddressList');
+
+  state.checkoutSelectedAddressId = selection.selectedAddressId;
+  list.innerHTML = addresses.map((address) => {
+    const selected = address.id === selection.selectedAddressId;
+    return `
+      <label class="checkout-address-option ${selected ? 'is-selected' : ''}" data-checkout-address="${escapeHtml(address.id)}">
+        <input type="radio" name="checkoutAddress" value="${escapeHtml(address.id)}" ${selected ? 'checked' : ''} aria-label="选择 ${escapeHtml(address.recipient)} 的收货地址" />
+        <span class="checkout-address-option-content">
+          <span class="checkout-address-option-head"><strong>${escapeHtml(address.recipient)}</strong>${address.isDefault ? '<span class="address-badge">默认地址</span>' : ''}</span>
+          <span class="checkout-address-option-meta"><span>${escapeHtml(address.phone)}</span><span>${escapeHtml(address.region)} · ${escapeHtml(address.detail)}</span></span>
+        </span>
+      </label>
+    `;
+  }).join('');
+
+  byId('checkoutAddressEmpty').hidden = addresses.length > 0;
+  byId('confirmCheckoutAddress').disabled = !selection.selectedAddress;
+}
+
+function openCheckoutAddressModal(trigger = document.activeElement) {
+  if (!authState.currentUser) {
+    openAuthModal('checkout', trigger);
+    return;
+  }
+
+  state.focusReturn.checkoutAddress = trigger;
+  state.checkoutAddressOpen = true;
+  setCheckoutAddressMessage('');
+  renderCheckoutAddressSelection();
+
+  const modal = byId('checkoutAddressModal');
+  modal.removeAttribute('inert');
+  modal.classList.add('is-visible');
+  modal.setAttribute('aria-hidden', 'false');
+  syncBodyLock();
+
+  window.requestAnimationFrame(() => {
+    const selectedInput = modal.querySelector('input[name="checkoutAddress"]:checked');
+    (selectedInput || byId('confirmCheckoutAddress')).focus();
+  });
+}
+
+function closeCheckoutAddressModal({ restore = true } = {}) {
+  const modal = byId('checkoutAddressModal');
+  state.checkoutAddressOpen = false;
+  modal.classList.remove('is-visible');
+  modal.setAttribute('aria-hidden', 'true');
+  modal.setAttribute('inert', '');
+  setCheckoutAddressMessage('');
+  syncBodyLock();
+
+  if (restore) {
+    restoreAfterGateOrFocus('checkout', 'checkout');
+  }
+}
+
 function openAuthModal(reason = 'entry', trigger = document.activeElement) {
   const modal = byId('authModal');
   const dismissalState = getAuthDismissalState(reason);
@@ -991,6 +1070,7 @@ function openAccountModal(reason = 'account', trigger = document.activeElement) 
 
 function closeAccountModal({ restore = true, clearReason = true } = {}) {
   const reason = authState.authReason;
+  const returnToCheckoutAddress = reason === 'checkout-address';
   const modal = byId('accountModal');
   authState.accountOpen = false;
   authState.editingAddressId = null;
@@ -1007,7 +1087,11 @@ function closeAccountModal({ restore = true, clearReason = true } = {}) {
   }
 
   if (restore) {
-    restoreAfterGateOrFocus('account', reason);
+    if (returnToCheckoutAddress) {
+      openCheckoutAddressModal(authState.checkoutGate.focusTarget || state.focusReturn.checkoutAddress);
+    } else {
+      restoreAfterGateOrFocus('account', reason);
+    }
   }
 }
 
@@ -1095,8 +1179,18 @@ function handleAddressSubmit(event) {
     return;
   }
 
+  const shouldReturnToCheckout = authState.authReason === 'checkout' || authState.authReason === 'checkout-address';
+  const checkoutFocusTarget = authState.checkoutGate.focusTarget;
   resetAddressForm();
   renderAccountCenter();
+
+  if (shouldReturnToCheckout) {
+    closeAccountModal({ restore: false, clearReason: false });
+    authState.authReason = null;
+    openCheckoutAddressModal(checkoutFocusTarget);
+    return;
+  }
+
   setAddressMessage('地址已保存');
 }
 
@@ -1111,11 +1205,11 @@ function resumePostAuthFlow() {
   }
 
   if (reason === 'checkout') {
-    const checkoutState = canCheckout({
-      isGuest: false,
-      cartCount: getCartCount(state.cart),
-      addresses: getCurrentUserAddresses()
-    });
+    const addresses = getCurrentUserAddresses();
+    const checkoutState = {
+      allowed: addresses.length > 0,
+      reason: addresses.length > 0 ? null : '请先填写收货地址'
+    };
     const postAuthAction = getPostAuthAction({
       reason,
       checkoutAllowed: checkoutState.allowed
@@ -1127,8 +1221,10 @@ function resumePostAuthFlow() {
       return;
     }
 
-    if (postAuthAction === 'reopen-cart') {
-      restoreAfterGateOrFocus('auth', reason);
+    if (postAuthAction === 'confirm-address') {
+      authState.authReason = null;
+      openCheckoutAddressModal(authState.checkoutGate.focusTarget);
+      return;
     }
   }
 
@@ -1295,12 +1391,14 @@ function closeModal() {
   restoreFocus('product');
 }
 
-function openSuccessModal(trigger = document.activeElement, recipient = '') {
+function openSuccessModal(trigger = document.activeElement, address = null) {
   const modal = byId('successModal');
   state.focusReturn.success = trigger;
   const orderNumber = `MP${new Date().getFullYear()}${String(Date.now()).slice(-6)}`;
   const successMessage = modal.querySelector('.success-modal > p:not(.eyebrow)');
-  successMessage.innerHTML = `模拟订单 <strong id="orderNumber">${orderNumber}</strong> 已提交，收货人 <strong>${escapeHtml(recipient)}</strong> 已确认。等它摇着尾巴，我们下次再见。`;
+  const safeAddress = address && typeof address === 'object' ? address : { recipient: address ?? '' };
+  const addressText = [safeAddress.region, safeAddress.detail].filter(Boolean).join(' · ');
+  successMessage.innerHTML = `模拟订单 <strong id="orderNumber">${orderNumber}</strong> 已提交，收货人 <strong>${escapeHtml(safeAddress.recipient)}</strong> 已确认。${addressText ? `<br /><span class="success-address">寄往：${escapeHtml(addressText)}</span>` : ''}<br />等它摇着尾巴，我们下次再见。`;
   modal.removeAttribute('inert');
   modal.classList.add('is-visible');
   modal.setAttribute('aria-hidden', 'false');
@@ -1317,6 +1415,23 @@ function closeSuccessModal() {
   restoreFocus('success');
 }
 
+function confirmCheckoutAddress() {
+  const selection = getCheckoutAddressSelection(getCurrentUserAddresses(), state.checkoutSelectedAddressId);
+  if (!selection.selectedAddress) {
+    setCheckoutAddressMessage('请先新增或选择收货地址');
+    return;
+  }
+
+  const successFocusTarget = getPreferredCartFocusTarget(authState.checkoutGate.focusTarget || state.focusReturn.cart);
+  closeCheckoutAddressModal({ restore: false });
+  state.cart = {};
+  state.checkoutSelectedAddressId = null;
+  authState.checkoutGate.reopenCartAfterGate = false;
+  authState.checkoutGate.focusTarget = null;
+  renderCart();
+  openSuccessModal(successFocusTarget, selection.selectedAddress);
+}
+
 function checkout() {
   const checkoutGate = getCheckoutGate({
     currentUser: authState.currentUser,
@@ -1330,7 +1445,7 @@ function checkout() {
 
   const cartFocusTarget = getPreferredCartFocusTarget(state.focusReturn.cart);
 
-  if (checkoutGate.action === 'auth' || checkoutGate.action === 'account') {
+  if (checkoutGate.action === 'auth' || checkoutGate.action === 'account' || checkoutGate.action === 'confirm-address') {
     authState.checkoutGate.reopenCartAfterGate = checkoutGate.reopenCartAfterGate;
     authState.checkoutGate.focusTarget = cartFocusTarget;
   }
@@ -1350,12 +1465,9 @@ function checkout() {
     return;
   }
 
-  const defaultAddress = getDefaultAddress(getCurrentUserAddresses());
-  const successFocusTarget = cartFocusTarget;
-  state.cart = {};
-  renderCart();
-  closeCart({ restore: false });
-  openSuccessModal(successFocusTarget, defaultAddress?.recipient ?? '');
+  if (checkoutGate.action === 'confirm-address') {
+    openCheckoutAddressModal(cartFocusTarget);
+  }
 }
 
 function setCategory(category) {
@@ -1392,6 +1504,26 @@ function handleClick(event) {
 
   if (event.target.closest('[data-close-account]')) {
     closeAccountModal();
+    return;
+  }
+
+  if (event.target.closest('[data-close-checkout-address]')) {
+    closeCheckoutAddressModal();
+    return;
+  }
+
+  if (event.target.closest('[data-checkout-address]')) {
+    const addressOption = event.target.closest('[data-checkout-address]');
+    state.checkoutSelectedAddressId = addressOption.dataset.checkoutAddress;
+    renderCheckoutAddressSelection(state.checkoutSelectedAddressId);
+    return;
+  }
+
+  if (event.target.closest('#addCheckoutAddress')) {
+    closeCheckoutAddressModal({ restore: false });
+    openAccountModal('checkout-address', byId('addCheckoutAddress'));
+    resetAddressForm();
+    setAddressMessage('请填写新的收货地址');
     return;
   }
 
@@ -1558,6 +1690,11 @@ function handleClick(event) {
     return;
   }
 
+  if (event.target.closest('#confirmCheckoutAddress')) {
+    confirmCheckoutAddress();
+    return;
+  }
+
   if (event.target.closest('#modalAddButton')) {
     addToCart(state.selectedProductId);
     closeModal();
@@ -1574,6 +1711,7 @@ function handleKeydown(event) {
   if (event.key === 'Escape') {
     if (byId('authModal').classList.contains('is-visible')) closeAuthModal();
     else if (authState.accountOpen) closeAccountModal();
+    else if (state.checkoutAddressOpen) closeCheckoutAddressModal();
     else if (byId('successModal').classList.contains('is-visible')) closeSuccessModal();
     else if (byId('productModal').classList.contains('is-visible')) closeModal();
     else if (state.cartOpen) closeCart();
@@ -1582,6 +1720,7 @@ function handleKeydown(event) {
 
   if (byId('authModal').classList.contains('is-visible')) trapFocus(event, byId('authModal'));
   else if (authState.accountOpen) trapFocus(event, byId('accountModal'));
+  else if (state.checkoutAddressOpen) trapFocus(event, byId('checkoutAddressModal'));
   else if (byId('successModal').classList.contains('is-visible')) trapFocus(event, byId('successModal'));
   else if (byId('productModal').classList.contains('is-visible')) trapFocus(event, byId('productModal'));
   else if (state.cartOpen) trapFocus(event, byId('cartDrawer'));
@@ -1651,6 +1790,7 @@ if (typeof module !== 'undefined' && module.exports) {
     saveAddress,
     deleteAddress,
     getDefaultAddress,
+    getCheckoutAddressSelection,
     canCheckout
   };
 }
