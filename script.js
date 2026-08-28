@@ -183,8 +183,9 @@ function renderProducts() {
         ${product.featured ? '<span class="product-badge">本季精选</span>' : ''}
       </button>
       <div class="product-info">
-        <div class="product-meta"><p class="product-category">${escapeHtml(product.categoryLabel)}</p><span class="product-meta-secondary"><span class="product-size">${escapeHtml(product.size)}</span><span class="product-sales">已售 ${product.sales.toLocaleString('zh-CN')}</span></span></div>
+        <div class="product-meta"><p class="product-category">${escapeHtml(product.categoryLabel)}</p><span class="product-size">${escapeHtml(product.size)}</span></div>
         <h3 class="product-name">${escapeHtml(product.name)}</h3>
+        <div class="product-sales-line"><span class="product-sales-pill"><span>月销</span> ${product.sales.toLocaleString('zh-CN')}</span></div>
         <p class="product-selling">${escapeHtml(product.sellingPoint)}</p>
         <div class="product-bottom"><strong class="product-price">${money(product.price)}</strong><button class="product-add" type="button" data-add="${product.id}" aria-label="将 ${escapeHtml(product.name)} 加入购物袋">+</button></div>
       </div>
@@ -328,7 +329,7 @@ function openProductModal(productId) {
   byId('modalProductCategory').textContent = product.categoryLabel;
   byId('modalProductName').textContent = product.name;
   byId('modalProductPrice').textContent = money(product.price);
-  byId('modalSales').textContent = `已售 ${product.sales.toLocaleString('zh-CN')}`;
+  byId('modalSales').textContent = `月销 ${product.sales.toLocaleString('zh-CN')}`;
   byId('modalSellingPoint').textContent = product.sellingPoint;
   byId('modalIngredients').textContent = product.ingredients;
   byId('modalPetType').textContent = product.petType;
