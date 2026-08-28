@@ -5,7 +5,15 @@ const {
   products,
   getCartCount,
   getCartTotal,
-  changeCartQuantity
+  changeCartQuantity,
+  validateCredentials,
+  registerAccount,
+  authenticateAccount,
+  createAddress,
+  saveAddress,
+  deleteAddress,
+  getDefaultAddress,
+  canCheckout
 } = require('./script.js');
 
 test('商品数据包含 8 个商品且覆盖四个分类', () => {
@@ -29,4 +37,34 @@ test('购物车数量和总价按商品单价重新计算', () => {
 test('购物车数量减到 0 时移除商品', () => {
   const cart = { 'chicken-breast': 1 };
   assert.deepEqual(changeCartQuantity(cart, 'chicken-breast', -1), {});
+});
+
+test('注册拒绝重复账号、短密码和不一致确认密码', () => {
+  assert.equal(validateCredentials('moss', '123', '123').valid, false);
+  assert.equal(registerAccount([{ username: 'moss', password: '123456', addresses: [] }], 'moss', '654321', '654321').error, '该账号已存在');
+  assert.equal(registerAccount([], 'new-user', '123456', '654321').error, '两次输入的密码不一致');
+});
+
+test('账号注册和登录只返回匹配的账号', () => {
+  const result = registerAccount([], 'moss', '123456', '123456');
+  assert.equal(result.error, null);
+  assert.equal(authenticateAccount(result.accounts, 'moss', '123456').username, 'moss');
+  assert.equal(authenticateAccount(result.accounts, 'moss', 'wrong'), null);
+});
+
+test('地址新增、编辑、删除和默认地址保持一致', () => {
+  const first = createAddress({ recipient: '林一', phone: '13800138000', region: '上海市 上海市 徐汇区', detail: '漕溪北路 1 号', isDefault: true });
+  const second = createAddress({ recipient: '林二', phone: '13900139000', region: '上海市 上海市 静安区', detail: '南京西路 2 号', isDefault: true });
+  const saved = saveAddress([first], second);
+  assert.equal(getDefaultAddress(saved).id, second.id);
+  const edited = saveAddress(saved, { ...second, recipient: '林三', isDefault: false }, second.id);
+  assert.equal(edited.find((address) => address.id === second.id).recipient, '林三');
+  assert.equal(getDefaultAddress(deleteAddress(edited, first.id)).recipient, '林三');
+});
+
+test('游客或无地址时禁止结算，有默认地址时允许结算', () => {
+  const address = createAddress({ recipient: '林一', phone: '13800138000', region: '上海市 上海市 徐汇区', detail: '漕溪北路 1 号', isDefault: true });
+  assert.equal(canCheckout({ isGuest: true, cartCount: 1, addresses: [address] }).allowed, false);
+  assert.equal(canCheckout({ isGuest: false, cartCount: 1, addresses: [] }).allowed, false);
+  assert.equal(canCheckout({ isGuest: false, cartCount: 1, addresses: [address] }).allowed, true);
 });

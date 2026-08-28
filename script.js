@@ -165,6 +165,142 @@ function byId(id) {
   return document.getElementById(id);
 }
 
+function normalizeText(value) {
+  return String(value ?? '').trim();
+}
+
+function createUniqueId() {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+    return crypto.randomUUID();
+  }
+
+  return `address_${Date.now()}_${Math.random().toString(16).slice(2)}`;
+}
+
+function validateCredentials(username, password, confirmation) {
+  const normalizedUsername = normalizeText(username);
+  const normalizedPassword = String(password ?? '');
+  const normalizedConfirmation = confirmation === undefined ? undefined : String(confirmation ?? '');
+
+  if (!normalizedUsername) {
+    return { valid: false, message: '账号不能为空' };
+  }
+
+  if (normalizedUsername.length > 32) {
+    return { valid: false, message: '账号不能超过 32 个字符' };
+  }
+
+  if (normalizedPassword.length < 6) {
+    return { valid: false, message: '密码至少 6 位' };
+  }
+
+  if (normalizedConfirmation !== undefined && normalizedPassword !== normalizedConfirmation) {
+    return { valid: false, message: '两次输入的密码不一致' };
+  }
+
+  return { valid: true, message: '' };
+}
+
+function registerAccount(accounts, username, password, confirmation) {
+  const validation = validateCredentials(username, password, confirmation);
+  const normalizedUsername = normalizeText(username);
+
+  if (!validation.valid) {
+    return { accounts, account: null, error: validation.message };
+  }
+
+  if (accounts.some((account) => normalizeText(account.username) === normalizedUsername)) {
+    return { accounts, account: null, error: '该账号已存在' };
+  }
+
+  const account = {
+    username: normalizedUsername,
+    password: String(password ?? ''),
+    addresses: []
+  };
+
+  return { accounts: [...accounts, account], account, error: null };
+}
+
+function authenticateAccount(accounts, username, password) {
+  const normalizedUsername = normalizeText(username);
+  const normalizedPassword = String(password ?? '');
+
+  return accounts.find((account) => normalizeText(account.username) === normalizedUsername && String(account.password ?? '') === normalizedPassword) || null;
+}
+
+function createAddress(addressInput) {
+  return {
+    id: createUniqueId(),
+    recipient: normalizeText(addressInput?.recipient),
+    phone: normalizeText(addressInput?.phone),
+    region: normalizeText(addressInput?.region),
+    detail: normalizeText(addressInput?.detail),
+    isDefault: Boolean(addressInput?.isDefault)
+  };
+}
+
+function saveAddress(addresses, addressInput, editingId) {
+  const existingAddress = editingId ? addresses.find((address) => address.id === editingId) : null;
+  const normalizedAddress = createAddress(addressInput);
+  const normalizedId = editingId || addressInput?.id || normalizedAddress.id;
+  const nextIsDefault = editingId ? Boolean(addressInput?.isDefault) || Boolean(existingAddress?.isDefault) : Boolean(addressInput?.isDefault);
+  const nextAddress = { ...normalizedAddress, id: normalizedId, isDefault: nextIsDefault };
+
+  if (!editingId) {
+    if (!nextAddress.isDefault) {
+      return [...addresses, nextAddress];
+    }
+
+    return addresses.map((address) => ({ ...address, isDefault: false })).concat(nextAddress);
+  }
+
+  const nextAddresses = addresses.map((address) => {
+    if (address.id === editingId) {
+      return nextAddress;
+    }
+
+    if (nextAddress.isDefault) {
+      return { ...address, isDefault: false };
+    }
+
+    return { ...address };
+  });
+
+  return nextAddresses;
+}
+
+function deleteAddress(addresses, addressId) {
+  const removedAddress = addresses.find((address) => address.id === addressId);
+  const remainingAddresses = addresses.filter((address) => address.id !== addressId).map((address) => ({ ...address }));
+
+  if (removedAddress?.isDefault && remainingAddresses.length > 0) {
+    return remainingAddresses.map((address, index) => ({ ...address, isDefault: index === 0 }));
+  }
+
+  return remainingAddresses;
+}
+
+function getDefaultAddress(addresses) {
+  return addresses.find((address) => address.isDefault) || null;
+}
+
+function canCheckout({ isGuest, cartCount, addresses }) {
+  if (cartCount <= 0) {
+    return { allowed: false, reason: '购物袋为空' };
+  }
+
+  if (isGuest) {
+    return { allowed: false, reason: '登录后才能购买' };
+  }
+
+  if (!getDefaultAddress(Array.isArray(addresses) ? addresses : [])) {
+    return { allowed: false, reason: '请先填写收货地址' };
+  }
+
+  return { allowed: true, reason: null };
+}
+
 function renderProducts() {
   const grid = byId('productGrid');
   const visibleProducts = state.activeCategory === 'all'
@@ -485,5 +621,18 @@ if (typeof document !== 'undefined') {
 }
 
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { products, getCartCount, getCartTotal, changeCartQuantity };
+  module.exports = {
+    products,
+    getCartCount,
+    getCartTotal,
+    changeCartQuantity,
+    validateCredentials,
+    registerAccount,
+    authenticateAccount,
+    createAddress,
+    saveAddress,
+    deleteAddress,
+    getDefaultAddress,
+    canCheckout
+  };
 }
