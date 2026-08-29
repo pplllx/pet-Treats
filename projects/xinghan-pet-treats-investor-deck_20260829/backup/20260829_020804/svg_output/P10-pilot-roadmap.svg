@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="STHeiti, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF"/>
+  <path id="rule" d="M72 82H1208" stroke="#D8DDD5" stroke-width="1"/>
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#A5535B">10 · PILOT ROADMAP</text>
+  <text id="title" x="72" y="148" font-family="STSong, Georgia, serif" font-size="42" fill="#1E2924">用小范围试点，把判断变成动作</text>
+  <text id="subtitle" x="72" y="198" font-size="24" fill="#6E7B71">先选定，再试销，最后复盘扩展；不把合作一开始就做复杂。</text>
+  <rect id="step-1" x="72" y="270" width="340" height="250" rx="18" fill="#E7EEE7"/><rect id="step-2" x="470" y="270" width="340" height="250" rx="18" fill="#425A4C"/><rect id="step-3" x="868" y="270" width="340" height="250" rx="18" fill="#EFE4DF"/>
+  <text id="step-1-k" x="108" y="318" font-size="18" letter-spacing="2" fill="#A5535B">STEP 01</text><text id="step-2-k" x="506" y="318" font-size="18" letter-spacing="2" fill="#E7DFD1">STEP 02</text><text id="step-3-k" x="904" y="318" font-size="18" letter-spacing="2" fill="#A5535B">STEP 03</text>
+  <text id="step-1-title" x="108" y="376" font-family="STSong, Georgia, serif" font-size="32" fill="#1E2924">选定客群与 SKU</text><text id="step-2-title" x="506" y="376" font-family="STSong, Georgia, serif" font-size="32" fill="#F7F5EF">小范围陈列 / 试销</text><text id="step-3-title" x="904" y="376" font-family="STSong, Georgia, serif" font-size="32" fill="#1E2924">复盘补货与扩展</text>
+  <text id="step-1-copy" x="108" y="430" font-size="20" fill="#425A4C"><tspan x="108" dy="0">确认渠道客群</tspan><tspan x="108" dy="32">组合首批商品</tspan></text><text id="step-2-copy" x="506" y="430" font-size="20" fill="#E7EEE7"><tspan x="506" dy="0">观察陈列与推荐</tspan><tspan x="506" dy="32">收集真实反馈</tspan></text><text id="step-3-copy" x="904" y="430" font-size="20" fill="#425A4C"><tspan x="904" dy="0">复盘商品表现</tspan><tspan x="904" dy="32">讨论下一步扩展</tspan></text>
+  <path id="arrow-1" d="M412 394H452" stroke="#C6A97B" stroke-width="3"/><path id="arrow-2" d="M810 394H850" stroke="#C6A97B" stroke-width="3"/>
+  <rect id="bottom" x="72" y="574" width="1136" height="58" rx="29" fill="#E9E2D5"/><text id="bottom-text" x="640" y="611" text-anchor="middle" font-size="20" fill="#425A4C">复盘关注：客群偏好 · 推荐反馈 · 动销表现 · 补货节奏</text>
+  <text id="page" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#6E7B71">10 / 12</text>
+</svg>

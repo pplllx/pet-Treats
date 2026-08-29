@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="STHeiti, Arial, sans-serif" data-pptx-page-role="ending">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#425A4C"/>
+  <image id="closing-image" href="../images/training-cheese-pumpkin.jpg" x="770" y="0" width="510" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="wash" x="770" y="0" width="510" height="720" fill="#425A4C" opacity="0.18"/>
+  <path id="rule" d="M72 82H196" stroke="#D9E2D3" stroke-width="3"/>
+  <text id="kicker" x="72" y="116" font-size="18" letter-spacing="3" fill="#E7DFD1">12 · CLOSING</text>
+  <text id="title" x="72" y="250" font-family="STSong, Georgia, serif" font-size="42" fill="#F7F5EF"><tspan x="72" dy="0">用小范围试点，</tspan><tspan x="72" dy="58">把判断做实。</tspan></text>
+  <text id="subtitle" x="72" y="404" font-size="24" fill="#E7EEE7"><tspan x="72" dy="0">如果客群与品牌标准匹配，</tspan><tspan x="72" dy="36">我们从第一批 SKU 开始。</tspan></text>
+  <rect id="cta-panel" x="72" y="506" width="590" height="120" rx="18" fill="#31473C"/>
+  <text id="cta-title" x="108" y="548" font-size="20" fill="#D9E2D3">下一步</text><text id="cta-copy" x="108" y="588" font-size="20" fill="#F7F5EF">确认渠道 · 选择 SKU · 安排商务沟通</text>
+  <text id="brand" x="72" y="684" font-family="STSong, Georgia, serif" font-size="32" fill="#F7F5EF">星翰宠食</text><text id="brand-en" x="246" y="684" font-size="18" letter-spacing="4" fill="#D9E2D3">MOSS &amp; PAW</text>
+  <text id="page" data-pptx-role="page-number" x="1236" y="682" text-anchor="end" font-size="18" fill="#E7EEE7">12 / 12</text>
+</svg>

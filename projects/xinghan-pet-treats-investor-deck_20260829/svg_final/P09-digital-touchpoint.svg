@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#E8F0E9" />
+  <path id="rule" d="M72 82H1208" stroke="#CAD9CC" stroke-width="1" />
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#B25755">09 · DIGITAL TOUCHPOINT</text>
+  <text id="title" x="72" y="148" font-family="Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="700" fill="#1F2C26">线上体验，承接线下推荐</text>
+  <text id="subtitle" x="72" y="198" font-size="24" fill="#315B4B">两级筛选让商品更容易被找到，详情与地址让购买更容易完成。</text>
+  <rect id="phone" x="72" y="250" width="294" height="342" rx="28" fill="#1F2C26" /><rect id="screen" x="88" y="270" width="262" height="302" rx="16" fill="#F9F7F1" />
+  <text id="phone-brand" x="112" y="306" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24" fill="#315B4B">星翰宠食</text><rect id="filter-a" x="112" y="332" width="214" height="38" rx="19" fill="#E8F0E9" /><text id="filter-a-text" x="130" y="357" font-size="17" fill="#315B4B">猫猫　狗狗　全部宠物</text><rect id="filter-b" x="112" y="382" width="214" height="38" rx="19" fill="#F0E6D4" /><text id="filter-b-text" x="130" y="407" font-size="17" fill="#315B4B">鸡肉　冻干　训练奖励</text><rect id="mini-card" x="112" y="436" width="214" height="76" rx="14" fill="#FFFFFF" /><text id="mini-name" x="130" y="470" font-size="18" fill="#1F2C26">冻干鸡胸粒</text><text id="mini-info" x="130" y="496" font-size="15" fill="#66766C">60g · ¥49 · 查看详情</text><rect id="mini-cta" x="112" y="528" width="214" height="28" rx="14" fill="#315B4B" /><text id="mini-cta-text" x="219" y="548" text-anchor="middle" font-size="15" fill="#F9F7F1">加入购物车</text>
+  <rect id="flow-box" x="442" y="252" width="766" height="340" rx="18" fill="#F9F7F1" />
+  <text id="flow-title" x="482" y="304" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#1F2C26">消费者路径</text>
+  <path id="flow-line" d="M510 382H1146" stroke="#D9874C" stroke-width="3" /><circle id="flow-1" cx="510" cy="382" r="18" fill="#B25755" /><circle id="flow-2" cx="700" cy="382" r="18" fill="#315B4B" /><circle id="flow-3" cx="890" cy="382" r="18" fill="#315B4B" /><circle id="flow-4" cx="1146" cy="382" r="18" fill="#315B4B" />
+  <text id="flow-1-label" x="510" y="438" text-anchor="middle" font-size="20" fill="#315B4B">筛选</text><text id="flow-2-label" x="700" y="438" text-anchor="middle" font-size="20" fill="#315B4B">详情</text><text id="flow-3-label" x="890" y="438" text-anchor="middle" font-size="20" fill="#315B4B">购物车</text><text id="flow-4-label" x="1146" y="438" text-anchor="middle" font-size="20" fill="#315B4B">地址确认</text>
+  <text fill="#66766C" font-size="20" x="482" y="510">宠物分类 → 食品分类 → 成分/规格/适口性 → 数量调整 → 登录与地址管理</text><text fill="#66766C" font-size="20" x="482" y="544">让线上体验成为门店推荐之外的第二个承接触点。</text><text id="note" x="72" y="638" font-size="18" fill="#66766C">数字化体验基础，不等同于真实交易数据或渠道经营结果。</text>
+  <text id="page" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#315B4B">09 / 12</text>
+</svg>

@@ -1,0 +1,181 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "page",
+  "target": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "c0a6652b3ab038291a3ce27087dafd9d68faba3a34c79e7d0a9e32556c924484",
+    "file_count": 1,
+    "files": [
+      {
+        "file": "P03-portfolio.svg",
+        "sha256": "1f04706b77073c61de836ec5c311fbb24b0b50460e48ee779fe1c5e0aa5e3c9d"
+      }
+    ]
+  },
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "warnings": 1,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 1,
+      "issues": [
+        {
+          "file": "P03-portfolio.svg",
+          "message": "23 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"header-rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#E7DFD1": [
+        "P03-portfolio.svg"
+      ],
+      "#E9E2D5": [
+        "P03-portfolio.svg"
+      ],
+      "#EFE4DF": [
+        "P03-portfolio.svg"
+      ]
+    },
+    "fonts": {
+      "PingFang SC, Helvetica Neue, Arial, sans-serif": [
+        "P03-portfolio.svg"
+      ]
+    },
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 1,
+    "totals": {
+      "text_elements": 18,
+      "image_placements": 0,
+      "icons": 0,
+      "svg_geometry_elements": 7,
+      "preset_shapes": 0,
+      "page_frame_elements": 1,
+      "marker_uses": 0
+    },
+    "pages_with": {
+      "images": 0,
+      "icons": 0,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0
+    },
+    "geometry_elements": {
+      "circle": 0,
+      "ellipse": 0,
+      "line": 0,
+      "path": 1,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 6
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": []
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "P03-portfolio.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P03-portfolio.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "23 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"header-rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "PingFang SC, Helvetica Neue, Arial, sans-serif",
+          "Songti SC, STSong, Georgia, serif"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 9,
+        "contextual_values": {
+          "colors": [
+            "#E7DFD1",
+            "#E9E2D5",
+            "#EFE4DF"
+          ],
+          "font_families": [
+            "PingFang SC, Helvetica Neue, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "1f04706b77073c61de836ec5c311fbb24b0b50460e48ee779fe1c5e0aa5e3c9d"
+    }
+  ]
+}

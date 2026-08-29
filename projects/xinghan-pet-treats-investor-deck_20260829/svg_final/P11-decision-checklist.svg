@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#E8F0E9" />
+  <path id="rule" d="M72 82H1208" stroke="#CAD9CC" stroke-width="1" />
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#B25755">11 · DECISION CHECKLIST</text>
+  <text id="title" x="72" y="148" font-family="Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="700" fill="#1F2C26">合作前，先把五项说清楚</text>
+  <text id="subtitle" x="72" y="198" font-size="24" fill="#315B4B">把“有兴趣”变成下一次商务沟通前的明确动作。</text>
+  <rect id="check-1" x="72" y="270" width="718" height="82" rx="16" fill="#F9F7F1" /><rect id="check-2" x="72" y="376" width="718" height="82" rx="16" fill="#F9F7F1" /><rect id="check-3" x="72" y="482" width="718" height="82" rx="16" fill="#F9F7F1" />
+  <circle id="c1" cx="116" cy="311" r="20" fill="#B25755" /><circle id="c2" cx="116" cy="417" r="20" fill="#315B4B" /><circle id="c3" cx="116" cy="523" r="20" fill="#315B4B" />
+  <text id="n1" x="116" y="318" text-anchor="middle" font-size="18" fill="#F9F7F1">1</text><text id="n2" x="116" y="424" text-anchor="middle" font-size="18" fill="#F9F7F1">2</text><text id="n3" x="116" y="530" text-anchor="middle" font-size="18" fill="#F9F7F1">3</text>
+  <text id="check-1-text" x="162" y="318" font-size="24" fill="#1F2C26">确认试点渠道与客群</text><text id="check-2-text" x="162" y="424" font-size="24" fill="#1F2C26">选择首批 SKU 组合</text><text id="check-3-text" x="162" y="530" font-size="24" fill="#1F2C26">安排供货政策与商务沟通</text>
+  <rect id="right-panel" x="854" y="270" width="354" height="294" rx="18" fill="#315B4B" />
+  <text id="right-title" x="890" y="324" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#F9F7F1">待洽谈项</text>
+  <text fill="#E8F0E9" font-size="22" x="890" y="382">区域</text><text fill="#E8F0E9" font-size="22" x="890" y="422">供货价</text><text fill="#E8F0E9" font-size="22" x="890" y="462">MOQ</text><text fill="#E8F0E9" font-size="22" x="890" y="502">陈列支持</text><text fill="#E8F0E9" font-size="22" x="890" y="542">复盘机制</text><text id="note" x="72" y="634" font-size="18" fill="#66766C">所有商务政策以正式洽谈与书面确认结果为准。</text>
+  <text id="page" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#315B4B">11 / 12</text>
+</svg>

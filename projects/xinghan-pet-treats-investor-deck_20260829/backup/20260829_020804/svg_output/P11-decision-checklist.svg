@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="STHeiti, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#E7EEE7"/>
+  <path id="rule" d="M72 82H1208" stroke="#C6D4C6" stroke-width="1"/>
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#A5535B">11 · DECISION CHECKLIST</text>
+  <text id="title" x="72" y="148" font-family="STSong, Georgia, serif" font-size="42" fill="#1E2924">今天先确认三件事</text>
+  <text id="subtitle" x="72" y="198" font-size="24" fill="#425A4C">把“有兴趣”变成下一次商务沟通前的明确动作。</text>
+  <rect id="check-1" x="72" y="270" width="718" height="82" rx="16" fill="#F7F5EF"/><rect id="check-2" x="72" y="376" width="718" height="82" rx="16" fill="#F7F5EF"/><rect id="check-3" x="72" y="482" width="718" height="82" rx="16" fill="#F7F5EF"/>
+  <circle id="c1" cx="116" cy="311" r="20" fill="#A5535B"/><circle id="c2" cx="116" cy="417" r="20" fill="#425A4C"/><circle id="c3" cx="116" cy="523" r="20" fill="#425A4C"/>
+  <text id="n1" x="116" y="318" text-anchor="middle" font-size="18" fill="#F7F5EF">1</text><text id="n2" x="116" y="424" text-anchor="middle" font-size="18" fill="#F7F5EF">2</text><text id="n3" x="116" y="530" text-anchor="middle" font-size="18" fill="#F7F5EF">3</text>
+  <text id="check-1-text" x="162" y="318" font-size="24" fill="#1E2924">确认试点渠道与客群</text><text id="check-2-text" x="162" y="424" font-size="24" fill="#1E2924">选择首批 SKU 组合</text><text id="check-3-text" x="162" y="530" font-size="24" fill="#1E2924">安排供货政策与商务沟通</text>
+  <rect id="right-panel" x="854" y="270" width="354" height="294" rx="18" fill="#425A4C"/>
+  <text id="right-title" x="890" y="324" font-family="STSong, Georgia, serif" font-size="32" fill="#F7F5EF">待洽谈项</text>
+  <text id="right-list" x="890" y="382" font-size="22" fill="#E7EEE7"><tspan x="890" dy="0">区域</tspan><tspan x="890" dy="40">供货价</tspan><tspan x="890" dy="40">MOQ</tspan><tspan x="890" dy="40">陈列支持</tspan><tspan x="890" dy="40">复盘机制</tspan></text>
+  <text id="note" x="72" y="634" font-size="18" fill="#6E7B71">所有商务政策以正式洽谈与书面确认结果为准。</text>
+  <text id="page" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#425A4C">11 / 12</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" data-pptx-page-role="ending">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#425A4C"/>
+  <image id="closing-image" href="../images/training-cheese-pumpkin.jpg" x="754" y="0" width="526" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="image-wash" x="754" y="0" width="526" height="720" fill="#425A4C" opacity="0.22"/>
+  <path id="top-rule" d="M72 82H196" stroke="#D9E2D3" stroke-width="3"/>
+  <text id="kicker" x="72" y="116" font-size="18" letter-spacing="3" fill="#E7DFD1">09 · NEXT STEP</text>
+  <text id="title" x="72" y="230" font-family="Songti SC, STSong, Georgia, serif" font-size="48" fill="#F7F5EF"><tspan x="72" dy="0">一起把自然的好，</tspan><tspan x="72" dy="68">带到更多宠物身边。</tspan></text>
+  <text id="intro" x="72" y="386" font-size="24" fill="#E7EEE7">如果客群与品牌标准匹配，</text>
+  <text id="intro-2" x="72" y="424" font-size="24" fill="#E7EEE7">邀请你从第一批 SKU 开始。</text>
+  <rect id="cta-panel" x="72" y="488" width="578" height="140" rx="18" fill="#31473C"/>
+  <text id="cta-title" x="108" y="530" font-size="20" fill="#D9E2D3">下一步，确认三件事</text>
+  <text id="cta-list" x="108" y="572" font-size="20" fill="#F7F5EF"><tspan x="108" dy="0">确认试点渠道与客群　·　选择首批 SKU</tspan><tspan x="108" dy="32">安排供货政策与商务沟通</tspan></text>
+  <text id="brand-lockup" x="72" y="684" font-family="Songti SC, STSong, Georgia, serif" font-size="26" fill="#F7F5EF">星翰宠食</text>
+  <text id="brand-sub" x="238" y="684" font-size="18" letter-spacing="4" fill="#D9E2D3">MOSS &amp; PAW</text>
+  <text id="page-number" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#E7EEE7">09 / 09</text>
+</svg>

@@ -1,0 +1,280 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/exports/xinghan-pet-treats-investor-deck_20260829_020804.pptx",
+    "bytes": 3403755
+  },
+  "source": {
+    "svg_slide_count": 12,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "565da3572d4ae3be09c79bccd49af0ebfed498f000c8e5358b0fc6814728f5d4",
+      "file_count": 12,
+      "files": [
+        {
+          "file": "P01-cover.svg",
+          "sha256": "f6c49380a930804888bdb9f9ffcfff6a4e4e710ebd3b994277c3681aceefa8df"
+        },
+        {
+          "file": "P02-summary.svg",
+          "sha256": "b1abc79a285c414e96070ed9cc637cb7ef8b1d24be490a057e3316ad9acf6619"
+        },
+        {
+          "file": "P03-brand-standard.svg",
+          "sha256": "fdffde1f7273de985b3cbca840509c95e8a3d884471f8796cf7d0540f868d5ac"
+        },
+        {
+          "file": "P04-portfolio.svg",
+          "sha256": "fe5184432aa4b026a9351ea9d46e3ff465fcf322c52f3ff66c1d3c3ac17361fc"
+        },
+        {
+          "file": "P05-selected-skus.svg",
+          "sha256": "fa4724a5bdd09cf5e09200edab412a96ab78943c7b646c04d443cb651e668bdf"
+        },
+        {
+          "file": "P06-channel-scenes.svg",
+          "sha256": "9c870e82c0f8ca583e4a013958a461e823c2d27c1b2e1210f8fbced68b8d83e2"
+        },
+        {
+          "file": "P07-cooperation-packages.svg",
+          "sha256": "60a709cce993b42b6f031be18870c564c5411d9fb73951c99d7774158896233e"
+        },
+        {
+          "file": "P08-responsibilities.svg",
+          "sha256": "59e5492cde29b62e595e1c3579c4e832d74854a680722a42debc7cd7ce85f92b"
+        },
+        {
+          "file": "P09-digital-touchpoint.svg",
+          "sha256": "bc95fa3e9afbac2241dc473b4ecf11f22e0b8a7b6dfaee34b8d17bf5b4c12420"
+        },
+        {
+          "file": "P10-pilot-roadmap.svg",
+          "sha256": "3f68a671d18875f556cd36397cecdffd96a6376c4dcf064061abb10fa2b3a006"
+        },
+        {
+          "file": "P11-decision-checklist.svg",
+          "sha256": "d0824a68fd3771c38f38d02b8793b17a4f6ee2d345d64c4aad10d41d18822239"
+        },
+        {
+          "file": "P12-closing.svg",
+          "sha256": "43b140118c967192e968d39b67716fa9075c08e7bec7d6d193180ad65a95eaaa"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 12,
+    "notes": 0,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/validation/svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "565da3572d4ae3be09c79bccd49af0ebfed498f000c8e5358b0fc6814728f5d4",
+      "file_count": 12,
+      "files": [
+        {
+          "file": "P01-cover.svg",
+          "sha256": "f6c49380a930804888bdb9f9ffcfff6a4e4e710ebd3b994277c3681aceefa8df"
+        },
+        {
+          "file": "P02-summary.svg",
+          "sha256": "b1abc79a285c414e96070ed9cc637cb7ef8b1d24be490a057e3316ad9acf6619"
+        },
+        {
+          "file": "P03-brand-standard.svg",
+          "sha256": "fdffde1f7273de985b3cbca840509c95e8a3d884471f8796cf7d0540f868d5ac"
+        },
+        {
+          "file": "P04-portfolio.svg",
+          "sha256": "fe5184432aa4b026a9351ea9d46e3ff465fcf322c52f3ff66c1d3c3ac17361fc"
+        },
+        {
+          "file": "P05-selected-skus.svg",
+          "sha256": "fa4724a5bdd09cf5e09200edab412a96ab78943c7b646c04d443cb651e668bdf"
+        },
+        {
+          "file": "P06-channel-scenes.svg",
+          "sha256": "9c870e82c0f8ca583e4a013958a461e823c2d27c1b2e1210f8fbced68b8d83e2"
+        },
+        {
+          "file": "P07-cooperation-packages.svg",
+          "sha256": "60a709cce993b42b6f031be18870c564c5411d9fb73951c99d7774158896233e"
+        },
+        {
+          "file": "P08-responsibilities.svg",
+          "sha256": "59e5492cde29b62e595e1c3579c4e832d74854a680722a42debc7cd7ce85f92b"
+        },
+        {
+          "file": "P09-digital-touchpoint.svg",
+          "sha256": "bc95fa3e9afbac2241dc473b4ecf11f22e0b8a7b6dfaee34b8d17bf5b4c12420"
+        },
+        {
+          "file": "P10-pilot-roadmap.svg",
+          "sha256": "3f68a671d18875f556cd36397cecdffd96a6376c4dcf064061abb10fa2b3a006"
+        },
+        {
+          "file": "P11-decision-checklist.svg",
+          "sha256": "d0824a68fd3771c38f38d02b8793b17a4f6ee2d345d64c4aad10d41d18822239"
+        },
+        {
+          "file": "P12-closing.svg",
+          "sha256": "43b140118c967192e968d39b67716fa9075c08e7bec7d6d193180ad65a95eaaa"
+        }
+      ]
+    },
+    "summary": {
+      "total": 12,
+      "passed": 0,
+      "warnings": 12,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 12,
+        "issues": [
+          {
+            "file": "P01-cover.svg",
+            "message": "12 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"hero-field\">, <image id=\"hero-image\">, <rect id=\"hero-wash\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "P02-summary.svg",
+            "message": "18 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "P03-brand-standard.svg",
+            "message": "15 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "P04-portfolio.svg",
+            "message": "30 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "P05-selected-skus.svg",
+            "message": "25 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "P06-channel-scenes.svg",
+            "message": "22 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "P07-cooperation-packages.svg",
+            "message": "45 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "P08-responsibilities.svg",
+            "message": "14 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "P09-digital-touchpoint.svg",
+            "message": "29 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "P10-pilot-roadmap.svg",
+            "message": "20 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "P11-decision-checklist.svg",
+            "message": "20 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          },
+          {
+            "file": "P12-closing.svg",
+            "message": "11 ungrouped top-level Slide-local element(s) in svg_output (<image id=\"closing-image\">, <rect id=\"wash\">, <path id=\"rule\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "STHeiti, Arial, sans-serif",
+        "STSong, Georgia, serif"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 6,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/backup/20260829_020804/svg_output",
+  "conversion_trace_path": null
+}

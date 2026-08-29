@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#E8F0E9" />
+  <path id="rule" d="M72 82H1208" stroke="#CAD9CC" stroke-width="1" />
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#B25755">03 · BRAND STANDARD</text>
+  <text id="title" x="72" y="148" font-family="Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="700" fill="#1F2C26">天然不是装饰，是门店可讲清的商品标准</text>
+  <text id="subtitle" x="72" y="198" font-size="24" fill="#315B4B">品牌表达越清楚，渠道推荐越容易发生。</text>
+  <rect id="left-panel" x="72" y="260" width="360" height="310" rx="18" fill="#315B4B" />
+  <text id="left-title" x="108" y="318" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#F9F7F1">把自然的好</text>
+  <text fill="#E8F0E9" font-size="24" x="108" y="382">留给最亲爱的它。</text><text fill="#E8F0E9" font-size="24" x="108" y="426">单一原料</text><text fill="#E8F0E9" font-size="24" x="108" y="464">低温慢烘</text><text fill="#E8F0E9" font-size="24" x="108" y="502">不添加香精</text><rect id="right-panel" x="472" y="260" width="736" height="310" rx="18" fill="#F9F7F1" />
+  <text id="standard-1" x="512" y="332" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#1F2C26">01　看得见的原料</text>
+  <text id="standard-1-copy" x="512" y="372" font-size="18" fill="#66766C">不藏成分，不做复杂配方。</text>
+  <path id="line-1" d="M512 402H1168" stroke="#D8D9D1" stroke-width="1" />
+  <text id="standard-2" x="512" y="452" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#1F2C26">02　慢一点的工艺</text>
+  <text id="standard-2-copy" x="512" y="492" font-size="18" fill="#66766C">用低温慢烘，把自然质感留在每一口。</text>
+  <path id="line-2" d="M512 522H1168" stroke="#D8D9D1" stroke-width="1" />
+  <text id="bottom" x="72" y="636" font-size="24" fill="#315B4B">03　刚刚好的日常：从奖励、训练到洁齿，覆盖真实发生的宠物时刻。</text>
+  <text id="page" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#315B4B">03 / 12</text>
+</svg>

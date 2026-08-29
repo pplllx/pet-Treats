@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="STHeiti, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF"/>
+  <path id="rule" d="M72 82H1208" stroke="#D8DDD5" stroke-width="1"/>
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#A5535B">08 · WORKING MODEL</text>
+  <text id="title" x="72" y="148" font-family="STSong, Georgia, serif" font-size="42" fill="#1E2924">合作开始后，双方各自把一件事做好</text>
+  <text id="subtitle" x="72" y="198" font-size="24" fill="#6E7B71">品牌负责把产品讲清楚，渠道负责把真实反馈带回来。</text>
+  <rect id="brand-side" x="72" y="262" width="526" height="304" rx="18" fill="#425A4C"/><rect id="channel-side" x="682" y="262" width="526" height="304" rx="18" fill="#E7EEE7"/>
+  <text id="brand-title" x="108" y="318" font-family="STSong, Georgia, serif" font-size="32" fill="#F7F5EF">星翰宠食提供</text><text id="channel-title" x="718" y="318" font-family="STSong, Georgia, serif" font-size="32" fill="#1E2924">合作渠道反馈</text>
+  <path id="brand-line" d="M108 344H562" stroke="#A9BE9F" stroke-width="1"/><path id="channel-line" d="M718 344H1172" stroke="#C6D4C6" stroke-width="1"/>
+  <text id="brand-list" x="108" y="392" font-size="22" fill="#E7EEE7"><tspan x="108" dy="0">样品与图文素材</tspan><tspan x="108" dy="42">基础商品培训与推荐话术</tspan><tspan x="108" dy="42">主推组合与活动方案</tspan><tspan x="108" dy="42">复盘所需的商品资料</tspan></text>
+  <text id="channel-list" x="718" y="392" font-size="22" fill="#425A4C"><tspan x="718" dy="0">陈列与推荐发生的记录</tspan><tspan x="718" dy="42">客群反馈与商品偏好</tspan><tspan x="718" dy="42">动销与补货节奏</tspan><tspan x="718" dy="42">下一轮扩展建议</tspan></text>
+  <rect id="shared-bar" x="72" y="608" width="1136" height="50" rx="25" fill="#E9E2D5"/>
+  <text id="shared-text" x="640" y="641" text-anchor="middle" font-size="20" fill="#425A4C">共同复盘：什么卖得动，为什么，下一步怎么扩。</text>
+  <text id="page" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#6E7B71">08 / 12</text>
+</svg>

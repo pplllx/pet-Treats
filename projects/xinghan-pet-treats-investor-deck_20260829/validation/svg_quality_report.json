@@ -1,0 +1,1091 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "56a28d3a85a27cc155021e960a8ea73082e4ae6610735a4610be6faec13c6202",
+    "file_count": 12,
+    "files": [
+      {
+        "file": "P01-cover.svg",
+        "sha256": "45d754ea3a0ef39f5663ca105f3d95beaeda7d07776e6d689e58a7683208dfe9"
+      },
+      {
+        "file": "P02-summary.svg",
+        "sha256": "8ecc835cf1c48aff23be756b23c3b6925fc18b876acd04566c99f93ab1646bbd"
+      },
+      {
+        "file": "P03-brand-standard.svg",
+        "sha256": "1cbabba920df43422646d9e608a6cf4af5a6ec62f4753d399bb32f788c534024"
+      },
+      {
+        "file": "P04-portfolio.svg",
+        "sha256": "83a6080e758bf7055fca36b8f5a9a08f143a3d8d2ea5921b00e096b19c1ed363"
+      },
+      {
+        "file": "P05-selected-skus.svg",
+        "sha256": "daa6bef3c62d1f8a9bfac1e6746ee599095f00fb0013626453288facb49c8882"
+      },
+      {
+        "file": "P06-channel-scenes.svg",
+        "sha256": "cc91bb831d4dca276ae786ed7afcde0722194b72b28eee430d10140a7dded3aa"
+      },
+      {
+        "file": "P07-cooperation-packages.svg",
+        "sha256": "7c2285396ef69fd32cd86550afa41d41949776ca0856ac04f28831651a720cbf"
+      },
+      {
+        "file": "P08-responsibilities.svg",
+        "sha256": "ec9b7fea8a93a378ff69a729a4da80d75fafadfbba572b16df8ecd7c388a39f9"
+      },
+      {
+        "file": "P09-digital-touchpoint.svg",
+        "sha256": "4a05ed0d203bbd7a2c7e5c4edceff81736537890f1da7f2afbfe0c7072d1785e"
+      },
+      {
+        "file": "P10-pilot-roadmap.svg",
+        "sha256": "c35ec291693efeebf103a22bbff7bc5c8e2cf184980192fbe9012d389565a8e7"
+      },
+      {
+        "file": "P11-decision-checklist.svg",
+        "sha256": "87e2639879f355614b6d7ed4e90703c3d8014652f01b08a54ca8b6ed57f0e1de"
+      },
+      {
+        "file": "P12-closing.svg",
+        "sha256": "ccbbd8f7e577bb3247093605e38f05b6aba68bd46ce121c189348a021754213b"
+      }
+    ]
+  },
+  "summary": {
+    "total": 12,
+    "passed": 0,
+    "warnings": 12,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 24,
+      "issues": [
+        {
+          "file": "P01-cover.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples: brand:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P01-cover.svg",
+          "message": "12 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"hero-field\">, <image id=\"hero-image\">, <rect id=\"hero-wash\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P02-summary.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; head-1:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; head-2:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P02-summary.svg",
+          "message": "18 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P03-brand-standard.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; left-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; standard-1:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P03-brand-standard.svg",
+          "message": "15 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P04-portfolio.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P04-portfolio.svg",
+          "message": "30 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P05-selected-skus.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (5 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; sku-1-name:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; sku-2-name:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P05-selected-skus.svg",
+          "message": "25 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P06-channel-scenes.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (5 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; s1-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; s2-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P06-channel-scenes.svg",
+          "message": "22 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P07-cooperation-packages.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P07-cooperation-packages.svg",
+          "message": "45 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P08-responsibilities.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; brand-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; channel-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P08-responsibilities.svg",
+          "message": "14 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P09-digital-touchpoint.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; phone-brand:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; flow-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P09-digital-touchpoint.svg",
+          "message": "29 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P10-pilot-roadmap.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; step-1-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; step-2-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P10-pilot-roadmap.svg",
+          "message": "20 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P11-decision-checklist.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; right-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P11-decision-checklist.svg",
+          "message": "20 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        },
+        {
+          "file": "P12-closing.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; brand:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "P12-closing.svg",
+          "message": "11 ungrouped top-level Slide-local element(s) in svg_output (<image id=\"closing-image\">, <rect id=\"wash\">, <path id=\"rule\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#294B3D": [
+        "P12-closing.svg"
+      ],
+      "#6B8B75": [
+        "P07-cooperation-packages.svg"
+      ],
+      "#9CAF98": [
+        "P08-responsibilities.svg"
+      ],
+      "#CAD9CC": [
+        "P03-brand-standard.svg",
+        "P06-channel-scenes.svg",
+        "P08-responsibilities.svg",
+        "P09-digital-touchpoint.svg",
+        "P11-decision-checklist.svg"
+      ],
+      "#E6F0E5": [
+        "P05-selected-skus.svg",
+        "P12-closing.svg"
+      ],
+      "#E7DFD1": [
+        "P02-summary.svg",
+        "P06-channel-scenes.svg",
+        "P10-pilot-roadmap.svg",
+        "P12-closing.svg"
+      ],
+      "#F0E6D4": [
+        "P04-portfolio.svg",
+        "P05-selected-skus.svg",
+        "P08-responsibilities.svg",
+        "P09-digital-touchpoint.svg",
+        "P10-pilot-roadmap.svg"
+      ],
+      "#F2DED2": [
+        "P02-summary.svg",
+        "P04-portfolio.svg",
+        "P05-selected-skus.svg",
+        "P10-pilot-roadmap.svg"
+      ],
+      "#F4F7F1": [
+        "P07-cooperation-packages.svg"
+      ],
+      "#FFF7EE": [
+        "P07-cooperation-packages.svg"
+      ],
+      "#FFFFFF": [
+        "P07-cooperation-packages.svg",
+        "P09-digital-touchpoint.svg"
+      ]
+    },
+    "fonts": {
+      "Microsoft YaHei, Arial, sans-serif": [
+        "P01-cover.svg",
+        "P02-summary.svg",
+        "P03-brand-standard.svg",
+        "P04-portfolio.svg",
+        "P05-selected-skus.svg",
+        "P06-channel-scenes.svg",
+        "P07-cooperation-packages.svg",
+        "P08-responsibilities.svg",
+        "P09-digital-touchpoint.svg",
+        "P10-pilot-roadmap.svg",
+        "P11-decision-checklist.svg",
+        "P12-closing.svg"
+      ]
+    },
+    "sizes": {
+      "15": [
+        "P09-digital-touchpoint.svg"
+      ]
+    }
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 12,
+    "totals": {
+      "text_elements": 179,
+      "image_placements": 6,
+      "icons": 0,
+      "svg_geometry_elements": 100,
+      "preset_shapes": 0,
+      "page_frame_elements": 12,
+      "marker_uses": 0
+    },
+    "pages_with": {
+      "images": 3,
+      "icons": 0,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0
+    },
+    "geometry_elements": {
+      "circle": 7,
+      "ellipse": 0,
+      "line": 0,
+      "path": 19,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 74
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.0117,
+      0.3984
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "P01-cover.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P01-cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples: brand:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "12 ungrouped top-level Slide-local element(s) in svg_output (<rect id=\"hero-field\">, <image id=\"hero-image\">, <rect id=\"hero-wash\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 8,
+          "images": {
+            "placements": 1,
+            "files": [
+              "hero-moss-paw.jpg"
+            ],
+            "max_frame_share": 0.2325
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 8,
+        "tspan_elements": 4,
+        "contextual_values": {
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "45d754ea3a0ef39f5663ca105f3d95beaeda7d07776e6d689e58a7683208dfe9"
+    },
+    {
+      "file": "P02-summary.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P02-summary.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; head-1:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; head-2:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "18 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 6,
+        "contextual_values": {
+          "colors": [
+            "#E7DFD1",
+            "#F2DED2"
+          ],
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "8ecc835cf1c48aff23be756b23c3b6925fc18b876acd04566c99f93ab1646bbd"
+    },
+    {
+      "file": "P03-brand-standard.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P03-brand-standard.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; left-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; standard-1:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "15 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 11,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 3
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 11,
+        "tspan_elements": 4,
+        "contextual_values": {
+          "colors": [
+            "#CAD9CC"
+          ],
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "1cbabba920df43422646d9e608a6cf4af5a6ec62f4753d399bb32f788c534024"
+    },
+    {
+      "file": "P04-portfolio.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P04-portfolio.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "30 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 25,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 25,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F0E6D4",
+            "#F2DED2"
+          ],
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "83a6080e758bf7055fca36b8f5a9a08f143a3d8d2ea5921b00e096b19c1ed363"
+    },
+    {
+      "file": "P05-selected-skus.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P05-selected-skus.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (5 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; sku-1-name:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; sku-2-name:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "25 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 4,
+            "files": [
+              "chicken-breast.jpg",
+              "dental-seaweed-stick.jpg",
+              "freeze-dried-chicken.jpg",
+              "training-chicken-bites.jpg"
+            ],
+            "max_frame_share": 0.0117
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#E6F0E5",
+            "#F0E6D4",
+            "#F2DED2"
+          ],
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "daa6bef3c62d1f8a9bfac1e6746ee599095f00fb0013626453288facb49c8882"
+    },
+    {
+      "file": "P06-channel-scenes.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P06-channel-scenes.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (5 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; s1-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; s2-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "22 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 8,
+        "contextual_values": {
+          "colors": [
+            "#CAD9CC",
+            "#E7DFD1"
+          ],
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "cc91bb831d4dca276ae786ed7afcde0722194b72b28eee430d10140a7dded3aa"
+    },
+    {
+      "file": "P07-cooperation-packages.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P07-cooperation-packages.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "45 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 25,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 21,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 25,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#6B8B75",
+            "#F4F7F1",
+            "#FFF7EE",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "7c2285396ef69fd32cd86550afa41d41949776ca0856ac04f28831651a720cbf"
+    },
+    {
+      "file": "P08-responsibilities.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P08-responsibilities.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; brand-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; channel-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "14 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 9,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 3
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 9,
+        "tspan_elements": 8,
+        "contextual_values": {
+          "colors": [
+            "#9CAF98",
+            "#CAD9CC",
+            "#F0E6D4"
+          ],
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "ec9b7fea8a93a378ff69a729a4da80d75fafadfbba572b16df8ecd7c388a39f9"
+    },
+    {
+      "file": "P09-digital-touchpoint.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P09-digital-touchpoint.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; phone-brand:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; flow-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "29 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 4,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 2
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 2,
+        "contextual_values": {
+          "colors": [
+            "#CAD9CC",
+            "#F0E6D4",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "15": 2
+        }
+      },
+      "passed": true,
+      "source_sha256": "4a05ed0d203bbd7a2c7e5c4edceff81736537890f1da7f2afbfe0c7072d1785e"
+    },
+    {
+      "file": "P10-pilot-roadmap.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P10-pilot-roadmap.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; step-1-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; step-2-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "20 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 3
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 6,
+        "contextual_values": {
+          "colors": [
+            "#E7DFD1",
+            "#F0E6D4",
+            "#F2DED2"
+          ],
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "c35ec291693efeebf103a22bbff7bc5c8e2cf184980192fbe9012d389565a8e7"
+    },
+    {
+      "file": "P11-decision-checklist.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P11-decision-checklist.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; right-title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "20 ungrouped top-level Slide-local element(s) in svg_output (<path id=\"rule\">, <text id=\"kicker\">, <text id=\"title\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 13,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 3,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 13,
+        "tspan_elements": 5,
+        "contextual_values": {
+          "colors": [
+            "#CAD9CC"
+          ],
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "87e2639879f355614b6d7ed4e90703c3d8014652f01b08a54ca8b6ed57f0e1de"
+    },
+    {
+      "file": "P12-closing.svg",
+      "path": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/projects/xinghan-pet-treats-investor-deck_20260829/svg_output/P12-closing.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples: title:font-family 'Microsoft YaHei, Arial, sans-serif' -> None; brand:font-family 'Microsoft YaHei, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace` and rerun the final gate, or leave the explicit form)",
+        "11 ungrouped top-level Slide-local element(s) in svg_output (<image id=\"closing-image\">, <rect id=\"wash\">, <path id=\"rule\">, ...); group only logical content units in a top-level <g id=\"...\">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as \"background\" or \"decoration\""
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 8,
+          "images": {
+            "placements": 1,
+            "files": [
+              "training-cheese-pumpkin.jpg"
+            ],
+            "max_frame_share": 0.3984
+          },
+          "icons": 0,
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 8,
+        "tspan_elements": 4,
+        "contextual_values": {
+          "colors": [
+            "#294B3D",
+            "#E6F0E5",
+            "#E7DFD1"
+          ],
+          "font_families": [
+            "Microsoft YaHei, Arial, sans-serif"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "ccbbd8f7e577bb3247093605e38f05b6aba68bd46ce121c189348a021754213b"
+    }
+  ]
+}

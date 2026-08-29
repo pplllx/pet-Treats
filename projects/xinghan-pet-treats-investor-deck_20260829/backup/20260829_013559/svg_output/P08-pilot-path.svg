@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF"/>
+  <path id="header-rule" d="M72 82H1208" stroke="#D8DDD5" stroke-width="1"/>
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#A5535B">08 · PILOT PATH</text>
+  <text id="title" x="72" y="148" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#1E2924">先试点，再一起把答案做实</text>
+  <text id="intro" x="72" y="198" font-size="24" fill="#6E7B71">用小范围反馈，把商品选择、陈列和补货讨论建立在真实场景上。</text>
+  <path id="path-line" d="M170 332H1110" stroke="#C6A97B" stroke-width="3"/>
+  <circle id="node-1" cx="170" cy="332" r="26" fill="#A5535B"/><circle id="node-2" cx="640" cy="332" r="26" fill="#425A4C"/><circle id="node-3" cx="1110" cy="332" r="26" fill="#425A4C"/>
+  <text id="node-num-1" x="170" y="341" text-anchor="middle" font-size="20" fill="#F7F5EF">01</text><text id="node-num-2" x="640" y="341" text-anchor="middle" font-size="20" fill="#F7F5EF">02</text><text id="node-num-3" x="1110" y="341" text-anchor="middle" font-size="20" fill="#F7F5EF">03</text>
+  <text id="stage-1" x="170" y="414" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#1E2924">选定客群与 SKU</text><text id="stage-2" x="640" y="414" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#1E2924">小范围陈列 / 试销</text><text id="stage-3" x="1110" y="414" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#1E2924">复盘补货与扩展</text>
+  <text id="stage-copy-1" x="170" y="462" text-anchor="middle" font-size="18" fill="#6E7B71"><tspan x="170" dy="0">确认渠道客群</tspan><tspan x="170" dy="28">组合首批商品</tspan></text><text id="stage-copy-2" x="640" y="462" text-anchor="middle" font-size="18" fill="#6E7B71"><tspan x="640" dy="0">观察陈列与推荐</tspan><tspan x="640" dy="28">收集真实反馈</tspan></text><text id="stage-copy-3" x="1110" y="462" text-anchor="middle" font-size="18" fill="#6E7B71"><tspan x="1110" dy="0">复盘商品表现</tspan><tspan x="1110" dy="28">讨论下一步扩展</tspan></text>
+  <rect id="talk-panel" x="72" y="554" width="1136" height="82" rx="18" fill="#E7EEE7"/>
+  <text id="talk-title" x="104" y="604" font-size="20" fill="#425A4C">待洽谈项</text>
+  <text id="talk-copy" x="274" y="604" font-size="20" fill="#1E2924">区域　·　供货价　·　MOQ　·　陈列支持　·　复盘机制</text>
+  <text id="page-number" data-pptx-role="page-number" x="1208" y="674" text-anchor="end" font-size="18" fill="#6E7B71">08 / 09</text>
+</svg>

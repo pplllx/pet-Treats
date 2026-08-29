@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="cover">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F9F7F1"/>
+  <rect id="hero-field" x="820" y="0" width="460" height="720" fill="#315B4B"/>
+  <image id="hero-image" href="../images/hero-moss-paw.jpg" x="864" y="72" width="372" height="576" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="hero-wash" x="864" y="72" width="372" height="576" fill="#315B4B" opacity="0.1"/>
+  <path id="rule" d="M72 82H196" stroke="#B25755" stroke-width="3"/>
+  <text id="eyebrow" x="72" y="116" font-size="18" letter-spacing="4" fill="#B25755">MOSS &amp; PAW · CHANNEL PARTNERSHIP</text>
+  <text id="brand" x="72" y="218" font-family="Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="700" fill="#1F2C26">星翰宠食</text>
+  <text id="brand-en" x="72" y="252" font-size="18" letter-spacing="5" fill="#315B4B">MOSS &amp; PAW</text>
+  <text id="title" x="72" y="356" font-family="Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="700" fill="#1F2C26"><tspan x="72" dy="0">一个更清晰的渠道合作</tspan><tspan x="72" dy="58">起点。</tspan></text>
+  <text id="subtitle" x="72" y="492" font-size="24" fill="#66766C"><tspan x="72" dy="0">把自然的好，带到更多宠物身边。</tspan><tspan x="72" dy="36">寻找第一批渠道共创伙伴。</tspan></text>
+  <rect id="cta" x="72" y="590" width="228" height="54" rx="27" fill="#315B4B"/>
+  <text id="cta-text" x="186" y="625" text-anchor="middle" font-size="18" fill="#F9F7F1">招商合作提案</text>
+  <text id="footer" x="864" y="680" font-size="18" fill="#E8F0E9">看得见的原料 · 慢一点的工艺 · 刚刚好的日常</text>
+  <text id="page" data-pptx-role="page-number" x="1236" y="682" text-anchor="end" font-size="18" fill="#E8F0E9">01 / 12</text>
+</svg>

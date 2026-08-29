@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="ending">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#315B4B"/>
+  <image id="closing-image" href="../images/training-cheese-pumpkin.jpg" x="770" y="0" width="510" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="wash" x="770" y="0" width="510" height="720" fill="#315B4B" opacity="0.18"/>
+  <path id="rule" d="M72 82H196" stroke="#E6F0E5" stroke-width="3"/>
+  <text id="kicker" x="72" y="116" font-size="18" letter-spacing="3" fill="#E7DFD1">12 · CLOSING</text>
+  <text id="title" x="72" y="250" font-family="Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="700" fill="#F9F7F1"><tspan x="72" dy="0">如果合适，就从试点</tspan><tspan x="72" dy="58">开始。</tspan></text>
+  <text id="subtitle" x="72" y="404" font-size="24" fill="#E8F0E9"><tspan x="72" dy="0">如果客群与品牌标准匹配，</tspan><tspan x="72" dy="36">我们从第一批 SKU 开始。</tspan></text>
+  <rect id="cta-panel" x="72" y="506" width="590" height="120" rx="18" fill="#294B3D"/>
+  <text id="cta-title" x="108" y="548" font-size="20" fill="#E6F0E5">下一步</text><text id="cta-copy" x="108" y="588" font-size="20" fill="#F9F7F1">确认渠道 · 选择 SKU · 安排商务沟通</text>
+  <text id="brand" x="72" y="684" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#F9F7F1">星翰宠食</text><text id="brand-en" x="246" y="684" font-size="18" letter-spacing="4" fill="#E6F0E5">MOSS &amp; PAW</text>
+  <text id="page" data-pptx-role="page-number" x="1236" y="682" text-anchor="end" font-size="18" fill="#E8F0E9">12 / 12</text>
+</svg>

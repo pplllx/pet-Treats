@@ -1,0 +1,67 @@
+{
+  "primary_language": "zh-CN",
+  "canvas": "ppt169",
+  "audience": "宠物门店、宠物服务机构、精选零售渠道与区域经销合作方；他们关心产品差异、动销场景和合作落地方式。",
+  "communication_intent": "先建立星翰宠食的品牌与产品理解，再证明线上购买体验和商品组织能力，最后推动渠道方进入小范围试点合作与下一轮商务沟通。",
+  "audience_outcome": "合作方能清楚判断品牌是否适合自己的客群与场景，并决定是否启动试点、选择首批 SKU 和补充供货政策讨论。",
+  "core_message": "星翰宠食用看得见的原料、克制的天然表达和顺畅的数字购买体验，构成一个值得渠道共同试点的宠物零食品牌基础。",
+  "delivery_context": "主要为有主讲的 12 分钟招商介绍；次要作为会后独立阅读的品牌与合作预沟通材料。",
+  "artifact_afterlife": "用于招商初次沟通、渠道方内部转发和后续商务会议的共同底稿；供货价、起订量、区域政策等留待正式洽谈确认。",
+  "content_divergence": "保留官网的品牌语气和商品事实，重新组织为渠道方易读的招商叙事；不补写来源中没有的经营数据或合作承诺。",
+  "delivery_purpose": "balanced",
+  "page_count": "9",
+  "mode": "custom",
+  "mode_behavior": "以品牌命题→产品组合→数字体验→试点路径为单线叙事；每页先给渠道方一个判断，再用商品事实、界面能力或合作动作展开。",
+  "visual_style": "custom",
+  "visual_style_behavior": "采用高端天然的编辑式栅格：暖白底、大标题、细规则线、左对齐文字和局部图片裁切；鼠尾草绿承载主信息，柔和莓色只用于关键数字和行动提示，保持克制留白。",
+  "color": {
+    "name": "森屿自然",
+    "palette": {
+      "background": "#F7F5EF",
+      "secondary_bg": "#E7EEE7",
+      "primary": "#425A4C",
+      "accent": "#A5535B",
+      "secondary_accent": "#C6A97B",
+      "body_text": "#1E2924"
+    }
+  },
+  "icons": "none",
+  "typography": {
+    "name": "宋体标题 + 苹方正文",
+    "heading": {
+      "css": "serif",
+      "english": "Georgia",
+      "primary": "Songti SC",
+      "sample_primary": "",
+      "sample_english": ""
+    },
+    "body": {
+      "css": "sans-serif",
+      "english": "Avenir Next",
+      "primary": "PingFang SC",
+      "sample_primary": "",
+      "sample_english": ""
+    },
+    "body_size": 24,
+    "sizes": {
+      "annotation": 18,
+      "subtitle": 32,
+      "title": 42
+    },
+    "note": "",
+    "body_size_unit": "px"
+  },
+  "image_usage": [
+    "provided"
+  ],
+  "image_notes": "全篇优先使用项目内已有真实产品摄影：封面用 hero-moss-paw.jpg，产品页使用对应商品图。图片承担真实感与品类识别，不生成新数据、不叠加文字水印；缺少适配画面时以原生 SVG 结构化版式补足。",
+  "proactive_speaker_notes": false,
+  "proactive_custom_animations": false,
+  "proactive_narration_audio": false,
+  "generation_mode": "continuous",
+  "refine_spec": false,
+  "design_spec_depth": "brief",
+  "stage": "final",
+  "status": "confirmed",
+  "confirmed_at": "2026-08-29T01:21:05"
+}

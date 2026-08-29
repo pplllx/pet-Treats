@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" data-pptx-page-role="cover">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF"/>
+  <rect id="hero-panel" x="746" y="0" width="534" height="720" fill="#425A4C"/>
+  <image id="hero-image" data-pptx-role="decoration" href="../images/hero-moss-paw.jpg" x="790" y="72" width="418" height="576" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="hero-wash" x="790" y="72" width="418" height="576" fill="#425A4C" opacity="0.12"/>
+  <path id="top-rule" d="M72 82H196" stroke="#A5535B" stroke-width="3"/>
+  <text id="eyebrow" x="72" y="116" font-family="PingFang SC, Avenir Next, sans-serif" font-size="18" letter-spacing="4" fill="#A5535B">SMALL BATCH · BIG LOVE</text>
+  <text id="brand-name" x="72" y="220" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#1E2924">
+    <tspan x="72" dy="0">星翰宠食</tspan>
+    <tspan x="72" dy="54" font-family="PingFang SC, Avenir Next, sans-serif" font-size="18" letter-spacing="5" fill="#425A4C">MOSS &amp; PAW</tspan>
+  </text>
+  <text id="hero-title" x="72" y="360" font-family="Songti SC, STSong, Georgia, serif" font-size="56" font-weight="600" fill="#1E2924">
+    <tspan x="72" dy="0">把自然的好，</tspan>
+    <tspan x="72" dy="72">带到更多宠物身边。</tspan>
+  </text>
+  <text id="hero-subtitle" x="72" y="520" font-family="PingFang SC, Avenir Next, sans-serif" font-size="24" fill="#6E7B71">
+    <tspan x="72" dy="0">以看得见的原料、克制的表达，</tspan>
+    <tspan x="72" dy="38">寻找第一批渠道共创伙伴。</tspan>
+  </text>
+  <rect id="cta-pill" x="72" y="590" width="204" height="54" rx="27" fill="#425A4C"/>
+  <text id="cta-text" x="174" y="625" text-anchor="middle" font-family="PingFang SC, Avenir Next, sans-serif" font-size="18" fill="#F7F5EF">招商合作提案</text>
+  <text id="standard-note" x="790" y="680" font-family="PingFang SC, Avenir Next, sans-serif" font-size="18" fill="#E7EEE7">看得见的原料 · 慢一点的工艺 · 刚刚好的日常</text>
+  <text id="page-number" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-family="PingFang SC, Avenir Next, sans-serif" font-size="18" fill="#E7EEE7">01 / 09</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F9F7F1" />
+  <path id="rule" d="M72 82H1208" stroke="#D8D9D1" stroke-width="1" />
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#B25755">08 · WORKING MODEL</text>
+  <text id="title" x="72" y="148" font-family="Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="700" fill="#1F2C26">把支持政策和渠道责任讲清楚</text>
+  <text id="subtitle" x="72" y="198" font-size="24" fill="#66766C">品牌负责把产品讲清楚，渠道负责把真实反馈带回来。</text>
+  <rect id="brand-side" x="72" y="262" width="526" height="304" rx="18" fill="#315B4B" /><rect id="channel-side" x="682" y="262" width="526" height="304" rx="18" fill="#E8F0E9" />
+  <text id="brand-title" x="108" y="318" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#F9F7F1">星翰宠食提供</text><text id="channel-title" x="718" y="318" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#1F2C26">合作渠道反馈</text>
+  <path id="brand-line" d="M108 344H562" stroke="#9CAF98" stroke-width="1" /><path id="channel-line" d="M718 344H1172" stroke="#CAD9CC" stroke-width="1" />
+  <text fill="#E8F0E9" font-size="22" x="108" y="392">样品与图文素材</text><text fill="#E8F0E9" font-size="22" x="108" y="434">基础商品培训与推荐话术</text><text fill="#E8F0E9" font-size="22" x="108" y="476">主推组合与活动方案</text><text fill="#E8F0E9" font-size="22" x="108" y="518">复盘所需的商品资料</text><text fill="#315B4B" font-size="22" x="718" y="392">陈列与推荐发生的记录</text><text fill="#315B4B" font-size="22" x="718" y="434">客群反馈与商品偏好</text><text fill="#315B4B" font-size="22" x="718" y="476">动销与补货节奏</text><text fill="#315B4B" font-size="22" x="718" y="518">下一轮扩展建议</text><rect id="shared-bar" x="72" y="608" width="1136" height="50" rx="25" fill="#F0E6D4" />
+  <text id="shared-text" x="640" y="641" text-anchor="middle" font-size="20" fill="#315B4B">共同复盘：什么卖得动，为什么，下一步怎么扩。</text>
+  <text id="page" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#66766C">08 / 12</text>
+</svg>

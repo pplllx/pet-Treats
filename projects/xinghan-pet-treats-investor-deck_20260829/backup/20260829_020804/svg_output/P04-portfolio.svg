@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="STHeiti, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF"/>
+  <path id="rule" d="M72 82H1208" stroke="#D8DDD5" stroke-width="1"/>
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#A5535B">04 · PRODUCT PORTFOLIO</text>
+  <text id="title" x="72" y="148" font-family="STSong, Georgia, serif" font-size="42" fill="#1E2924">4 类食品分类，组成 8 个示例 SKU</text>
+  <text id="subtitle" x="72" y="198" font-size="24" fill="#6E7B71">从高频日常，到训练和洁齿，货架入口足够清晰。</text>
+  <rect id="table-head" x="72" y="250" width="1136" height="54" rx="12" fill="#425A4C"/>
+  <text id="head-a" x="104" y="285" font-size="18" fill="#F7F5EF">食品分类</text><text id="head-b" x="390" y="285" font-size="18" fill="#F7F5EF">示例商品</text><text id="head-c" x="892" y="285" font-size="18" fill="#F7F5EF">价格带</text><text id="head-d" x="1068" y="285" font-size="18" fill="#F7F5EF">示例月销</text>
+  <rect id="row-1" x="72" y="316" width="1136" height="68" rx="12" fill="#E7EEE7"/><rect id="row-2" x="72" y="394" width="1136" height="68" rx="12" fill="#E9E2D5"/><rect id="row-3" x="72" y="472" width="1136" height="68" rx="12" fill="#EFE4DF"/><rect id="row-4" x="72" y="550" width="1136" height="68" rx="12" fill="#E7EEE7"/>
+  <text id="r1" x="104" y="358" font-size="22" fill="#1E2924">鸡肉风味</text><text id="r1b" x="390" y="358" font-size="20" fill="#425A4C">山野鸡胸肉干　·　鸡肉南瓜软粒</text><text id="r1c" x="892" y="358" font-size="22" fill="#425A4C">¥36–42</text><text id="r1d" x="1068" y="358" font-size="22" fill="#A5535B">2,220</text>
+  <text id="r2" x="104" y="436" font-size="22" fill="#1E2924">纯肉冻干</text><text id="r2b" x="390" y="436" font-size="20" fill="#425A4C">冻干鸡胸粒　·　冻干三文鱼丁</text><text id="r2c" x="892" y="436" font-size="22" fill="#425A4C">¥49–59</text><text id="r2d" x="1068" y="436" font-size="22" fill="#A5535B">2,948</text>
+  <text id="r3" x="104" y="514" font-size="22" fill="#1E2924">洁齿时光</text><text id="r3b" x="390" y="514" font-size="20" fill="#425A4C">海藻洁齿棒　·　低敏洁齿环</text><text id="r3c" x="892" y="514" font-size="22" fill="#425A4C">¥39–45</text><text id="r3d" x="1068" y="514" font-size="22" fill="#A5535B">1,450</text>
+  <text id="r4" x="104" y="592" font-size="22" fill="#1E2924">训练奖励</text><text id="r4b" x="390" y="592" font-size="20" fill="#425A4C">迷你鸡肉奖励粒　·　奶酪南瓜训练粒</text><text id="r4c" x="892" y="592" font-size="22" fill="#425A4C">¥29–32</text><text id="r4d" x="1068" y="592" font-size="22" fill="#A5535B">3,151</text>
+  <text id="note" x="72" y="666" font-size="18" fill="#6E7B71">示例月销合计 9,769；仅为前端演示数据，不代表真实经营业绩。</text>
+  <text id="page" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#6E7B71">04 / 12</text>
+</svg>

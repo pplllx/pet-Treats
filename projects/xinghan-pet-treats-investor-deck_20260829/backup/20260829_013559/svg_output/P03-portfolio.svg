@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF"/>
+  <path id="header-rule" d="M72 82H1208" stroke="#D8DDD5" stroke-width="1"/>
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#A5535B">03 · PORTFOLIO</text>
+  <text id="title" x="72" y="148" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#1E2924">从日常奖励到训练时刻，货架有清晰入口</text>
+  <text id="intro" x="72" y="198" font-size="24" fill="#6E7B71">4 个食品分类 · 8 个示例 SKU · ¥29–59 价格带</text>
+  <rect id="category-chicken" x="72" y="254" width="266" height="252" rx="18" fill="#E7EEE7"/>
+  <rect id="category-freeze" x="362" y="254" width="266" height="252" rx="18" fill="#E9E2D5"/>
+  <rect id="category-dental" x="652" y="254" width="266" height="252" rx="18" fill="#EFE4DF"/>
+  <rect id="category-training" x="942" y="254" width="266" height="252" rx="18" fill="#425A4C"/>
+  <text id="cat-1" x="98" y="300" font-size="18" letter-spacing="2" fill="#A5535B">01 / 鸡肉风味</text>
+  <text id="item-1" x="98" y="350" font-size="22" fill="#1E2924"><tspan x="98" dy="0">山野鸡胸肉干</tspan><tspan x="98" dy="34">鸡肉南瓜软粒</tspan></text>
+  <text id="price-1" x="98" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#425A4C">¥36–42</text>
+  <text id="cat-2" x="388" y="300" font-size="18" letter-spacing="2" fill="#A5535B">02 / 纯肉冻干</text>
+  <text id="item-2" x="388" y="350" font-size="22" fill="#1E2924"><tspan x="388" dy="0">冻干鸡胸粒</tspan><tspan x="388" dy="34">冻干三文鱼丁</tspan></text>
+  <text id="price-2" x="388" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#425A4C">¥49–59</text>
+  <text id="cat-3" x="678" y="300" font-size="18" letter-spacing="2" fill="#A5535B">03 / 洁齿时光</text>
+  <text id="item-3" x="678" y="350" font-size="22" fill="#1E2924"><tspan x="678" dy="0">海藻洁齿棒</tspan><tspan x="678" dy="34">低敏洁齿环</tspan></text>
+  <text id="price-3" x="678" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#425A4C">¥39–45</text>
+  <text id="cat-4" x="968" y="300" font-size="18" letter-spacing="2" fill="#E7DFD1">04 / 训练奖励</text>
+  <text id="item-4" x="968" y="350" font-size="22" fill="#F7F5EF"><tspan x="968" dy="0">迷你鸡肉奖励粒</tspan><tspan x="968" dy="34">奶酪南瓜训练粒</tspan></text>
+  <text id="price-4" x="968" y="456" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#E7EEE7">¥29–32</text>
+  <rect id="sales-chip" x="72" y="568" width="304" height="60" rx="30" fill="#425A4C"/>
+  <text id="sales-number" x="98" y="606" font-size="24" fill="#F7F5EF">示例月销合计 <tspan font-family="Songti SC, STSong, Georgia, serif" font-size="30">9,769</tspan></text>
+  <text id="sales-note" x="410" y="606" font-size="18" fill="#6E7B71">仅为前端演示数据，不代表真实经营业绩。</text>
+  <text id="page-number" data-pptx-role="page-number" x="1208" y="674" text-anchor="end" font-size="18" fill="#6E7B71">03 / 09</text>
+</svg>

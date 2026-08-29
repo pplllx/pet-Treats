@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="STHeiti, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF"/>
+  <path id="rule" d="M72 82H1208" stroke="#D8DDD5" stroke-width="1"/>
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#A5535B">07 · COOPERATION PACKAGES</text>
+  <text id="title" x="72" y="148" font-family="STSong, Georgia, serif" font-size="42" fill="#1E2924">把合作拆成可讨论的三种起点</text>
+  <text id="subtitle" x="72" y="198" font-size="24" fill="#6E7B71">以下是招商沟通框架，具体政策由双方商务洽谈确认。</text>
+  <rect id="head-left" x="72" y="250" width="214" height="58" rx="12" fill="#E7EEE7"/><rect id="head-a" x="300" y="250" width="276" height="58" rx="12" fill="#425A4C"/><rect id="head-b" x="590" y="250" width="276" height="58" rx="12" fill="#D18A55"/><rect id="head-c" x="880" y="250" width="328" height="58" rx="12" fill="#6F9079"/>
+  <text id="h0" x="104" y="286" font-size="18" fill="#425A4C">合作维度</text><text id="ha" x="438" y="286" text-anchor="middle" font-size="20" fill="#F7F5EF">试销包</text><text id="hb" x="728" y="286" text-anchor="middle" font-size="20" fill="#F7F5EF">标准合作包</text><text id="hc" x="1044" y="286" text-anchor="middle" font-size="20" fill="#F7F5EF">区域样板包</text>
+  <rect id="r1l" x="72" y="320" width="214" height="62" rx="12" fill="#E7EEE7"/><rect id="r1a" x="300" y="320" width="276" height="62" rx="12" fill="#FFFFFF"/><rect id="r1b" x="590" y="320" width="276" height="62" rx="12" fill="#FFF4EA"/><rect id="r1c" x="880" y="320" width="328" height="62" rx="12" fill="#F2F6F1"/>
+  <rect id="r2l" x="72" y="392" width="214" height="62" rx="12" fill="#E7EEE7"/><rect id="r2a" x="300" y="392" width="276" height="62" rx="12" fill="#FFFFFF"/><rect id="r2b" x="590" y="392" width="276" height="62" rx="12" fill="#FFF4EA"/><rect id="r2c" x="880" y="392" width="328" height="62" rx="12" fill="#F2F6F1"/>
+  <rect id="r3l" x="72" y="464" width="214" height="62" rx="12" fill="#E7EEE7"/><rect id="r3a" x="300" y="464" width="276" height="62" rx="12" fill="#FFFFFF"/><rect id="r3b" x="590" y="464" width="276" height="62" rx="12" fill="#FFF4EA"/><rect id="r3c" x="880" y="464" width="328" height="62" rx="12" fill="#F2F6F1"/>
+  <rect id="r4l" x="72" y="536" width="214" height="62" rx="12" fill="#E7EEE7"/><rect id="r4a" x="300" y="536" width="276" height="62" rx="12" fill="#FFFFFF"/><rect id="r4b" x="590" y="536" width="276" height="62" rx="12" fill="#FFF4EA"/><rect id="r4c" x="880" y="536" width="328" height="62" rx="12" fill="#F2F6F1"/>
+  <text id="l1" x="104" y="358" font-size="20" fill="#1E2924">适合对象</text><text id="l2" x="104" y="430" font-size="20" fill="#1E2924">品牌提供</text><text id="l3" x="104" y="502" font-size="20" fill="#1E2924">渠道责任</text><text id="l4" x="104" y="574" font-size="20" fill="#1E2924">衡量方式</text>
+  <text id="a1" x="324" y="358" font-size="18" fill="#425A4C">单店 / 小范围试水</text><text id="b1" x="614" y="358" font-size="18" fill="#425A4C">有稳定客流与复购场景</text><text id="c1" x="904" y="358" font-size="18" fill="#425A4C">本地渠道整合与样板验证</text>
+  <text id="a2" x="324" y="430" font-size="18" fill="#425A4C">样品、图文素材、基础培训</text><text id="b2" x="614" y="430" font-size="18" fill="#425A4C">主推组合、活动方案、复盘资料</text><text id="c2" x="904" y="430" font-size="18" fill="#425A4C">区域物料、联名方案、案例沉淀</text>
+  <text id="a3" x="324" y="502" font-size="18" fill="#425A4C">陈列与反馈</text><text id="b3" x="614" y="502" font-size="18" fill="#425A4C">动销、客群、补货节奏</text><text id="c3" x="904" y="502" font-size="18" fill="#425A4C">区域协同、扩店与授权</text>
+  <text id="a4" x="324" y="574" font-size="18" fill="#425A4C">连带反馈 + 首轮复盘</text><text id="b4" x="614" y="574" font-size="18" fill="#425A4C">动销、客单、补货节奏</text><text id="c4" x="904" y="574" font-size="18" fill="#425A4C">区域触达、扩展和授权</text>
+  <text id="note" x="72" y="648" font-size="18" fill="#6E7B71">建议框架，不构成价格、区域或供货政策承诺。</text>
+  <text id="page" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#6E7B71">07 / 12</text>
+</svg>

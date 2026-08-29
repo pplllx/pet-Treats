@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF"/>
+  <path id="header-rule" d="M72 82H1208" stroke="#D8DDD5" stroke-width="1"/>
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#A5535B">04 · HERO SKUS</text>
+  <text id="title" x="72" y="148" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#1E2924">首批试点，不必一次讲完全部商品</text>
+  <text id="intro" x="72" y="198" font-size="24" fill="#6E7B71">先从高识别度的三类场景切入，再按客群反馈扩展组合。</text>
+  <rect id="product-card-1" x="72" y="252" width="350" height="330" rx="18" fill="#E7EEE7"/>
+  <image id="product-image-1" href="../images/chicken-breast.jpg" x="92" y="272" width="124" height="124" preserveAspectRatio="xMidYMid meet"/>
+  <text id="label-1" x="238" y="302" font-size="18" fill="#A5535B">日常补给</text>
+  <text id="name-1" x="238" y="346" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#1E2924">山野鸡胸肉干</text>
+  <text id="detail-1" x="92" y="446" font-size="20" fill="#425A4C"><tspan x="92" dy="0">80g · ¥42</tspan><tspan x="92" dy="32">整块鸡胸肉，慢慢烘出自然肉香。</tspan></text>
+  <text id="sales-1" x="92" y="540" font-size="18" fill="#6E7B71">示例月销 1,286</text>
+  <rect id="product-card-2" x="465" y="252" width="350" height="330" rx="18" fill="#E9E2D5"/>
+  <image id="product-image-2" href="../images/freeze-dried-chicken.jpg" x="485" y="272" width="124" height="124" preserveAspectRatio="xMidYMid meet"/>
+  <text id="label-2" x="631" y="302" font-size="18" fill="#A5535B">营养冻干</text>
+  <text id="name-2" x="631" y="346" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#1E2924">冻干鸡胸粒</text>
+  <text id="detail-2" x="485" y="446" font-size="20" fill="#425A4C"><tspan x="485" dy="0">60g · ¥49</tspan><tspan x="485" dy="32">纯肉冻干，轻巧易分装，适合分享。</tspan></text>
+  <text id="sales-2" x="485" y="540" font-size="18" fill="#6E7B71">示例月销 1,780</text>
+  <rect id="product-card-3" x="858" y="252" width="350" height="330" rx="18" fill="#425A4C"/>
+  <image id="product-image-3" href="../images/training-chicken-bites.jpg" x="878" y="272" width="124" height="124" preserveAspectRatio="xMidYMid meet"/>
+  <text id="label-3" x="1024" y="302" font-size="18" fill="#E7DFD1">训练奖励</text>
+  <text id="name-3" x="1024" y="346" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#F7F5EF">迷你鸡肉奖励粒</text>
+  <text id="detail-3" x="878" y="446" font-size="20" fill="#E7EEE7"><tspan x="878" dy="0">100g · ¥29</tspan><tspan x="878" dy="32">小粒好分配，适合训练中的即时奖励。</tspan></text>
+  <text id="sales-3" x="878" y="540" font-size="18" fill="#D9E2D3">示例月销 2,146</text>
+  <text id="footer-note" x="72" y="638" font-size="18" fill="#6E7B71">建议首批组合：日常补给 + 营养冻干 + 训练奖励；洁齿系列可作为第二阶段扩展。</text>
+  <text id="page-number" data-pptx-role="page-number" x="1208" y="674" text-anchor="end" font-size="18" fill="#6E7B71">04 / 09</text>
+</svg>

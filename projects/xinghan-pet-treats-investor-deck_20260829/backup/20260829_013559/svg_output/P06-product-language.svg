@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="PingFang SC, Helvetica Neue, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#E7EEE7"/>
+  <path id="header-rule" d="M72 82H1208" stroke="#C6D4C6" stroke-width="1"/>
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#A5535B">06 · PRODUCT LANGUAGE</text>
+  <text id="title" x="72" y="148" font-family="Songti SC, STSong, Georgia, serif" font-size="42" fill="#1E2924">好产品，也要好理解</text>
+  <text id="intro" x="72" y="198" font-size="24" fill="#425A4C">当原料标准与商品信息结构一致，渠道更容易建立推荐话术。</text>
+  <rect id="standards-panel" x="72" y="260" width="450" height="322" rx="18" fill="#425A4C"/>
+  <text id="standard-title" x="108" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#F7F5EF">一套可以被继续讲述的标准</text>
+  <path id="standard-rule" d="M108 344H486" stroke="#A9BE9F" stroke-width="1"/>
+  <text id="standard-list" x="108" y="396" font-size="24" fill="#E7EEE7"><tspan x="108" dy="0">不藏成分</tspan><tspan x="108" dy="48">不做复杂配方</tspan><tspan x="108" dy="48">规格与适用宠物清晰</tspan><tspan x="108" dy="48">适口性信息可见</tspan></text>
+  <rect id="info-panel" x="566" y="260" width="642" height="322" rx="18" fill="#F7F5EF"/>
+  <text id="info-title" x="604" y="312" font-family="Songti SC, STSong, Georgia, serif" font-size="32" fill="#1E2924">详情页的四个信息层</text>
+  <rect id="info-1" x="604" y="360" width="250" height="76" rx="14" fill="#E9E2D5"/><rect id="info-2" x="878" y="360" width="250" height="76" rx="14" fill="#EFE4DF"/>
+  <rect id="info-3" x="604" y="458" width="250" height="76" rx="14" fill="#E7EEE7"/><rect id="info-4" x="878" y="458" width="250" height="76" rx="14" fill="#E9E2D5"/>
+  <text id="info-text-1" x="630" y="405" font-size="22" fill="#425A4C">成分</text><text id="info-text-2" x="904" y="405" font-size="22" fill="#425A4C">适用宠物</text><text id="info-text-3" x="630" y="503" font-size="22" fill="#425A4C">规格</text><text id="info-text-4" x="904" y="503" font-size="22" fill="#425A4C">适口性</text>
+  <text id="footer-note" x="72" y="640" font-size="18" fill="#425A4C">从商品详情到门店导购，信息越一致，消费者越容易选对。</text>
+  <text id="page-number" data-pptx-role="page-number" x="1208" y="674" text-anchor="end" font-size="18" fill="#425A4C">06 / 09</text>
+</svg>

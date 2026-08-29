@@ -1,0 +1,131 @@
+{
+  "stage": "stage2",
+  "lang": "zh",
+  "recommend": {
+    "delivery_purpose": "balanced",
+    "mode": "custom",
+    "visual_style": "custom",
+    "image_strategy": "custom",
+    "image_usage": ["provided"],
+    "generation_mode": "continuous"
+  },
+  "page_count": { "value": "9" },
+  "image_notes": {
+    "value": "全篇优先使用项目内已有真实产品摄影：封面用 hero-moss-paw.jpg，产品页使用对应商品图。图片承担真实感与品类识别，不生成新数据、不叠加文字水印；缺少适配画面时以原生 SVG 结构化版式补足。"
+  },
+  "proactive_speaker_notes": { "value": false },
+  "proactive_custom_animations": { "value": false },
+  "proactive_narration_audio": { "value": false },
+  "refine_spec": { "value": false },
+  "design_spec_depth": { "value": "brief" },
+  "design_directions": {
+    "selected": 0,
+    "candidates": [
+      {
+        "id": "natural-editorial",
+        "name": "自然编辑感",
+        "note": "以暖白留白、鼠尾草绿和莓色细节，把品牌官网的天然语气转译成有证据、有节奏的招商叙事。",
+        "mode": "custom",
+        "mode_behavior": "以品牌命题→产品组合→数字体验→试点路径为单线叙事；每页先给渠道方一个判断，再用商品事实、界面能力或合作动作展开。",
+        "visual_style": "custom",
+        "visual_style_behavior": "采用高端天然的编辑式栅格：暖白底、大标题、细规则线、左对齐文字和局部图片裁切；鼠尾草绿承载主信息，柔和莓色只用于关键数字和行动提示，保持克制留白。",
+        "icons": "none",
+        "color": {
+          "name": "森屿自然",
+          "palette": {
+            "background": "#F7F5EF",
+            "secondary_bg": "#E7EEE7",
+            "primary": "#425A4C",
+            "accent": "#A5535B",
+            "secondary_accent": "#C6A97B",
+            "body_text": "#1E2924"
+          }
+        },
+        "typography": {
+          "name": "宋体标题 + 苹方正文",
+          "heading": { "primary": "Songti SC", "english": "Georgia", "css": "serif" },
+          "body": { "primary": "PingFang SC", "english": "Avenir Next", "css": "sans-serif" },
+          "body_size": 24,
+          "sizes": { "title": 46, "subtitle": 30, "annotation": 18 }
+        },
+        "image_strategy": {
+          "name": "真实产品编辑图",
+          "rendering": "custom",
+          "visual": "真实质感产品摄影配合大面积留白、局部裁切和轻量标签，不把图片做成电商堆叠。",
+          "mood": "温暖、可信、自然，接近品牌画册与生活方式零售视觉。",
+          "behavior": "使用项目本地图片作为权威素材；封面建立品牌氛围，产品页按品类分组使用商品图，图片与原生 SVG 文字块形成不对称但稳定的编辑构图。"
+        }
+      },
+      {
+        "id": "field-notes",
+        "name": "原料档案",
+        "note": "把每个 SKU 当作一张可被渠道快速理解的原料档案，增强商品组合和标准表达的可信度。",
+        "mode": "custom",
+        "mode_behavior": "以原料与使用场景为主线：先说明品牌为什么值得被看见，再用四类商品档案和体验流程证明可被陈列、可被选择、可被复购讨论。",
+        "visual_style": "custom",
+        "visual_style_behavior": "采用深墨绿底与暖白卡片的档案式布局，辅以编号、批注线、规格标签和规整的双栏网格；莓色只作为状态标记，整体更像精选零售的产品手册。",
+        "icons": "none",
+        "color": {
+          "name": "深林档案",
+          "palette": {
+            "background": "#23332C",
+            "secondary_bg": "#EEF0E9",
+            "primary": "#D9E2D3",
+            "accent": "#D47B70",
+            "secondary_accent": "#A9BE9F",
+            "body_text": "#23332C"
+          }
+        },
+        "typography": {
+          "name": "思源宋体标题 + 苹方正文",
+          "heading": { "primary": "STSong", "english": "Georgia", "css": "serif" },
+          "body": { "primary": "PingFang SC", "english": "Helvetica Neue", "css": "sans-serif" },
+          "body_size": 24,
+          "sizes": { "title": 44, "subtitle": 28, "annotation": 17 }
+        },
+        "image_strategy": {
+          "name": "原料样本图",
+          "rendering": "custom",
+          "visual": "将现有产品摄影裁成样本窗口，与编号、规格和成分摘要并置，形成可扫描的商品证据。",
+          "mood": "安静、专业、近距离，强调真实材质与原料可见。",
+          "behavior": "保留产品摄影的自然光与细节；通过统一比例、边框和档案编号让不同品类成为同一套商品系统，避免额外虚构场景。"
+        }
+      },
+      {
+        "id": "quiet-growth",
+        "name": "克制增长",
+        "note": "用更强的商业路径和深色舞台感，突出从品牌理解到渠道试点的下一步行动。",
+        "mode": "custom",
+        "mode_behavior": "以渠道决策为主线：品牌差异解决为什么选，SKU 组合解决卖什么，数字体验解决怎么转化，三阶段试点解决如何开始。",
+        "visual_style": "custom",
+        "visual_style_behavior": "采用深墨色分屏、暖白正文面板和大号关键数字，使用莓色作为行动锚点；图片以圆角窗口或整幅侧屏出现，整体更具招商会议的聚焦感。",
+        "icons": "none",
+        "color": {
+          "name": "夜色莓果",
+          "palette": {
+            "background": "#18231F",
+            "secondary_bg": "#F4F1E9",
+            "primary": "#BFD2BF",
+            "accent": "#C76A6E",
+            "secondary_accent": "#D0B98A",
+            "body_text": "#18231F"
+          }
+        },
+        "typography": {
+          "name": "霞鹜文楷标题 + 苹方正文",
+          "heading": { "primary": "STKaiti", "english": "Georgia", "css": "serif" },
+          "body": { "primary": "PingFang SC", "english": "Avenir Next", "css": "sans-serif" },
+          "body_size": 24,
+          "sizes": { "title": 48, "subtitle": 31, "annotation": 18 }
+        },
+        "image_strategy": {
+          "name": "侧屏式品牌场景",
+          "rendering": "custom",
+          "visual": "以大图侧屏、窄幅产品切片和深色留白共同制造会议焦点，图片服务于品牌记忆与 SKU 识别。",
+          "mood": "沉静、有质感、带有向前推进的商业节奏。",
+          "behavior": "只使用项目已有摄影并按页面重点裁切；产品图片与数字、行动句并置，避免添加未经来源支持的市场或经营图表。"
+        }
+      }
+    ]
+  }
+}

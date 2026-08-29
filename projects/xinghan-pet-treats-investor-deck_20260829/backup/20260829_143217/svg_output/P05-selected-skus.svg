@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F9F7F1"/>
+  <path id="rule" d="M72 82H1208" stroke="#D8D9D1" stroke-width="1"/>
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#B25755">05 · PILOT SKU SET</text>
+  <text id="title" x="72" y="148" font-family="Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="700" fill="#1F2C26">首批试点：先从四个入口开始</text>
+  <text id="subtitle" x="72" y="198" font-size="24" fill="#66766C">一个基础组合，覆盖日常补给、冻干分享和训练奖励。</text>
+  <rect id="sku-1" x="72" y="252" width="252" height="300" rx="18" fill="#E8F0E9"/><rect id="sku-2" x="346" y="252" width="252" height="300" rx="18" fill="#F0E6D4"/><rect id="sku-3" x="620" y="252" width="252" height="300" rx="18" fill="#F2DED2"/><rect id="sku-4" x="894" y="252" width="314" height="300" rx="18" fill="#315B4B"/>
+  <image id="img-1" href="../images/chicken-breast.jpg" x="92" y="272" width="104" height="104" preserveAspectRatio="xMidYMid meet"/><image id="img-2" href="../images/freeze-dried-chicken.jpg" x="366" y="272" width="104" height="104" preserveAspectRatio="xMidYMid meet"/><image id="img-3" href="../images/training-chicken-bites.jpg" x="640" y="272" width="104" height="104" preserveAspectRatio="xMidYMid meet"/><image id="img-4" href="../images/dental-seaweed-stick.jpg" x="914" y="272" width="104" height="104" preserveAspectRatio="xMidYMid meet"/>
+  <text id="sku-1-name" x="92" y="414" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#1F2C26">山野鸡胸肉干</text><text id="sku-1-info" x="92" y="460" font-size="18" fill="#315B4B">80g　¥42</text><text id="sku-1-use" x="92" y="504" font-size="18" fill="#66766C">日常补给</text>
+  <text id="sku-2-name" x="366" y="414" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#1F2C26">冻干鸡胸粒</text><text id="sku-2-info" x="366" y="460" font-size="18" fill="#315B4B">60g　¥49</text><text id="sku-2-use" x="366" y="504" font-size="18" fill="#66766C">营养冻干</text>
+  <text id="sku-3-name" x="640" y="414" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#1F2C26">迷你鸡肉奖励粒</text><text id="sku-3-info" x="640" y="460" font-size="18" fill="#315B4B">100g　¥29</text><text id="sku-3-use" x="640" y="504" font-size="18" fill="#66766C">训练奖励</text>
+  <text id="sku-4-name" x="914" y="414" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#F9F7F1">海藻洁齿棒</text><text id="sku-4-info" x="914" y="460" font-size="18" fill="#E8F0E9">6 支　¥39</text><text id="sku-4-use" x="914" y="504" font-size="18" fill="#E6F0E5">第二阶段扩展</text>
+  <text id="footer" x="72" y="624" font-size="24" fill="#315B4B">建议组合不是固定政策：首批 SKU、陈列方式与补货机制由双方试点讨论确认。</text>
+  <text id="page" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#66766C">05 / 12</text>
+</svg>

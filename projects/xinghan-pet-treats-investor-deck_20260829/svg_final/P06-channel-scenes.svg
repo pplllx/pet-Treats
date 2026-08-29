@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#E8F0E9" />
+  <path id="rule" d="M72 82H1208" stroke="#CAD9CC" stroke-width="1" />
+  <text id="kicker" x="72" y="64" font-size="18" letter-spacing="3" fill="#B25755">06 · CHANNEL SCENES</text>
+  <text id="title" x="72" y="148" font-family="Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="700" fill="#1F2C26">先进入有真实推荐发生的地方</text>
+  <text id="subtitle" x="72" y="198" font-size="24" fill="#315B4B">渠道价值不只是上架，更是发生在宠物身边的推荐。</text>
+  <rect id="scene-1" x="72" y="260" width="260" height="252" rx="18" fill="#F9F7F1" /><rect id="scene-2" x="360" y="260" width="260" height="252" rx="18" fill="#F9F7F1" /><rect id="scene-3" x="648" y="260" width="260" height="252" rx="18" fill="#F9F7F1" /><rect id="scene-4" x="936" y="260" width="272" height="252" rx="18" fill="#315B4B" />
+  <text id="s1-num" x="104" y="306" font-size="18" fill="#B25755">01</text><text id="s2-num" x="392" y="306" font-size="18" fill="#B25755">02</text><text id="s3-num" x="680" y="306" font-size="18" fill="#B25755">03</text><text id="s4-num" x="968" y="306" font-size="18" fill="#E7DFD1">04</text>
+  <text id="s1-title" x="104" y="360" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#1F2C26">宠物门店</text><text id="s2-title" x="392" y="360" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#1F2C26">洗护 / 医疗</text><text id="s3-title" x="680" y="360" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#1F2C26">训练服务</text><text id="s4-title" x="968" y="360" font-family="Microsoft YaHei, Arial, sans-serif" font-size="32" font-weight="700" fill="#F9F7F1">精选零售</text>
+  <text fill="#315B4B" font-size="20" x="104" y="414">日常补给</text><text fill="#315B4B" font-size="20" x="104" y="446">即时推荐</text><text fill="#315B4B" font-size="20" x="392" y="414">服务触点</text><text fill="#315B4B" font-size="20" x="392" y="446">陪伴信任</text><text fill="#315B4B" font-size="20" x="680" y="414">训练时刻</text><text fill="#315B4B" font-size="20" x="680" y="446">即时奖励</text><text fill="#E8F0E9" font-size="20" x="968" y="414">品牌发现</text><text fill="#E8F0E9" font-size="20" x="968" y="446">精选陈列</text><text id="footer" x="72" y="592" font-size="24" fill="#315B4B">建议试点逻辑：客群接触 × 推荐发生 × 商品差异可解释。</text>
+  <text id="note" x="72" y="634" font-size="18" fill="#66766C">以上为建议试点渠道，不代表已签约或既有渠道事实。</text>
+  <text id="page" data-pptx-role="page-number" x="1208" y="682" text-anchor="end" font-size="18" fill="#315B4B">06 / 12</text>
+</svg>
