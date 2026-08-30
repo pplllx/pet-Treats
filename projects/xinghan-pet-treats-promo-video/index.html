@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>星翰宠食 · 品牌宣传片</title>
+    <style>
+      :root {
+        --warm-white: #f5f1e8;
+        --oat: #e7e0d2;
+        --ink: #18251f;
+        --forest: #2f5a47;
+        --berry: #a65a58;
+        --sage: #dce8db;
+        --line: rgba(24, 37, 31, 0.2);
+      }
+
+      * { box-sizing: border-box; }
+      html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+      @font-face { font-family: "Noto Sans SC"; src: local("Noto Sans SC"); font-display: swap; }
+      @font-face { font-family: "Noto Serif SC"; src: local("Noto Serif SC"); font-display: swap; }
+      body {
+        background: var(--warm-white);
+        color: var(--ink);
+        font-family: "Noto Sans SC", sans-serif;
+      }
+
+      [data-composition-id="xinghan-pet-treats-promo"] {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: var(--warm-white);
+      }
+
+      .scene-stack, .scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+      .scene { overflow: hidden; padding: 72px 96px 68px; }
+      .scene-content { position: relative; z-index: 3; display: flex; flex-direction: column; width: 100%; height: 100%; min-height: 0; }
+      .scene::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient(circle at 78% 18%, rgba(166, 90, 88, 0.12), rgba(166, 90, 88, 0) 34%); }
+      .scene::after { content: ""; position: absolute; width: 560px; height: 560px; right: -200px; bottom: -260px; border: 1px solid rgba(47, 90, 71, 0.18); border-radius: 50%; z-index: 1; pointer-events: none; }
+
+      .topline { display: flex; align-items: center; justify-content: space-between; color: var(--forest); font-size: 19px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; }
+      .topline .index { color: var(--berry); font-family: monospace; letter-spacing: 0.08em; font-variant-numeric: tabular-nums; }
+      .eyebrow { display: inline-flex; align-items: center; gap: 16px; color: var(--berry); font-size: 21px; font-weight: 650; letter-spacing: 0.22em; }
+      .eyebrow::before { content: ""; width: 72px; height: 2px; background: var(--berry); transform-origin: left center; }
+      .title { margin: 18px 0 0; max-width: 940px; font-family: "Noto Serif SC", serif; font-size: 92px; line-height: 1.08; letter-spacing: -0.045em; font-weight: 850; }
+      .title em { color: var(--forest); font-style: normal; }
+      .subtitle { max-width: 680px; margin: 26px 0 0; color: rgba(24, 37, 31, 0.72); font-size: 27px; line-height: 1.55; font-weight: 350; }
+      .body-copy { color: rgba(24, 37, 31, 0.72); font-size: 23px; line-height: 1.55; font-weight: 350; }
+      .rule { width: 100%; height: 1px; margin: 28px 0; background: var(--line); transform-origin: left center; }
+      .micro { color: rgba(24, 37, 31, 0.56); font-size: 17px; line-height: 1.45; letter-spacing: 0.08em; }
+      .mono { font-family: monospace; font-variant-numeric: tabular-nums; }
+
+      .brand-lockup { display: flex; align-items: center; gap: 18px; color: var(--forest); }
+      .brand-mark { display: grid; place-items: center; width: 55px; height: 55px; border: 2px solid var(--forest); border-radius: 50% 50% 46% 46%; font-family: "Noto Serif SC", serif; font-size: 27px; transform: rotate(-8deg); }
+      .brand-name { font-family: "Noto Serif SC", serif; font-size: 30px; letter-spacing: 0.1em; font-weight: 800; }
+      .brand-en { display: block; margin-top: 4px; font-family: monospace; font-size: 13px; letter-spacing: 0.22em; font-weight: 500; }
+
+      .chip-row { display: flex; flex-wrap: wrap; gap: 12px; }
+      .chip { display: inline-flex; align-items: center; min-height: 43px; padding: 0 18px; border: 1px solid rgba(47, 90, 71, 0.2); border-radius: 24px; background: var(--sage); color: var(--forest); font-size: 18px; font-weight: 650; }
+      .chip.berry { border-color: rgba(166, 90, 88, 0.25); background: rgba(166, 90, 88, 0.12); color: var(--berry); }
+
+      .image-frame { position: relative; overflow: hidden; border-radius: 32px; background: var(--oat); box-shadow: 0 22px 50px rgba(24, 37, 31, 0.12); }
+      .image-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+      .image-frame::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(24, 37, 31, 0) 55%, rgba(24, 37, 31, 0.2)); pointer-events: none; }
+      .image-tag { position: absolute; left: 24px; bottom: 23px; z-index: 2; padding: 10px 15px; border-radius: 22px; background: var(--warm-white); color: var(--forest); font-size: 18px; font-weight: 650; letter-spacing: 0.08em; }
+
+      .scene-1 { background: var(--warm-white); }
+      .scene-1 .scene-content { justify-content: space-between; }
+      .scene-1 .hero-grid { display: grid; grid-template-columns: 1fr 0.92fr; gap: 70px; align-items: center; flex: 1; min-height: 0; padding-top: 30px; }
+      .scene-1 .hero-copy { padding-bottom: 20px; }
+      .scene-1 .hero-image { height: 690px; }
+      .promise-row { display: flex; align-items: center; gap: 22px; margin-top: 46px; }
+      .promise-dot { width: 15px; height: 15px; border-radius: 50%; background: var(--berry); box-shadow: 0 0 0 8px rgba(166, 90, 88, 0.14); }
+
+      .scene-2 { background: var(--oat); }
+      .scene-2 .scene-content { justify-content: space-between; }
+      .scene-2 .process-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 58px; align-items: stretch; flex: 1; min-height: 0; padding-top: 34px; }
+      .scene-2 .ingredient-image { min-height: 650px; }
+      .scene-2 .side-copy { display: flex; flex-direction: column; justify-content: flex-end; padding: 0 16px 46px 18px; }
+      .scene-2 .side-copy .title { font-size: 73px; }
+      .ingredient-note { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 30px; }
+      .note-box { padding: 19px 21px; border: 1px solid rgba(47, 90, 71, 0.22); border-radius: 18px; background: rgba(245, 241, 232, 0.62); }
+      .note-box strong { display: block; color: var(--forest); font-family: "Noto Serif SC", serif; font-size: 26px; }
+      .note-box span { display: block; margin-top: 7px; color: rgba(24, 37, 31, 0.6); font-size: 18px; }
+
+      .scene-3 { background: var(--warm-white); }
+      .scene-3 .scene-content { justify-content: space-between; }
+      .scene-3 .process-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
+      .scene-3 .process-head .title { max-width: 760px; font-size: 76px; }
+      .process-claim { max-width: 405px; padding-bottom: 12px; }
+      .process-claim strong { display: block; color: var(--forest); font-family: "Noto Serif SC", serif; font-size: 38px; line-height: 1.25; }
+      .scene-3 .product-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; flex: 1; min-height: 0; padding-top: 28px; }
+      .scene-3 .product-shot { min-height: 555px; }
+      .product-shot .image-tag { background: var(--forest); color: var(--warm-white); }
+      .process-stamp { position: absolute; right: 35px; bottom: 34px; display: grid; place-items: center; width: 142px; height: 142px; border: 1px solid rgba(166, 90, 88, 0.5); border-radius: 50%; color: var(--berry); font-size: 17px; line-height: 1.45; text-align: center; transform: rotate(9deg); }
+
+      .scene-4 { background: var(--forest); color: var(--warm-white); }
+      .scene-4::before { background: radial-gradient(circle at 83% 16%, rgba(220, 232, 219, 0.18), rgba(220, 232, 219, 0) 30%); }
+      .scene-4::after { border-color: rgba(220, 232, 219, 0.18); }
+      .scene-4 .topline, .scene-4 .micro { color: rgba(245, 241, 232, 0.72); }
+      .scene-4 .eyebrow { color: #e9b1ad; }
+      .scene-4 .eyebrow::before { background: #e9b1ad; }
+      .scene-4 .title { max-width: 900px; color: var(--warm-white); font-size: 77px; }
+      .scene-4 .title em { color: var(--sage); }
+      .scene-4 .rule { background: rgba(245, 241, 232, 0.25); }
+      .category-grid { display: grid; grid-template-columns: 1.2fr 0.9fr 1fr 0.9fr; gap: 14px; flex: 1; min-height: 0; margin-top: 38px; }
+      .category-card { display: flex; flex-direction: column; justify-content: space-between; min-height: 435px; padding: 25px 25px 27px; border: 1px solid rgba(245, 241, 232, 0.22); border-radius: 23px; background: rgba(245, 241, 232, 0.08); }
+      .category-card:nth-child(2) { background: rgba(220, 232, 219, 0.16); }
+      .category-card:nth-child(3) { margin-top: 30px; background: rgba(166, 90, 88, 0.34); }
+      .category-card:nth-child(4) { margin-top: 12px; }
+      .category-card .card-index { color: #e9b1ad; font-family: monospace; font-size: 18px; }
+      .category-card h3 { margin: 28px 0 0; font-family: "Noto Serif SC", serif; font-size: 40px; line-height: 1.15; font-weight: 800; }
+      .category-card p { margin: auto 0 0; color: rgba(245, 241, 232, 0.68); font-size: 20px; line-height: 1.5; }
+      .category-card .category-line { width: 46px; height: 4px; margin-top: 22px; background: var(--sage); }
+
+      .scene-5 { background: var(--oat); }
+      .scene-5 .scene-content { justify-content: space-between; }
+      .scene-5 .feature-layout { display: grid; grid-template-columns: 0.94fr 1.06fr; gap: 64px; align-items: center; flex: 1; min-height: 0; }
+      .scene-5 .feature-image { height: 680px; }
+      .scene-5 .feature-copy { padding: 0 20px 0 0; }
+      .scene-5 .feature-copy .title { font-size: 77px; }
+      .feature-price { margin-top: 30px; color: var(--berry); font-family: monospace; font-size: 52px; font-weight: 700; font-variant-numeric: tabular-nums; }
+      .feature-price small { color: rgba(24, 37, 31, 0.5); font-family: "Noto Sans SC", sans-serif; font-size: 21px; font-weight: 500; }
+      .feature-points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 28px; }
+      .feature-point { padding: 17px 13px; border-radius: 16px; background: rgba(220, 232, 219, 0.78); color: var(--forest); font-size: 19px; font-weight: 700; text-align: center; }
+
+      .scene-6 { background: var(--warm-white); }
+      .scene-6 .scene-content { align-items: center; justify-content: center; text-align: center; }
+      .scene-6::before { background: radial-gradient(circle at 50% 45%, rgba(47, 90, 71, 0.12), rgba(47, 90, 71, 0) 39%); }
+      .scene-6 .brand-lockup { flex-direction: column; gap: 11px; }
+      .scene-6 .brand-mark { width: 86px; height: 86px; font-size: 39px; }
+      .scene-6 .brand-name { font-size: 46px; }
+      .scene-6 .brand-en { font-size: 16px; }
+      .final-title { max-width: 1050px; margin: 38px auto 0; font-family: "Noto Serif SC", serif; font-size: 82px; line-height: 1.15; letter-spacing: -0.045em; font-weight: 850; }
+      .final-title em { color: var(--forest); font-style: normal; }
+      .final-sub { max-width: 600px; margin: 25px auto 0; color: rgba(24, 37, 31, 0.62); font-size: 26px; line-height: 1.5; }
+      .final-rule { width: 135px; height: 4px; margin: 42px auto 0; background: var(--berry); transform-origin: center; }
+      .final-meta { margin-top: 55px; color: rgba(24, 37, 31, 0.46); font-size: 17px; letter-spacing: 0.16em; }
+
+      .transition { position: absolute; inset: 0; z-index: 20; pointer-events: none; background: var(--warm-white); }
+      .transition.berry { background: var(--berry); }
+      .transition.forest { background: var(--forest); }
+
+      @media (max-width: 1200px) {
+        .scene { padding: 56px 66px 54px; }
+        .scene-1 .hero-grid, .scene-2 .process-grid, .scene-5 .feature-layout { gap: 38px; }
+        .title { font-size: 74px; }
+        .scene-1 .hero-image, .scene-5 .feature-image { height: 610px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-nass" id="root" data-composition-id="xinghan-pet-treats-promo" data-start="0" data-duration="24" data-width="1920" data-height="1080" data-track-index="0">
+      <div data-hf-id="hf-39sj" class="scene-stack">
+        <section data-hf-id="hf-7fqp" id="scene-1" class="scene scene-1 clip" data-start="0" data-duration="3.7" data-track-index="1" aria-label="品牌开场">
+          <div data-hf-id="hf-cn5c" class="scene-content">
+            <div data-hf-id="hf-o5lv" class="topline"><span data-hf-id="hf-fxq3">星翰宠食 · 品牌短片</span><span data-hf-id="hf-wj3h" class="index">01 / 06</span></div>
+            <div data-hf-id="hf-qqr5" class="hero-grid">
+              <div data-hf-id="hf-jloi" class="hero-copy">
+                <div data-hf-id="hf-3yi1" class="eyebrow">SMALL BATCH · BIG LOVE</div>
+                <h1 data-hf-id="hf-axnf" class="title">把自然的好，<em data-hf-id="hf-fq0f">留给最亲爱的它。</em></h1>
+                <p data-hf-id="hf-v297" class="subtitle">从一块原肉开始，少一点复杂，多一点真诚。为每一口零食，准备安心又好吃的理由。</p>
+                <div data-hf-id="hf-r0ls" class="promise-row"><span data-hf-id="hf-fuhu" class="promise-dot"></span><span data-hf-id="hf-0exg" class="body-copy">单一原料　·　低温慢做　·　不添加香精</span></div>
+              </div>
+              <div data-hf-id="hf-izz1" class="image-frame hero-image">
+                <img data-hf-id="hf-pl46" class="scene-image" data-layout-allow-overflow="" src="assets/hero-moss-paw.jpg" alt="星翰宠食自然风格产品摄影">
+                <span data-hf-id="hf-5qg0" class="image-tag">原料可见 · 安心可感</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section data-hf-id="hf-e3xk" id="scene-2" class="scene scene-2 clip" data-start="3.2" data-duration="4.1" data-track-index="2" aria-label="原料场景">
+          <div data-hf-id="hf-o0eg" class="scene-content">
+            <div data-hf-id="hf-pz6r" class="topline"><span data-hf-id="hf-wdzh">01 / 原料可见</span><span data-hf-id="hf-snuc" class="index">真实食材 · 真实香气</span></div>
+            <div data-hf-id="hf-zn1k" class="process-grid">
+              <div data-hf-id="hf-seg4" class="image-frame ingredient-image"><img data-hf-id="hf-ggoe" class="scene-image" data-layout-allow-overflow="" src="assets/chicken-breast.jpg" alt="新鲜鸡胸肉原料"><span data-hf-id="hf-df1l" class="image-tag">鸡胸肉 · 单一原料</span></div>
+              <div data-hf-id="hf-owfx" class="side-copy">
+                <div data-hf-id="hf-grkv" class="eyebrow">FROM THE SOURCE</div>
+                <h2 data-hf-id="hf-oqzs" class="title">看得见的<em data-hf-id="hf-hbhw">好原料。</em></h2>
+                <p data-hf-id="hf-56xw" class="body-copy">精选整块鸡胸肉与自然食材，保留本真的色泽、香气和口感。</p>
+                <div data-hf-id="hf-v5im" class="ingredient-note"><div data-hf-id="hf-j9vo" class="note-box"><strong data-hf-id="hf-c73h">01</strong><span data-hf-id="hf-one1">可追溯食材</span></div><div data-hf-id="hf-2j98" class="note-box"><strong data-hf-id="hf-k581">0%</strong><span data-hf-id="hf-f6ag">人工香精添加</span></div></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section data-hf-id="hf-n34k" id="scene-3" class="scene scene-3 clip" data-start="7.5" data-duration="3.5" data-track-index="3" aria-label="工艺场景">
+          <div data-hf-id="hf-mthd" class="scene-content">
+            <div data-hf-id="hf-pkvq" class="topline"><span data-hf-id="hf-joej">02 / 低温慢做</span><span data-hf-id="hf-wujp" class="index">PRESERVE THE GOOD</span></div>
+            <div data-hf-id="hf-5qny" class="process-head"><div data-hf-id="hf-yeow"><div data-hf-id="hf-maic" class="eyebrow">SLOWLY MADE</div><h2 data-hf-id="hf-gha8" class="title">让时间，<em data-hf-id="hf-qsr0">把香气留下。</em></h2></div><p data-hf-id="hf-tapp" class="process-claim"><strong data-hf-id="hf-mui5">低温烘焙，保留自然风味</strong><span data-hf-id="hf-isv9" class="body-copy">不急着改变，只认真守住食材最好的样子。</span></p></div>
+            <div data-hf-id="hf-mgua" class="product-pair"><div data-hf-id="hf-v9ur" class="image-frame product-shot"><img data-hf-id="hf-j2nd" class="scene-image" data-layout-allow-overflow="" src="assets/chicken-pumpkin.jpg" alt="鸡肉南瓜零食"><span data-hf-id="hf-326z" class="image-tag">鸡肉 × 南瓜</span></div><div data-hf-id="hf-z8v7" class="image-frame product-shot"><img data-hf-id="hf-ztyi" class="scene-image" data-layout-allow-overflow="" src="assets/freeze-dried-salmon.jpg" alt="冻干三文鱼零食"><span data-hf-id="hf-wpri" class="image-tag">冻干三文鱼</span><span data-hf-id="hf-8hgg" class="process-stamp">低温 · 慢慢做</span></div></div>
+          </div>
+        </section>
+
+        <section data-hf-id="hf-r6t0" id="scene-4" class="scene scene-4 clip" data-start="11.0" data-duration="4.8" data-track-index="4" aria-label="商品矩阵">
+          <div data-hf-id="hf-n7se" class="scene-content">
+            <div data-hf-id="hf-p6kp" class="topline"><span data-hf-id="hf-fzsc">星翰宠食 · 精选零食</span><span data-hf-id="hf-026k" class="index">04 / 06</span></div>
+            <div data-hf-id="hf-c3m0" class="eyebrow">A TREAT FOR EVERY MOMENT</div>
+            <h2 data-hf-id="hf-bdj5" class="title">从日常奖励，<em data-hf-id="hf-2qx4">到认真陪伴。</em></h2>
+            <div data-hf-id="hf-a46i" class="rule"></div>
+            <div data-hf-id="hf-2wax" class="category-grid">
+              <article data-hf-id="hf-cdfk" class="category-card"><span data-hf-id="hf-o88z" class="card-index">01</span><h3 data-hf-id="hf-ozqy">鸡肉原香</h3><p data-hf-id="hf-xex1">山野鸡胸肉干　·　鸡肉南瓜软粒</p><span data-hf-id="hf-3y9c" class="category-line"></span></article>
+              <article data-hf-id="hf-q1h4" class="category-card"><span data-hf-id="hf-ntxy" class="card-index">02</span><h3 data-hf-id="hf-cd54">冻干锁鲜</h3><p data-hf-id="hf-i4vs">冻干鸡胸粒　·　冻干三文鱼丁</p><span data-hf-id="hf-g0so" class="category-line"></span></article>
+              <article data-hf-id="hf-ouk1" class="category-card"><span data-hf-id="hf-nfmx" class="card-index">03</span><h3 data-hf-id="hf-7uhq">洁齿陪伴</h3><p data-hf-id="hf-x6e0">海藻洁齿棒　·　低敏洁齿环</p><span data-hf-id="hf-etvl" class="category-line"></span></article>
+              <article data-hf-id="hf-p8v2" class="category-card"><span data-hf-id="hf-n1bw" class="card-index">04</span><h3 data-hf-id="hf-z1mp">训练奖励</h3><p data-hf-id="hf-zo1t">迷你鸡肉奖励粒　·　奶酪南瓜训练粒</p><span data-hf-id="hf-f86m" class="category-line"></span></article>
+            </div>
+          </div>
+        </section>
+
+        <section data-hf-id="hf-w504" id="scene-5" class="scene scene-5 clip" data-start="15.6" data-duration="4.8" data-track-index="5" aria-label="精选卖点">
+          <div data-hf-id="hf-m0vb" class="scene-content">
+            <div data-hf-id="hf-os9o" class="topline"><span data-hf-id="hf-5r9f">03 / 精选一口</span><span data-hf-id="hf-s5bk" class="index">HONESTLY GOOD</span></div>
+            <div data-hf-id="hf-60w9" class="feature-layout"><div data-hf-id="hf-mdvp" class="image-frame feature-image"><img data-hf-id="hf-pllh" class="scene-image" data-layout-allow-overflow="" src="assets/freeze-dried-chicken.jpg" alt="冻干鸡胸粒"><span data-hf-id="hf-278p" class="image-tag">冻干鸡胸粒 · 60g</span></div><div data-hf-id="hf-khco" class="feature-copy"><div data-hf-id="hf-90ct" class="eyebrow">THE EVERYDAY FAVORITE</div><h2 data-hf-id="hf-fuy8" class="title">一口冻干鸡胸粒，<em data-hf-id="hf-8ydh">锁住自然肉香。</em></h2><p data-hf-id="hf-mvey" class="body-copy">高蛋白、低脂肪，适合日常奖励与训练陪伴。每一粒，都保留清晰可见的原料感。</p><div data-hf-id="hf-a82m" class="feature-price">¥49 <small data-hf-id="hf-3bry">/ 60g</small></div><div data-hf-id="hf-ycgu" class="feature-points"><span data-hf-id="hf-jq14" class="feature-point">高蛋白</span><span data-hf-id="hf-x5mp" class="feature-point">锁鲜</span><span data-hf-id="hf-vfto" class="feature-point">低脂</span></div></div></div>
+          </div>
+        </section>
+
+        <section data-hf-id="hf-4cai" id="scene-6" class="scene scene-6 clip" data-start="20.2" data-duration="3.8" data-track-index="6" aria-label="品牌收束">
+          <div data-hf-id="hf-mf6c" class="scene-content"><div data-hf-id="hf-umee" class="brand-lockup"><span data-hf-id="hf-l6f7" class="brand-mark">星</span><div data-hf-id="hf-y7yw"><span data-hf-id="hf-wmhm" class="brand-name">星翰宠食</span><span data-hf-id="hf-itoz" class="brand-en">XINGHAN PET TREATS</span></div></div><h2 data-hf-id="hf-24yg" class="final-title">每一口，<em data-hf-id="hf-vc8m">都值得认真对待。</em></h2><p data-hf-id="hf-sa5x" class="final-sub">好原料，做好每一口。把自然的好，留给最亲爱的它。</p><div data-hf-id="hf-gpzf" class="final-rule"></div><p data-hf-id="hf-usox" class="final-meta">星翰宠食 · 自然 · 真诚 · 陪伴</p></div>
+        </section>
+
+        <div data-hf-id="hf-5cis" id="transition-1" class="transition clip" data-layout-allow-occlusion="" data-start="2.9" data-duration="0.8" data-track-index="10"></div>
+        <div data-hf-id="hf-ad1c" id="transition-2" class="transition berry clip" data-layout-allow-occlusion="" data-start="7.2" data-duration="0.8" data-track-index="11"></div>
+        <div data-hf-id="hf-s615" id="transition-3" class="transition clip" data-layout-allow-occlusion="" data-start="10.7" data-duration="0.8" data-track-index="12"></div>
+        <div data-hf-id="hf-dauv" id="transition-4" class="transition forest clip" data-layout-allow-occlusion="" data-start="15.25" data-duration="0.8" data-track-index="13"></div>
+        <div data-hf-id="hf-gbic" id="transition-5" class="transition clip" data-layout-allow-occlusion="" data-start="19.85" data-duration="0.8" data-track-index="14"></div>
+      </div>
+    </div>
+
+    <script src="vendor/gsap.min.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true, defaults: { overwrite: "auto" } });
+
+      // Scene 1 — brand entrance: statement leads, image follows, promise resolves.
+      tl.from("#scene-1 .topline", { y: -26, opacity: 0, duration: 0.5, ease: "power3.out" }, 0.2);
+      tl.from("#scene-1 .eyebrow", { x: -48, opacity: 0, duration: 0.55, ease: "expo.out" }, 0.35);
+      tl.from("#scene-1 .title", { y: 58, opacity: 0, duration: 0.78, ease: "power3.out" }, 0.48);
+      tl.from("#scene-1 .subtitle", { x: -24, opacity: 0, duration: 0.62, ease: "sine.out" }, 0.82);
+      tl.from("#scene-1 .promise-row", { scale: 0.86, opacity: 0, duration: 0.52, ease: "back.out(1.15)" }, 1.18);
+      tl.from("#scene-1 .hero-image", { x: 48, opacity: 0, duration: 0.82, ease: "power2.out" }, 0.58);
+      tl.to("#scene-1 .scene-image", { scale: 1.04, duration: 3.1, ease: "sine.inOut" }, 0.55);
+      tl.fromTo("#transition-1", { opacity: 1 }, { opacity: 0, duration: 0.8, ease: "sine.inOut" }, 2.9);
+
+      // Scene 2 — ingredient story: large image establishes a tactile pause.
+      tl.from("#scene-2 .topline", { x: 42, opacity: 0, duration: 0.45, ease: "power2.out" }, 3.4);
+      tl.from("#scene-2 .ingredient-image", { scale: 0.92, opacity: 0, duration: 0.72, ease: "expo.out" }, 3.55);
+      tl.from("#scene-2 .eyebrow", { y: 30, opacity: 0, duration: 0.5, ease: "sine.out" }, 3.75);
+      tl.from("#scene-2 .title", { x: 50, opacity: 0, duration: 0.7, ease: "power3.out" }, 3.92);
+      tl.from("#scene-2 .body-copy", { y: 26, opacity: 0, duration: 0.52, ease: "power1.out" }, 4.3);
+      tl.from("#scene-2 .note-box", { y: 26, opacity: 0, duration: 0.46, ease: "back.out(1.1)", stagger: 0.12 }, 4.56);
+      tl.to("#scene-2 .scene-image", { scale: 1.035, duration: 3.3, ease: "sine.inOut" }, 3.45);
+      tl.fromTo("#transition-2", { opacity: 1 }, { opacity: 0, duration: 0.8, ease: "power2.inOut" }, 7.2);
+
+      // Scene 3 — process: paired product images arrive with different weights.
+      tl.from("#scene-3 .topline", { y: -22, opacity: 0, duration: 0.4, ease: "power3.out" }, 7.72);
+      tl.from("#scene-3 .eyebrow", { scaleX: 0.86, transformOrigin: "left center", opacity: 0, duration: 0.6, ease: "sine.out" }, 7.85);
+      tl.from("#scene-3 .title", { x: -54, opacity: 0, duration: 0.66, ease: "expo.out" }, 8.0);
+      tl.from("#scene-3 .process-claim", { x: 46, opacity: 0, duration: 0.58, ease: "power2.out" }, 8.22);
+      tl.from("#scene-3 .product-shot", { y: 42, opacity: 0, duration: 0.6, ease: "back.out(1.08)", stagger: 0.18 }, 8.45);
+      tl.from("#scene-3 .process-stamp", { scale: 0.55, opacity: 0, duration: 0.55, ease: "elastic.out(1, 0.35)" }, 9.0);
+      tl.to("#scene-3 .product-shot:first-child .scene-image", { scale: 1.035, duration: 2.5, ease: "sine.inOut" }, 8.4);
+      tl.to("#scene-3 .product-shot:last-child .scene-image", { scale: 1.055, duration: 2.7, ease: "sine.inOut" }, 8.6);
+      tl.fromTo("#transition-3", { opacity: 1 }, { opacity: 0, duration: 0.8, ease: "sine.inOut" }, 10.7);
+
+      // Scene 4 — category matrix: a topic shift signaled by the forest overlay.
+      tl.from("#scene-4 .topline", { y: -24, opacity: 0, duration: 0.42, ease: "power3.out" }, 11.18);
+      tl.from("#scene-4 .eyebrow", { x: -38, opacity: 0, duration: 0.48, ease: "expo.out" }, 11.32);
+      tl.from("#scene-4 .title", { y: 46, opacity: 0, duration: 0.65, ease: "power2.out" }, 11.48);
+      tl.from("#scene-4 .rule", { scaleX: 0, duration: 0.6, ease: "sine.inOut" }, 11.72);
+      tl.from("#scene-4 .category-card", { y: 58, opacity: 0, rotation: (i) => (i % 2 === 0 ? -1 : 1), duration: 0.58, ease: "back.out(1.08)", stagger: 0.13 }, 11.86);
+      tl.fromTo("#transition-4", { opacity: 1 }, { opacity: 0, duration: 0.8, ease: "power2.inOut" }, 15.25);
+
+      // Scene 5 — hero product: the product image lands before the selling copy.
+      tl.from("#scene-5 .topline", { x: 36, opacity: 0, duration: 0.42, ease: "power2.out" }, 15.82);
+      tl.from("#scene-5 .feature-image", { x: -48, opacity: 0, duration: 0.72, ease: "expo.out" }, 15.98);
+      tl.from("#scene-5 .eyebrow", { y: 26, opacity: 0, duration: 0.45, ease: "sine.out" }, 16.18);
+      tl.from("#scene-5 .title", { x: 48, opacity: 0, duration: 0.7, ease: "power3.out" }, 16.34);
+      tl.from("#scene-5 .body-copy", { y: 26, opacity: 0, duration: 0.5, ease: "power1.out" }, 16.75);
+      tl.from("#scene-5 .feature-price", { scale: 0.7, opacity: 0, duration: 0.55, ease: "back.out(1.15)" }, 17.1);
+      tl.from("#scene-5 .feature-point", { y: 26, opacity: 0, duration: 0.42, ease: "power2.out", stagger: 0.1 }, 17.4);
+      tl.to("#scene-5 .scene-image", { scale: 1.04, duration: 3.2, ease: "sine.inOut" }, 15.98);
+      tl.fromTo("#transition-5", { opacity: 1 }, { opacity: 0, duration: 0.8, ease: "sine.inOut" }, 19.85);
+
+      // Scene 6 — only the final scene may fade out.
+      tl.from("#scene-6 .brand-lockup", { scale: 0.82, opacity: 0, duration: 0.72, ease: "back.out(1.12)" }, 20.48);
+      tl.from("#scene-6 .final-title", { y: 48, opacity: 0, duration: 0.74, ease: "power3.out" }, 20.76);
+      tl.from("#scene-6 .final-sub", { y: 26, opacity: 0, duration: 0.5, ease: "sine.out" }, 21.18);
+      tl.from("#scene-6 .final-rule", { scaleX: 0, duration: 0.55, ease: "expo.out" }, 21.48);
+      tl.from("#scene-6 .final-meta", { x: 24, opacity: 0, duration: 0.6, ease: "power1.out" }, 21.8);
+      tl.to("#scene-6 .scene-content", { opacity: 0, duration: 0.65, ease: "sine.in" }, 23.25);
+
+      window.__timelines["xinghan-pet-treats-promo"] = tl;
+    </script>
+  </body>
+</html>

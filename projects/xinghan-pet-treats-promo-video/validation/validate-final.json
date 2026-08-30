@@ -1,0 +1,444 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "contrast": [
+    {
+      "time": 2.4,
+      "selector": "span",
+      "text": "星翰宠食 · 品牌短片",
+      "ratio": 6.97,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(245,241,232)"
+    },
+    {
+      "time": 2.4,
+      "selector": "span.index",
+      "text": "01 / 06",
+      "ratio": 4.1,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(166,90,88)",
+      "bg": "rgb(240,232,223)"
+    },
+    {
+      "time": 2.4,
+      "selector": "div.eyebrow",
+      "text": "SMALL BATCH · BIG LOVE",
+      "ratio": 4.41,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(166,90,88)",
+      "bg": "rgb(245,241,232)"
+    },
+    {
+      "time": 2.4,
+      "selector": "h1.title",
+      "text": "把自然的好，留给最亲爱的它。",
+      "ratio": 14.08,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(24,37,31)",
+      "bg": "rgb(245,241,232)"
+    },
+    {
+      "time": 2.4,
+      "selector": "em",
+      "text": "留给最亲爱的它。",
+      "ratio": 6.97,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(245,241,232)"
+    },
+    {
+      "time": 2.4,
+      "selector": "p.subtitle",
+      "text": "从一块原肉开始，少一点复杂，多一点真诚。为每一口零食，准备安心又好吃的理由。",
+      "ratio": 5.94,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(86,94,87)",
+      "bg": "rgb(245,241,232)"
+    },
+    {
+      "time": 2.4,
+      "selector": "span.body-copy",
+      "text": "单一原料　·　低温慢做　·　不添加香精",
+      "ratio": 5.94,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(86,94,87)",
+      "bg": "rgb(245,241,232)"
+    },
+    {
+      "time": 2.4,
+      "selector": "span.image-tag",
+      "text": "原料可见 · 安心可感",
+      "ratio": 6.97,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(245,241,232)"
+    },
+    {
+      "time": 7.2,
+      "selector": "span",
+      "text": "01 / 原料可见",
+      "ratio": 1.58,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(166,90,88)"
+    },
+    {
+      "time": 7.2,
+      "selector": "span.index",
+      "text": "真实食材 · 真实香气",
+      "ratio": 1,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(166,90,88)",
+      "bg": "rgb(166,90,88)"
+    },
+    {
+      "time": 7.2,
+      "selector": "span.image-tag",
+      "text": "鸡胸肉 · 单一原料",
+      "ratio": 1.58,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(166,90,88)"
+    },
+    {
+      "time": 7.2,
+      "selector": "div.eyebrow",
+      "text": "FROM THE SOURCE",
+      "ratio": 1,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(166,90,88)",
+      "bg": "rgb(166,90,88)"
+    },
+    {
+      "time": 7.2,
+      "selector": "h2.title",
+      "text": "看得见的好原料。",
+      "ratio": 3.19,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(24,37,31)",
+      "bg": "rgb(166,90,88)"
+    },
+    {
+      "time": 7.2,
+      "selector": "em",
+      "text": "好原料。",
+      "ratio": 1.58,
+      "wcagAA": false,
+      "large": true,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(166,90,88)"
+    },
+    {
+      "time": 7.2,
+      "selector": "p.body-copy",
+      "text": "精选整块鸡胸肉与自然食材，保留本真的色泽、香气和口感。",
+      "ratio": 2.41,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(64,52,47)",
+      "bg": "rgb(166,90,88)"
+    },
+    {
+      "time": 7.2,
+      "selector": "strong",
+      "text": "01",
+      "ratio": 1.58,
+      "wcagAA": false,
+      "large": true,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(166,90,88)"
+    },
+    {
+      "time": 7.2,
+      "selector": "span",
+      "text": "可追溯食材",
+      "ratio": 2.1,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(81,58,54)",
+      "bg": "rgb(166,90,88)"
+    },
+    {
+      "time": 7.2,
+      "selector": "strong",
+      "text": "0%",
+      "ratio": 1.58,
+      "wcagAA": false,
+      "large": true,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(166,90,88)"
+    },
+    {
+      "time": 7.2,
+      "selector": "span",
+      "text": "人工香精添加",
+      "ratio": 2.1,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(81,58,54)",
+      "bg": "rgb(166,90,88)"
+    },
+    {
+      "time": 12,
+      "selector": "span",
+      "text": "星翰宠食 · 精选零食",
+      "ratio": 4.52,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(190,199,187)",
+      "bg": "rgb(47,90,71)"
+    },
+    {
+      "time": 12,
+      "selector": "span.index",
+      "text": "04 / 06",
+      "ratio": 1.23,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(166,90,88)",
+      "bg": "rgb(67,106,88)"
+    },
+    {
+      "time": 12,
+      "selector": "div.eyebrow",
+      "text": "A TREAT FOR EVERY MOMENT",
+      "ratio": 4.25,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(233,177,173)",
+      "bg": "rgb(47,90,71)"
+    },
+    {
+      "time": 12,
+      "selector": "h2.title",
+      "text": "从日常奖励，到认真陪伴。",
+      "ratio": 6.97,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,241,232)",
+      "bg": "rgb(47,90,71)"
+    },
+    {
+      "time": 12,
+      "selector": "em",
+      "text": "到认真陪伴。",
+      "ratio": 6.21,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(220,232,219)",
+      "bg": "rgb(47,90,71)"
+    },
+    {
+      "time": 12,
+      "selector": "span.card-index",
+      "text": "01",
+      "ratio": 3.69,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(233,177,173)",
+      "bg": "rgb(58,99,80)"
+    },
+    {
+      "time": 12,
+      "selector": "h3",
+      "text": "鸡肉原香",
+      "ratio": 6.05,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,241,232)",
+      "bg": "rgb(58,99,80)"
+    },
+    {
+      "time": 12,
+      "selector": "p",
+      "text": "山野鸡胸肉干　·　鸡肉南瓜软粒",
+      "ratio": 3.78,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(185,196,183)",
+      "bg": "rgb(58,99,80)"
+    },
+    {
+      "time": 12,
+      "selector": "span.card-index",
+      "text": "02",
+      "ratio": 4.12,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(233,177,173)",
+      "bg": "rgb(49,92,73)"
+    },
+    {
+      "time": 12,
+      "selector": "h3",
+      "text": "冻干锁鲜",
+      "ratio": 6.76,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,241,232)",
+      "bg": "rgb(49,92,73)"
+    },
+    {
+      "time": 12,
+      "selector": "p",
+      "text": "冻干鸡胸粒　·　冻干三文鱼丁",
+      "ratio": 4.09,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(182,193,181)",
+      "bg": "rgb(49,92,73)"
+    },
+    {
+      "time": 16.8,
+      "selector": "span",
+      "text": "03 / 精选一口",
+      "ratio": 5.98,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(231,224,210)"
+    },
+    {
+      "time": 16.8,
+      "selector": "span.index",
+      "text": "HONESTLY GOOD",
+      "ratio": 3.51,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(166,90,88)",
+      "bg": "rgb(227,215,202)"
+    },
+    {
+      "time": 16.8,
+      "selector": "span.image-tag",
+      "text": "冻干鸡胸粒 · 60g",
+      "ratio": 6.97,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(245,241,232)"
+    },
+    {
+      "time": 16.8,
+      "selector": "div.eyebrow",
+      "text": "THE EVERYDAY FAVORITE",
+      "ratio": 3.57,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(166,90,88)",
+      "bg": "rgb(228,217,204)"
+    },
+    {
+      "time": 16.8,
+      "selector": "h2.title",
+      "text": "一口冻干鸡胸粒，锁住自然肉香。",
+      "ratio": 11.49,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(24,37,31)",
+      "bg": "rgb(228,218,204)"
+    },
+    {
+      "time": 16.8,
+      "selector": "em",
+      "text": "锁住自然肉香。",
+      "ratio": 5.68,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(228,218,204)"
+    },
+    {
+      "time": 16.8,
+      "selector": "p.body-copy",
+      "text": "高蛋白、低脂肪，适合日常奖励与训练陪伴。每一粒，都保留清晰可见的原料感。",
+      "ratio": 5.38,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(81,89,80)",
+      "bg": "rgb(229,221,207)"
+    },
+    {
+      "time": 21.6,
+      "selector": "span.brand-mark",
+      "text": "星",
+      "ratio": 6.31,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(231,231,221)"
+    },
+    {
+      "time": 21.6,
+      "selector": "span.brand-name",
+      "text": "星翰宠食",
+      "ratio": 6.12,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(227,228,218)"
+    },
+    {
+      "time": 21.6,
+      "selector": "span.brand-en",
+      "text": "XINGHAN PET TREATS",
+      "ratio": 6.01,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(225,226,216)"
+    },
+    {
+      "time": 21.6,
+      "selector": "h2.final-title",
+      "text": "每一口，都值得认真对待。",
+      "ratio": 13.02,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(24,37,31)",
+      "bg": "rgb(234,233,224)"
+    },
+    {
+      "time": 21.6,
+      "selector": "em",
+      "text": "都值得认真对待。",
+      "ratio": 6.25,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(47,90,71)",
+      "bg": "rgb(230,230,220)"
+    },
+    {
+      "time": 21.6,
+      "selector": "p.final-sub",
+      "text": "好原料，做好每一口。把自然的好，留给最亲爱的它。",
+      "ratio": 4.21,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(104,111,104)",
+      "bg": "rgb(234,232,223)"
+    }
+  ],
+  "contrastFailures": 20,
+  "_meta": {
+    "version": "0.8.20",
+    "latestVersion": "0.8.20",
+    "updateAvailable": false,
+    "deprecated": true
+  }
+}
