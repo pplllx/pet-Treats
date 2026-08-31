@@ -1,0 +1,4396 @@
+{
+  "composition": "/Users/pengpenglu/Documents/ChatGPT/制作一个宠物零食售卖的前端页面网站/.worktrees/hyperframes-promo-video/projects/xinghan-pet-treats-promo-video",
+  "duration": 24,
+  "totalTweens": 46,
+  "mappedTweens": 46,
+  "skippedMicroTweens": 0,
+  "tweens": [
+    {
+      "index": 1,
+      "selector": "div.topline",
+      "targets": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 0.2,
+      "end": 0.7,
+      "duration": 0.5,
+      "ease": "power3.out",
+      "bboxes": [
+        {
+          "t": 0.242,
+          "x": 96,
+          "y": 52,
+          "w": 1728,
+          "h": 26,
+          "opacity": 0.2412,
+          "visible": true
+        },
+        {
+          "t": 0.325,
+          "x": 96,
+          "y": 61,
+          "w": 1728,
+          "h": 26,
+          "opacity": 0.5904,
+          "visible": true
+        },
+        {
+          "t": 0.408,
+          "x": 96,
+          "y": 69,
+          "w": 1728,
+          "h": 26,
+          "opacity": 0.8704,
+          "visible": true
+        },
+        {
+          "t": 0.492,
+          "x": 96,
+          "y": 71,
+          "w": 1728,
+          "h": 26,
+          "opacity": 0.9526,
+          "visible": true
+        },
+        {
+          "t": 0.575,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 0.9949,
+          "visible": true
+        },
+        {
+          "t": 0.658,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 0.9997,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "div.topline animates y+opacity over 0.50s (power3.out). moves 20px down. opacity 0.2→1.0. ends at (96, 72) 1728×26px."
+    },
+    {
+      "index": 2,
+      "selector": "div.eyebrow",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 0.35,
+      "end": 0.9,
+      "duration": 0.55,
+      "ease": "expo.out",
+      "bboxes": [
+        {
+          "t": 0.396,
+          "x": 57,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 0.1888,
+          "visible": true
+        },
+        {
+          "t": 0.487,
+          "x": 85,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 0.7682,
+          "visible": true
+        },
+        {
+          "t": 0.579,
+          "x": 93,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 0.941,
+          "visible": true
+        },
+        {
+          "t": 0.671,
+          "x": 95,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 0.9888,
+          "visible": true
+        },
+        {
+          "t": 0.762,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 0.997,
+          "visible": true
+        },
+        {
+          "t": 0.854,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 0.9997,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "div.eyebrow animates x+opacity over 0.55s (expo.out). moves 39px right. opacity 0.2→1.0. ends at (96, 342) 464×29px."
+    },
+    {
+      "index": 3,
+      "selector": "h1.title",
+      "targets": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 0.48,
+      "end": 1.26,
+      "duration": 0.78,
+      "ease": "power3.out",
+      "bboxes": [
+        {
+          "t": 0.545,
+          "x": 96,
+          "y": 433,
+          "w": 864,
+          "h": 199,
+          "opacity": 0.2467,
+          "visible": true
+        },
+        {
+          "t": 0.675,
+          "x": 96,
+          "y": 409,
+          "w": 864,
+          "h": 199,
+          "opacity": 0.6652,
+          "visible": true
+        },
+        {
+          "t": 0.805,
+          "x": 96,
+          "y": 396,
+          "w": 864,
+          "h": 199,
+          "opacity": 0.879,
+          "visible": true
+        },
+        {
+          "t": 0.935,
+          "x": 96,
+          "y": 391,
+          "w": 864,
+          "h": 199,
+          "opacity": 0.9692,
+          "visible": true
+        },
+        {
+          "t": 1.065,
+          "x": 96,
+          "y": 390,
+          "w": 864,
+          "h": 199,
+          "opacity": 0.9929,
+          "visible": true
+        },
+        {
+          "t": 1.195,
+          "x": 96,
+          "y": 389,
+          "w": 864,
+          "h": 199,
+          "opacity": 0.9998,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "h1.title animates y+opacity over 0.78s (power3.out). moves 44px up. opacity 0.2→1.0. ends at (96, 389) 864×199px."
+    },
+    {
+      "index": 4,
+      "selector": "img.scene-image",
+      "targets": 1,
+      "props": [
+        "scale"
+      ],
+      "start": 0.55,
+      "end": 3.65,
+      "duration": 3.1,
+      "ease": "sine.inOut",
+      "bboxes": [
+        {
+          "t": 0.808,
+          "x": 1048,
+          "y": 225,
+          "w": 795,
+          "h": 690,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 1.325,
+          "x": 1027,
+          "y": 223,
+          "w": 799,
+          "h": 694,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 1.842,
+          "x": 1024,
+          "y": 220,
+          "w": 806,
+          "h": 700,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 2.358,
+          "x": 1020,
+          "y": 216,
+          "w": 814,
+          "h": 707,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 2.875,
+          "x": 1016,
+          "y": 213,
+          "w": 821,
+          "h": 713,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 3.392,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 717,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "flags": [
+        "paced-slow",
+        "collision"
+      ],
+      "summary": "img.scene-image animates scale over 3.10s (sine.inOut). moves 14px up and 34px left. scales. width 795→826px. height 690→717px. ends at (1014, 211) 826×717px. FLAGS: paced-slow. Overlaps another animated element."
+    },
+    {
+      "index": 5,
+      "selector": "div.image-frame.hero-image",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 0.58,
+      "end": 1.4,
+      "duration": 0.82,
+      "ease": "power2.out",
+      "bboxes": [
+        {
+          "t": 0.648,
+          "x": 1069,
+          "y": 225,
+          "w": 794,
+          "h": 690,
+          "opacity": 0.1827,
+          "visible": true
+        },
+        {
+          "t": 0.785,
+          "x": 1052,
+          "y": 225,
+          "w": 794,
+          "h": 690,
+          "opacity": 0.5393,
+          "visible": true
+        },
+        {
+          "t": 0.922,
+          "x": 1040,
+          "y": 225,
+          "w": 794,
+          "h": 690,
+          "opacity": 0.7733,
+          "visible": true
+        },
+        {
+          "t": 1.058,
+          "x": 1034,
+          "y": 225,
+          "w": 794,
+          "h": 690,
+          "opacity": 0.9106,
+          "visible": true
+        },
+        {
+          "t": 1.195,
+          "x": 1031,
+          "y": 225,
+          "w": 794,
+          "h": 690,
+          "opacity": 0.977,
+          "visible": true
+        },
+        {
+          "t": 1.332,
+          "x": 1030,
+          "y": 225,
+          "w": 794,
+          "h": 690,
+          "opacity": 0.9982,
+          "visible": true
+        }
+      ],
+      "flags": [
+        "collision"
+      ],
+      "summary": "div.image-frame.hero-image animates x+opacity over 0.82s (power2.out). moves 39px left. opacity 0.2→1.0. ends at (1030, 225) 794×690px. Overlaps another animated element."
+    },
+    {
+      "index": 6,
+      "selector": "p.subtitle",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 0.82,
+      "end": 1.44,
+      "duration": 0.62,
+      "ease": "sine.out",
+      "bboxes": [
+        {
+          "t": 0.872,
+          "x": 75,
+          "y": 614,
+          "w": 680,
+          "h": 84,
+          "opacity": 0.118,
+          "visible": true
+        },
+        {
+          "t": 0.975,
+          "x": 81,
+          "y": 614,
+          "w": 680,
+          "h": 84,
+          "opacity": 0.3631,
+          "visible": true
+        },
+        {
+          "t": 1.078,
+          "x": 86,
+          "y": 614,
+          "w": 680,
+          "h": 84,
+          "opacity": 0.585,
+          "visible": true
+        },
+        {
+          "t": 1.182,
+          "x": 90,
+          "y": 614,
+          "w": 680,
+          "h": 84,
+          "opacity": 0.7697,
+          "visible": true
+        },
+        {
+          "t": 1.285,
+          "x": 94,
+          "y": 614,
+          "w": 680,
+          "h": 84,
+          "opacity": 0.9051,
+          "visible": true
+        },
+        {
+          "t": 1.388,
+          "x": 96,
+          "y": 614,
+          "w": 680,
+          "h": 84,
+          "opacity": 0.9828,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "p.subtitle animates x+opacity over 0.62s (sine.out). moves 21px right. opacity 0.1→1.0. ends at (96, 614) 680×84px."
+    },
+    {
+      "index": 7,
+      "selector": "div.promise-row",
+      "targets": 1,
+      "props": [
+        "scale",
+        "opacity"
+      ],
+      "start": 1.18,
+      "end": 1.7,
+      "duration": 0.52,
+      "ease": "back.out(1.15)",
+      "bboxes": [
+        {
+          "t": 1.223,
+          "x": 147,
+          "y": 746,
+          "w": 761,
+          "h": 31,
+          "opacity": 0.1519,
+          "visible": true
+        },
+        {
+          "t": 1.31,
+          "x": 114,
+          "y": 744,
+          "w": 828,
+          "h": 34,
+          "opacity": 0.7019,
+          "visible": true
+        },
+        {
+          "t": 1.397,
+          "x": 102,
+          "y": 744,
+          "w": 852,
+          "h": 35,
+          "opacity": 0.9062,
+          "visible": true
+        },
+        {
+          "t": 1.483,
+          "x": 94,
+          "y": 744,
+          "w": 868,
+          "h": 36,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 1.57,
+          "x": 94,
+          "y": 744,
+          "w": 868,
+          "h": 36,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 1.657,
+          "x": 95,
+          "y": 744,
+          "w": 865,
+          "h": 36,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "div.promise-row animates scale+opacity over 0.52s (back.out(1.15)). moves 52px left. opacity 0.2→1.0. scales. width 761→865px. ends at (95, 744) 865×36px."
+    },
+    {
+      "index": 8,
+      "selector": "#transition-1",
+      "targets": 1,
+      "props": [
+        "opacity"
+      ],
+      "start": 2.9,
+      "end": 3.7,
+      "duration": 0.8,
+      "ease": "sine.inOut",
+      "bboxes": [
+        {
+          "t": 2.967,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.983,
+          "visible": true
+        },
+        {
+          "t": 3.1,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.8536,
+          "visible": true
+        },
+        {
+          "t": 3.233,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.6913,
+          "visible": true
+        },
+        {
+          "t": 3.367,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.3706,
+          "visible": true
+        },
+        {
+          "t": 3.5,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.1464,
+          "visible": true
+        },
+        {
+          "t": 3.633,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.0381,
+          "visible": true
+        }
+      ],
+      "flags": [
+        "collision"
+      ],
+      "summary": "#transition-1 animates opacity over 0.80s (sine.inOut). fades out. ends at (0, 0) 1920×1080px. Overlaps another animated element."
+    },
+    {
+      "index": 9,
+      "selector": "div.topline",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 3.4,
+      "end": 3.85,
+      "duration": 0.45,
+      "ease": "power2.out",
+      "bboxes": [
+        {
+          "t": 3.438,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 3.513,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 3.587,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 3.663,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 3.737,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 3.813,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "div.topline animates x+opacity over 0.45s (power2.out). becomes hidden. ends at (96, 72) 1728×26px."
+    },
+    {
+      "index": 10,
+      "selector": "img.scene-image",
+      "targets": 1,
+      "props": [
+        "scale"
+      ],
+      "start": 3.45,
+      "end": 6.75,
+      "duration": 3.3,
+      "ease": "sine.inOut",
+      "bboxes": [
+        {
+          "t": 3.725,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 4.275,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 4.825,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 5.375,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 5.925,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 6.475,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [
+        "paced-slow"
+      ],
+      "summary": "img.scene-image animates scale over 3.30s (sine.inOut). scales. ends at (1014, 211) 826×718px. FLAGS: paced-slow."
+    },
+    {
+      "index": 11,
+      "selector": "div.image-frame.ingredient-image",
+      "targets": 1,
+      "props": [
+        "scale",
+        "opacity"
+      ],
+      "start": 3.55,
+      "end": 4.27,
+      "duration": 0.72,
+      "ease": "expo.out",
+      "bboxes": [
+        {
+          "t": 3.61,
+          "x": 119,
+          "y": 154,
+          "w": 873,
+          "h": 836,
+          "opacity": 0.3799,
+          "visible": true
+        },
+        {
+          "t": 3.73,
+          "x": 105,
+          "y": 140,
+          "w": 901,
+          "h": 863,
+          "opacity": 0.7619,
+          "visible": true
+        },
+        {
+          "t": 3.85,
+          "x": 98,
+          "y": 134,
+          "w": 914,
+          "h": 876,
+          "opacity": 0.9408,
+          "visible": true
+        },
+        {
+          "t": 3.97,
+          "x": 96,
+          "y": 132,
+          "w": 918,
+          "h": 879,
+          "opacity": 0.9891,
+          "visible": true
+        },
+        {
+          "t": 4.09,
+          "x": 96,
+          "y": 132,
+          "w": 918,
+          "h": 880,
+          "opacity": 0.9977,
+          "visible": true
+        },
+        {
+          "t": 4.21,
+          "x": 96,
+          "y": 132,
+          "w": 919,
+          "h": 880,
+          "opacity": 0.9998,
+          "visible": true
+        }
+      ],
+      "flags": [
+        "collision"
+      ],
+      "summary": "div.image-frame.ingredient-image animates scale+opacity over 0.72s (expo.out). moves 22px up and 23px left. opacity 0.4→1.0. scales. width 873→919px. height 836→880px. ends at (96, 132) 919×880px. Overlaps another animated element."
+    },
+    {
+      "index": 12,
+      "selector": "div.eyebrow",
+      "targets": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 3.75,
+      "end": 4.25,
+      "duration": 0.5,
+      "ease": "sine.out",
+      "bboxes": [
+        {
+          "t": 3.792,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 3.875,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 3.958,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 4.042,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 4.125,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 4.208,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "div.eyebrow animates y+opacity over 0.50s (sine.out). ends at (96, 342) 464×29px."
+    },
+    {
+      "index": 13,
+      "selector": "h2.title",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 3.92,
+      "end": 4.62,
+      "duration": 0.7,
+      "ease": "power3.out",
+      "bboxes": [
+        {
+          "t": 3.978,
+          "x": 1128,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 0.2412,
+          "visible": true
+        },
+        {
+          "t": 4.095,
+          "x": 1110,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 0.6096,
+          "visible": true
+        },
+        {
+          "t": 4.212,
+          "x": 1097,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 0.8704,
+          "visible": true
+        },
+        {
+          "t": 4.328,
+          "x": 1093,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 0.9563,
+          "visible": true
+        },
+        {
+          "t": 4.445,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 0.9949,
+          "visible": true
+        },
+        {
+          "t": 4.562,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 0.9998,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "h2.title animates x+opacity over 0.70s (power3.out). moves 37px left. opacity 0.2→1.0. ends at (1091, 667) 718×79px."
+    },
+    {
+      "index": 14,
+      "selector": "p.body-copy",
+      "targets": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 4.3,
+      "end": 4.82,
+      "duration": 0.52,
+      "ease": "power1.out",
+      "bboxes": [
+        {
+          "t": 4.343,
+          "x": 1091,
+          "y": 791,
+          "w": 718,
+          "h": 36,
+          "opacity": 0.1241,
+          "visible": true
+        },
+        {
+          "t": 4.43,
+          "x": 1091,
+          "y": 785,
+          "w": 718,
+          "h": 36,
+          "opacity": 0.3476,
+          "visible": true
+        },
+        {
+          "t": 4.517,
+          "x": 1091,
+          "y": 778,
+          "w": 718,
+          "h": 36,
+          "opacity": 0.6213,
+          "visible": true
+        },
+        {
+          "t": 4.603,
+          "x": 1091,
+          "y": 773,
+          "w": 718,
+          "h": 36,
+          "opacity": 0.821,
+          "visible": true
+        },
+        {
+          "t": 4.69,
+          "x": 1091,
+          "y": 771,
+          "w": 718,
+          "h": 36,
+          "opacity": 0.9131,
+          "visible": true
+        },
+        {
+          "t": 4.777,
+          "x": 1091,
+          "y": 769,
+          "w": 718,
+          "h": 36,
+          "opacity": 0.9895,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "p.body-copy animates y+opacity over 0.52s (power1.out). moves 22px up. opacity 0.1→1.0. ends at (1091, 769) 718×36px."
+    },
+    {
+      "index": 15,
+      "selector": "div.note-box",
+      "targets": 2,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 4.56,
+      "end": 5.14,
+      "duration": 0.58,
+      "ease": "back.out(1.1)",
+      "bboxes": [
+        {
+          "t": 4.608,
+          "x": 1091,
+          "y": 875,
+          "w": 353,
+          "h": 109,
+          "opacity": 0.3186,
+          "visible": true
+        },
+        {
+          "t": 4.705,
+          "x": 1091,
+          "y": 862,
+          "w": 353,
+          "h": 109,
+          "opacity": 0.8254,
+          "visible": true
+        },
+        {
+          "t": 4.802,
+          "x": 1091,
+          "y": 856,
+          "w": 353,
+          "h": 109,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 4.898,
+          "x": 1091,
+          "y": 856,
+          "w": 353,
+          "h": 109,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 4.995,
+          "x": 1091,
+          "y": 857,
+          "w": 353,
+          "h": 109,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 5.092,
+          "x": 1091,
+          "y": 857,
+          "w": 353,
+          "h": 109,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "div.note-box animates y+opacity over 0.58s (back.out(1.1)). moves 18px up. opacity 0.3→1.0. ends at (1091, 857) 353×109px."
+    },
+    {
+      "index": 16,
+      "selector": "#transition-2",
+      "targets": 1,
+      "props": [
+        "opacity"
+      ],
+      "start": 7.2,
+      "end": 8,
+      "duration": 0.8,
+      "ease": "power2.inOut",
+      "bboxes": [
+        {
+          "t": 7.267,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.9977,
+          "visible": true
+        },
+        {
+          "t": 7.4,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.9375,
+          "visible": true
+        },
+        {
+          "t": 7.533,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.7891,
+          "visible": true
+        },
+        {
+          "t": 7.667,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.2894,
+          "visible": true
+        },
+        {
+          "t": 7.8,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.0625,
+          "visible": true
+        },
+        {
+          "t": 7.933,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.0078,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "#transition-2 animates opacity over 0.80s (power2.inOut). fades out. ends at (0, 0) 1920×1080px."
+    },
+    {
+      "index": 17,
+      "selector": "div.topline",
+      "targets": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 7.72,
+      "end": 8.12,
+      "duration": 0.4,
+      "ease": "power3.out",
+      "bboxes": [
+        {
+          "t": 7.753,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 7.82,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 7.887,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 7.953,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8.02,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8.087,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "div.topline animates y+opacity over 0.40s (power3.out). ends at (96, 72) 1728×26px."
+    },
+    {
+      "index": 18,
+      "selector": "div.eyebrow",
+      "targets": 1,
+      "props": [
+        "scaleX",
+        "transformOrigin",
+        "opacity"
+      ],
+      "start": 7.85,
+      "end": 8.45,
+      "duration": 0.6,
+      "ease": "sine.out",
+      "bboxes": [
+        {
+          "t": 7.9,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8.1,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8.2,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8.3,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8.4,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "div.eyebrow animates scaleX+transformOrigin+opacity over 0.60s (sine.out). scales. ends at (96, 342) 464×29px."
+    },
+    {
+      "index": 19,
+      "selector": "h2.title",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 8,
+      "end": 8.66,
+      "duration": 0.66,
+      "ease": "expo.out",
+      "bboxes": [
+        {
+          "t": 8.055,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8.165,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8.275,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8.385,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8.495,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 8.605,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [
+        "collision"
+      ],
+      "summary": "h2.title animates x+opacity over 0.66s (expo.out). ends at (1091, 667) 718×79px. Overlaps another animated element."
+    },
+    {
+      "index": 20,
+      "selector": "p.process-claim",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 8.22,
+      "end": 8.8,
+      "duration": 0.58,
+      "ease": "power2.out",
+      "bboxes": [
+        {
+          "t": 8.268,
+          "x": 1455,
+          "y": 114,
+          "w": 405,
+          "h": 178,
+          "opacity": 0.2225,
+          "visible": true
+        },
+        {
+          "t": 8.365,
+          "x": 1443,
+          "y": 114,
+          "w": 405,
+          "h": 178,
+          "opacity": 0.4791,
+          "visible": true
+        },
+        {
+          "t": 8.462,
+          "x": 1431,
+          "y": 114,
+          "w": 405,
+          "h": 178,
+          "opacity": 0.7473,
+          "visible": true
+        },
+        {
+          "t": 8.558,
+          "x": 1423,
+          "y": 114,
+          "w": 405,
+          "h": 178,
+          "opacity": 0.9028,
+          "visible": true
+        },
+        {
+          "t": 8.655,
+          "x": 1420,
+          "y": 114,
+          "w": 405,
+          "h": 178,
+          "opacity": 0.9763,
+          "visible": true
+        },
+        {
+          "t": 8.752,
+          "x": 1419,
+          "y": 114,
+          "w": 405,
+          "h": 178,
+          "opacity": 0.9985,
+          "visible": true
+        }
+      ],
+      "flags": [
+        "collision"
+      ],
+      "summary": "p.process-claim animates x+opacity over 0.58s (power2.out). moves 36px left. opacity 0.2→1.0. ends at (1419, 114) 405×178px. Overlaps another animated element."
+    },
+    {
+      "index": 21,
+      "selector": "img.scene-image",
+      "targets": 1,
+      "props": [
+        "scale"
+      ],
+      "start": 8.4,
+      "end": 10.9,
+      "duration": 2.5,
+      "ease": "sine.inOut",
+      "bboxes": [
+        {
+          "t": 8.608,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 9.025,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 9.442,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 9.858,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 10.275,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 10.692,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [
+        "paced-slow",
+        "collision"
+      ],
+      "summary": "img.scene-image animates scale over 2.50s (sine.inOut). scales. ends at (1014, 211) 826×718px. FLAGS: paced-slow. Overlaps another animated element."
+    },
+    {
+      "index": 22,
+      "selector": "div.image-frame.product-shot",
+      "targets": 2,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 8.45,
+      "end": 9.23,
+      "duration": 0.78,
+      "ease": "back.out(1.08)",
+      "bboxes": [
+        {
+          "t": 8.515,
+          "x": 96,
+          "y": 365,
+          "w": 852,
+          "h": 676,
+          "opacity": 0.3054,
+          "visible": true
+        },
+        {
+          "t": 8.645,
+          "x": 96,
+          "y": 344,
+          "w": 852,
+          "h": 676,
+          "opacity": 0.8242,
+          "visible": true
+        },
+        {
+          "t": 8.775,
+          "x": 96,
+          "y": 335,
+          "w": 852,
+          "h": 676,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 8.905,
+          "x": 96,
+          "y": 335,
+          "w": 852,
+          "h": 676,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 9.035,
+          "x": 96,
+          "y": 336,
+          "w": 852,
+          "h": 676,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 9.165,
+          "x": 96,
+          "y": 336,
+          "w": 852,
+          "h": 676,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "div.image-frame.product-shot animates y+opacity over 0.78s (back.out(1.08)). moves 29px up. opacity 0.3→1.0. ends at (96, 336) 852×676px."
+    },
+    {
+      "index": 23,
+      "selector": "img.scene-image",
+      "targets": 1,
+      "props": [
+        "scale"
+      ],
+      "start": 8.6,
+      "end": 11.3,
+      "duration": 2.7,
+      "ease": "sine.inOut",
+      "bboxes": [
+        {
+          "t": 8.825,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 9.275,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 9.725,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 10.175,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 10.625,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.075,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [
+        "paced-slow",
+        "collision"
+      ],
+      "summary": "img.scene-image animates scale over 2.70s (sine.inOut). scales. ends at (1014, 211) 826×718px. FLAGS: paced-slow. Overlaps another animated element."
+    },
+    {
+      "index": 24,
+      "selector": "span.process-stamp",
+      "targets": 1,
+      "props": [
+        "scale",
+        "opacity"
+      ],
+      "start": 9,
+      "end": 9.55,
+      "duration": 0.55,
+      "ease": "elastic.out(1, 0.35)",
+      "bboxes": [
+        {
+          "t": 9.046,
+          "x": 1648,
+          "y": 835,
+          "w": 140,
+          "h": 140,
+          "opacity": 0.695,
+          "visible": true
+        },
+        {
+          "t": 9.137,
+          "x": 1634,
+          "y": 823,
+          "w": 167,
+          "h": 167,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 9.229,
+          "x": 1640,
+          "y": 829,
+          "w": 157,
+          "h": 157,
+          "opacity": 0.922,
+          "visible": true
+        },
+        {
+          "t": 9.321,
+          "x": 1636,
+          "y": 825,
+          "w": 164,
+          "h": 164,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 9.413,
+          "x": 1637,
+          "y": 826,
+          "w": 162,
+          "h": 162,
+          "opacity": 0.9943,
+          "visible": true
+        },
+        {
+          "t": 9.504,
+          "x": 1637,
+          "y": 826,
+          "w": 163,
+          "h": 163,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "span.process-stamp animates scale+opacity over 0.55s (elastic.out(1, 0.35)). moves 9px up and 11px left. opacity 0.7→1.0. scales. width 140→163px. height 140→163px. ends at (1637, 826) 163×163px."
+    },
+    {
+      "index": 25,
+      "selector": "#transition-3",
+      "targets": 1,
+      "props": [
+        "opacity"
+      ],
+      "start": 10.7,
+      "end": 11.5,
+      "duration": 0.8,
+      "ease": "sine.inOut",
+      "bboxes": [
+        {
+          "t": 10.767,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.983,
+          "visible": true
+        },
+        {
+          "t": 10.9,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.8536,
+          "visible": true
+        },
+        {
+          "t": 11.033,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.6913,
+          "visible": true
+        },
+        {
+          "t": 11.167,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.3706,
+          "visible": true
+        },
+        {
+          "t": 11.3,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.1464,
+          "visible": true
+        },
+        {
+          "t": 11.433,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.0381,
+          "visible": true
+        }
+      ],
+      "flags": [
+        "collision"
+      ],
+      "summary": "#transition-3 animates opacity over 0.80s (sine.inOut). fades out. ends at (0, 0) 1920×1080px. Overlaps another animated element."
+    },
+    {
+      "index": 26,
+      "selector": "div.topline",
+      "targets": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 11.18,
+      "end": 11.6,
+      "duration": 0.42,
+      "ease": "power3.out",
+      "bboxes": [
+        {
+          "t": 11.215,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.285,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.355,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.425,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.495,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.565,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "div.topline animates y+opacity over 0.42s (power3.out). ends at (96, 72) 1728×26px."
+    },
+    {
+      "index": 27,
+      "selector": "div.eyebrow",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 11.32,
+      "end": 11.8,
+      "duration": 0.48,
+      "ease": "expo.out",
+      "bboxes": [
+        {
+          "t": 11.36,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.44,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.52,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.6,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.68,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.76,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "div.eyebrow animates x+opacity over 0.48s (expo.out). ends at (96, 342) 464×29px."
+    },
+    {
+      "index": 28,
+      "selector": "h2.title",
+      "targets": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 11.48,
+      "end": 12.13,
+      "duration": 0.65,
+      "ease": "power2.out",
+      "bboxes": [
+        {
+          "t": 11.534,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.643,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.751,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.859,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 11.968,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 12.076,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "h2.title animates y+opacity over 0.65s (power2.out). ends at (1091, 667) 718×79px."
+    },
+    {
+      "index": 29,
+      "selector": "div.rule",
+      "targets": 1,
+      "props": [
+        "scaleX"
+      ],
+      "start": 11.72,
+      "end": 12.32,
+      "duration": 0.6,
+      "ease": "sine.inOut",
+      "bboxes": [
+        {
+          "t": 11.77,
+          "x": 96,
+          "y": 256,
+          "w": 26,
+          "h": 1,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 11.87,
+          "x": 96,
+          "y": 256,
+          "w": 242,
+          "h": 1,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 11.97,
+          "x": 96,
+          "y": 256,
+          "w": 626,
+          "h": 1,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 12.07,
+          "x": 96,
+          "y": 256,
+          "w": 1073,
+          "h": 1,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 12.17,
+          "x": 96,
+          "y": 256,
+          "w": 1464,
+          "h": 1,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 12.27,
+          "x": 96,
+          "y": 256,
+          "w": 1694,
+          "h": 1,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "div.rule animates scaleX over 0.60s (sine.inOut). scales. width 26→1694px. ends at (96, 256) 1694×1px."
+    },
+    {
+      "index": 30,
+      "selector": "article.category-card",
+      "targets": 4,
+      "props": [
+        "y",
+        "opacity",
+        "rotation"
+      ],
+      "start": 11.86,
+      "end": 12.83,
+      "duration": 0.97,
+      "ease": "back.out(1.08)",
+      "bboxes": [
+        {
+          "t": 11.941,
+          "x": 93,
+          "y": 353,
+          "w": 513,
+          "h": 694,
+          "opacity": 0.4376,
+          "visible": true
+        },
+        {
+          "t": 12.102,
+          "x": 96,
+          "y": 326,
+          "w": 506,
+          "h": 689,
+          "opacity": 0.9521,
+          "visible": true
+        },
+        {
+          "t": 12.264,
+          "x": 96,
+          "y": 320,
+          "w": 506,
+          "h": 689,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 12.426,
+          "x": 96,
+          "y": 323,
+          "w": 506,
+          "h": 689,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 12.588,
+          "x": 96,
+          "y": 323,
+          "w": 506,
+          "h": 689,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 12.749,
+          "x": 96,
+          "y": 323,
+          "w": 506,
+          "h": 689,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "article.category-card animates y+opacity+rotation over 0.97s (back.out(1.08)). moves 30px up. opacity 0.4→1.0. width 513→506px. ends at (96, 323) 506×689px."
+    },
+    {
+      "index": 31,
+      "selector": "#transition-4",
+      "targets": 1,
+      "props": [
+        "opacity"
+      ],
+      "start": 15.25,
+      "end": 16.05,
+      "duration": 0.8,
+      "ease": "power2.inOut",
+      "bboxes": [
+        {
+          "t": 15.317,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.999,
+          "visible": true
+        },
+        {
+          "t": 15.45,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.9519,
+          "visible": true
+        },
+        {
+          "t": 15.583,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.7519,
+          "visible": true
+        },
+        {
+          "t": 15.717,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.335,
+          "visible": true
+        },
+        {
+          "t": 15.85,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.0795,
+          "visible": true
+        },
+        {
+          "t": 15.983,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.0045,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "#transition-4 animates opacity over 0.80s (power2.inOut). fades out. ends at (0, 0) 1920×1080px."
+    },
+    {
+      "index": 32,
+      "selector": "div.topline",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 15.82,
+      "end": 16.24,
+      "duration": 0.42,
+      "ease": "power2.out",
+      "bboxes": [
+        {
+          "t": 15.855,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 15.925,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 15.995,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.065,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.135,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.205,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 26,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "div.topline animates x+opacity over 0.42s (power2.out). ends at (96, 72) 1728×26px."
+    },
+    {
+      "index": 33,
+      "selector": "div.image-frame.feature-image",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 15.98,
+      "end": 16.7,
+      "duration": 0.72,
+      "ease": "expo.out",
+      "bboxes": [
+        {
+          "t": 16.04,
+          "x": 67,
+          "y": 215,
+          "w": 782,
+          "h": 680,
+          "opacity": 0.3992,
+          "visible": true
+        },
+        {
+          "t": 16.16,
+          "x": 85,
+          "y": 215,
+          "w": 782,
+          "h": 680,
+          "opacity": 0.7695,
+          "visible": true
+        },
+        {
+          "t": 16.28,
+          "x": 93,
+          "y": 215,
+          "w": 782,
+          "h": 680,
+          "opacity": 0.943,
+          "visible": true
+        },
+        {
+          "t": 16.4,
+          "x": 96,
+          "y": 215,
+          "w": 782,
+          "h": 680,
+          "opacity": 0.9896,
+          "visible": true
+        },
+        {
+          "t": 16.52,
+          "x": 96,
+          "y": 215,
+          "w": 782,
+          "h": 680,
+          "opacity": 0.9978,
+          "visible": true
+        },
+        {
+          "t": 16.64,
+          "x": 96,
+          "y": 215,
+          "w": 782,
+          "h": 680,
+          "opacity": 0.9998,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "div.image-frame.feature-image animates x+opacity over 0.72s (expo.out). moves 29px right. opacity 0.4→1.0. ends at (96, 215) 782×680px."
+    },
+    {
+      "index": 34,
+      "selector": "img.scene-image",
+      "targets": 1,
+      "props": [
+        "scale"
+      ],
+      "start": 15.98,
+      "end": 19.18,
+      "duration": 3.2,
+      "ease": "sine.inOut",
+      "bboxes": [
+        {
+          "t": 16.247,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.78,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 17.313,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 17.847,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 18.38,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 18.913,
+          "x": 1014,
+          "y": 211,
+          "w": 826,
+          "h": 718,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [
+        "paced-slow"
+      ],
+      "summary": "img.scene-image animates scale over 3.20s (sine.inOut). scales. ends at (1014, 211) 826×718px. FLAGS: paced-slow."
+    },
+    {
+      "index": 35,
+      "selector": "div.eyebrow",
+      "targets": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 16.18,
+      "end": 16.63,
+      "duration": 0.45,
+      "ease": "sine.out",
+      "bboxes": [
+        {
+          "t": 16.218,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.293,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.367,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.442,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.517,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.592,
+          "x": 96,
+          "y": 342,
+          "w": 464,
+          "h": 29,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "div.eyebrow animates y+opacity over 0.45s (sine.out). ends at (96, 342) 464×29px."
+    },
+    {
+      "index": 36,
+      "selector": "h2.title",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 16.34,
+      "end": 17.04,
+      "duration": 0.7,
+      "ease": "power3.out",
+      "bboxes": [
+        {
+          "t": 16.398,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.515,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.632,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.748,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.865,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.982,
+          "x": 1091,
+          "y": 667,
+          "w": 718,
+          "h": 79,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "h2.title animates x+opacity over 0.70s (power3.out). ends at (1091, 667) 718×79px."
+    },
+    {
+      "index": 37,
+      "selector": "p.body-copy",
+      "targets": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 16.75,
+      "end": 17.25,
+      "duration": 0.5,
+      "ease": "power1.out",
+      "bboxes": [
+        {
+          "t": 16.792,
+          "x": 1091,
+          "y": 768,
+          "w": 718,
+          "h": 36,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.875,
+          "x": 1091,
+          "y": 768,
+          "w": 718,
+          "h": 36,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 16.958,
+          "x": 1091,
+          "y": 768,
+          "w": 718,
+          "h": 36,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 17.042,
+          "x": 1091,
+          "y": 768,
+          "w": 718,
+          "h": 36,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 17.125,
+          "x": 1091,
+          "y": 768,
+          "w": 718,
+          "h": 36,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 17.208,
+          "x": 1091,
+          "y": 768,
+          "w": 718,
+          "h": 36,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "p.body-copy animates y+opacity over 0.50s (power1.out). ends at (1091, 768) 718×36px."
+    },
+    {
+      "index": 38,
+      "selector": "div.feature-price",
+      "targets": 1,
+      "props": [
+        "scale",
+        "opacity"
+      ],
+      "start": 17.1,
+      "end": 17.65,
+      "duration": 0.55,
+      "ease": "back.out(1.15)",
+      "bboxes": [
+        {
+          "t": 17.146,
+          "x": 1041,
+          "y": 640,
+          "w": 663,
+          "h": 46,
+          "opacity": 0.2325,
+          "visible": true
+        },
+        {
+          "t": 17.238,
+          "x": 978,
+          "y": 635,
+          "w": 791,
+          "h": 55,
+          "opacity": 0.7252,
+          "visible": true
+        },
+        {
+          "t": 17.329,
+          "x": 953,
+          "y": 634,
+          "w": 839,
+          "h": 58,
+          "opacity": 0.9116,
+          "visible": true
+        },
+        {
+          "t": 17.421,
+          "x": 937,
+          "y": 632,
+          "w": 871,
+          "h": 61,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 17.513,
+          "x": 937,
+          "y": 632,
+          "w": 873,
+          "h": 61,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 17.604,
+          "x": 941,
+          "y": 633,
+          "w": 864,
+          "h": 60,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "div.feature-price animates scale+opacity over 0.55s (back.out(1.15)). moves 7px up and 100px left. opacity 0.2→1.0. scales. width 663→864px. height 46→60px. ends at (941, 633) 864×60px."
+    },
+    {
+      "index": 39,
+      "selector": "span.feature-point",
+      "targets": 3,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 17.4,
+      "end": 18.02,
+      "duration": 0.62,
+      "ease": "power2.out",
+      "bboxes": [
+        {
+          "t": 17.452,
+          "x": 942,
+          "y": 741,
+          "w": 281,
+          "h": 60,
+          "opacity": 0.2197,
+          "visible": true
+        },
+        {
+          "t": 17.555,
+          "x": 942,
+          "y": 729,
+          "w": 281,
+          "h": 60,
+          "opacity": 0.682,
+          "visible": true
+        },
+        {
+          "t": 17.658,
+          "x": 942,
+          "y": 723,
+          "w": 281,
+          "h": 60,
+          "opacity": 0.9122,
+          "visible": true
+        },
+        {
+          "t": 17.762,
+          "x": 942,
+          "y": 721,
+          "w": 281,
+          "h": 60,
+          "opacity": 0.9912,
+          "visible": true
+        },
+        {
+          "t": 17.865,
+          "x": 942,
+          "y": 721,
+          "w": 281,
+          "h": 60,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 17.968,
+          "x": 942,
+          "y": 721,
+          "w": 281,
+          "h": 60,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "span.feature-point animates y+opacity over 0.62s (power2.out). moves 20px up. opacity 0.2→1.0. ends at (942, 721) 281×60px."
+    },
+    {
+      "index": 40,
+      "selector": "#transition-5",
+      "targets": 1,
+      "props": [
+        "opacity"
+      ],
+      "start": 19.85,
+      "end": 20.65,
+      "duration": 0.8,
+      "ease": "sine.inOut",
+      "bboxes": [
+        {
+          "t": 19.917,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.9904,
+          "visible": true
+        },
+        {
+          "t": 20.05,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.8759,
+          "visible": true
+        },
+        {
+          "t": 20.183,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.6607,
+          "visible": true
+        },
+        {
+          "t": 20.317,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.4025,
+          "visible": true
+        },
+        {
+          "t": 20.45,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.1703,
+          "visible": true
+        },
+        {
+          "t": 20.583,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 0.0265,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "#transition-5 animates opacity over 0.80s (sine.inOut). fades out. ends at (0, 0) 1920×1080px."
+    },
+    {
+      "index": 41,
+      "selector": "div.brand-lockup",
+      "targets": 1,
+      "props": [
+        "scale",
+        "opacity"
+      ],
+      "start": 20.48,
+      "end": 21.2,
+      "duration": 0.72,
+      "ease": "back.out(1.12)",
+      "bboxes": [
+        {
+          "t": 20.54,
+          "x": 857,
+          "y": 273,
+          "w": 206,
+          "h": 161,
+          "opacity": 0.2773,
+          "visible": true
+        },
+        {
+          "t": 20.66,
+          "x": 849,
+          "y": 267,
+          "w": 222,
+          "h": 174,
+          "opacity": 0.6602,
+          "visible": true
+        },
+        {
+          "t": 20.78,
+          "x": 843,
+          "y": 262,
+          "w": 234,
+          "h": 183,
+          "opacity": 0.9435,
+          "visible": true
+        },
+        {
+          "t": 20.9,
+          "x": 841,
+          "y": 260,
+          "w": 239,
+          "h": 186,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 21.02,
+          "x": 841,
+          "y": 260,
+          "w": 239,
+          "h": 186,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 21.14,
+          "x": 841,
+          "y": 261,
+          "w": 237,
+          "h": 185,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "div.brand-lockup animates scale+opacity over 0.72s (back.out(1.12)). moves 12px up and 16px left. opacity 0.3→1.0. scales. width 206→237px. height 161→185px. ends at (841, 261) 237×185px."
+    },
+    {
+      "index": 42,
+      "selector": "h2.final-title",
+      "targets": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 20.76,
+      "end": 21.5,
+      "duration": 0.74,
+      "ease": "power3.out",
+      "bboxes": [
+        {
+          "t": 20.822,
+          "x": 490,
+          "y": 522,
+          "w": 940,
+          "h": 94,
+          "opacity": 0.1993,
+          "visible": true
+        },
+        {
+          "t": 20.945,
+          "x": 490,
+          "y": 500,
+          "w": 940,
+          "h": 94,
+          "opacity": 0.6561,
+          "visible": true
+        },
+        {
+          "t": 21.068,
+          "x": 490,
+          "y": 489,
+          "w": 940,
+          "h": 94,
+          "opacity": 0.8824,
+          "visible": true
+        },
+        {
+          "t": 21.192,
+          "x": 490,
+          "y": 486,
+          "w": 940,
+          "h": 94,
+          "opacity": 0.9588,
+          "visible": true
+        },
+        {
+          "t": 21.315,
+          "x": 490,
+          "y": 484,
+          "w": 940,
+          "h": 94,
+          "opacity": 0.9947,
+          "visible": true
+        },
+        {
+          "t": 21.438,
+          "x": 490,
+          "y": 484,
+          "w": 940,
+          "h": 94,
+          "opacity": 0.9999,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "h2.final-title animates y+opacity over 0.74s (power3.out). moves 38px up. opacity 0.2→1.0. ends at (490, 484) 940×94px."
+    },
+    {
+      "index": 43,
+      "selector": "p.final-sub",
+      "targets": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "start": 21.18,
+      "end": 21.68,
+      "duration": 0.5,
+      "ease": "sine.out",
+      "bboxes": [
+        {
+          "t": 21.222,
+          "x": 660,
+          "y": 628,
+          "w": 600,
+          "h": 78,
+          "opacity": 0.0628,
+          "visible": true
+        },
+        {
+          "t": 21.305,
+          "x": 660,
+          "y": 620,
+          "w": 600,
+          "h": 78,
+          "opacity": 0.3681,
+          "visible": true
+        },
+        {
+          "t": 21.388,
+          "x": 660,
+          "y": 615,
+          "w": 600,
+          "h": 78,
+          "opacity": 0.5534,
+          "visible": true
+        },
+        {
+          "t": 21.472,
+          "x": 660,
+          "y": 609,
+          "w": 600,
+          "h": 78,
+          "opacity": 0.7837,
+          "visible": true
+        },
+        {
+          "t": 21.555,
+          "x": 660,
+          "y": 606,
+          "w": 600,
+          "h": 78,
+          "opacity": 0.8957,
+          "visible": true
+        },
+        {
+          "t": 21.638,
+          "x": 660,
+          "y": 603,
+          "w": 600,
+          "h": 78,
+          "opacity": 0.9893,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "p.final-sub animates y+opacity over 0.50s (sine.out). moves 25px up. fades in. ends at (660, 603) 600×78px."
+    },
+    {
+      "index": 44,
+      "selector": "div.final-rule",
+      "targets": 1,
+      "props": [
+        "scaleX"
+      ],
+      "start": 21.48,
+      "end": 22.03,
+      "duration": 0.55,
+      "ease": "expo.out",
+      "bboxes": [
+        {
+          "t": 21.526,
+          "x": 945,
+          "y": 723,
+          "w": 30,
+          "h": 4,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 21.617,
+          "x": 907,
+          "y": 723,
+          "w": 105,
+          "h": 4,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 21.709,
+          "x": 896,
+          "y": 723,
+          "w": 127,
+          "h": 4,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 21.801,
+          "x": 893,
+          "y": 723,
+          "w": 134,
+          "h": 4,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 21.893,
+          "x": 893,
+          "y": 723,
+          "w": 135,
+          "h": 4,
+          "opacity": 1,
+          "visible": true
+        },
+        {
+          "t": 21.984,
+          "x": 893,
+          "y": 723,
+          "w": 135,
+          "h": 4,
+          "opacity": 1,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "div.final-rule animates scaleX over 0.55s (expo.out). moves 52px left. scales. width 30→135px. ends at (893, 723) 135×4px."
+    },
+    {
+      "index": 45,
+      "selector": "p.final-meta",
+      "targets": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "start": 21.8,
+      "end": 22.4,
+      "duration": 0.6,
+      "ease": "power1.out",
+      "bboxes": [
+        {
+          "t": 21.85,
+          "x": 841,
+          "y": 782,
+          "w": 281,
+          "h": 24,
+          "opacity": 0.108,
+          "visible": true
+        },
+        {
+          "t": 21.95,
+          "x": 834,
+          "y": 782,
+          "w": 281,
+          "h": 24,
+          "opacity": 0.3951,
+          "visible": true
+        },
+        {
+          "t": 22.05,
+          "x": 828,
+          "y": 782,
+          "w": 281,
+          "h": 24,
+          "opacity": 0.6265,
+          "visible": true
+        },
+        {
+          "t": 22.15,
+          "x": 824,
+          "y": 782,
+          "w": 281,
+          "h": 24,
+          "opacity": 0.8025,
+          "visible": true
+        },
+        {
+          "t": 22.25,
+          "x": 821,
+          "y": 782,
+          "w": 281,
+          "h": 24,
+          "opacity": 0.9228,
+          "visible": true
+        },
+        {
+          "t": 22.35,
+          "x": 820,
+          "y": 782,
+          "w": 281,
+          "h": 24,
+          "opacity": 0.9877,
+          "visible": true
+        }
+      ],
+      "flags": [],
+      "summary": "p.final-meta animates x+opacity over 0.60s (power1.out). moves 21px left. opacity 0.1→1.0. ends at (820, 782) 281×24px."
+    },
+    {
+      "index": 46,
+      "selector": "div.scene-content",
+      "targets": 1,
+      "props": [
+        "opacity"
+      ],
+      "start": 23.25,
+      "end": 23.9,
+      "duration": 0.65,
+      "ease": "sine.in",
+      "bboxes": [
+        {
+          "t": 23.304,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 940,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 23.413,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 940,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 23.521,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 940,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 23.629,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 940,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 23.737,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 940,
+          "opacity": 1,
+          "visible": false
+        },
+        {
+          "t": 23.846,
+          "x": 96,
+          "y": 72,
+          "w": 1728,
+          "h": 940,
+          "opacity": 1,
+          "visible": false
+        }
+      ],
+      "flags": [],
+      "summary": "div.scene-content animates opacity over 0.65s (sine.in). ends at (96, 72) 1728×940px."
+    }
+  ],
+  "choreography": "Timeline (24.0s, each char ≈ 0.40s):\n  0s                                                    24s\n  ┼───────────────────────────────────────────────────────────┤\n  ██                                                            div.topline y+opacity\n  ███                                                           div.eyebrow x+opacity\n   ███                                                          h1.title y+opacity\n   █████████                                                    img.scene-image scale\n   ███                                                          div.image-frame.hero-image x+opacity\n    ██                                                          p.subtitle x+opacity\n    ███                                                         div.promise-row scale+opacity\n         ███                                                    #transition-1 opacity\n          ██                                                    div.topline x+opacity\n          █████████                                             img.scene-image scale\n          ███                                                   div.image-frame.ingredient-image scale+opacity\n           ██                                                   div.eyebrow y+opacity\n           ███                                                  h2.title x+opacity\n            ███                                                 p.body-copy y+opacity\n             ██                                                 div.note-box y+opacity\n                    ██                                          #transition-2 opacity\n                     ██                                         div.topline y+opacity\n                     ███                                        div.eyebrow scaleX+transformOrigin+opacity\n                      ██                                        h2.title x+opacity\n                      ██                                        p.process-claim x+opacity\n                       ███████                                  img.scene-image scale\n                       ███                                      div.image-frame.product-shot y+opacity\n                       ████████                                 img.scene-image scale\n                        ██                                      span.process-stamp scale+opacity\n                            ███                                 #transition-3 opacity\n                             ██                                 div.topline y+opacity\n                              ██                                div.eyebrow x+opacity\n                              ███                               h2.title y+opacity\n                               ██                               div.rule scaleX\n                               ████                             article.category-card y+opacity+rotation\n                                        ███                     #transition-4 opacity\n                                         ██                     div.topline x+opacity\n                                         ███                    div.image-frame.feature-image x+opacity\n                                         █████████              img.scene-image scale\n                                          ██                    div.eyebrow y+opacity\n                                          ███                   h2.title x+opacity\n                                           ███                  p.body-copy y+opacity\n                                            ███                 div.feature-price scale+opacity\n                                             ███                span.feature-point y+opacity\n                                                   ███          #transition-5 opacity\n                                                     ██         div.brand-lockup scale+opacity\n                                                     ███        h2.final-title y+opacity\n                                                      ███       p.final-sub y+opacity\n                                                       ███      div.final-rule scaleX\n                                                        ██      p.final-meta x+opacity\n                                                            ██  div.scene-content opacity",
+  "density": [
+    {
+      "t": 0,
+      "activeTweens": 3
+    },
+    {
+      "t": 0.5,
+      "activeTweens": 6
+    },
+    {
+      "t": 1,
+      "activeTweens": 5
+    },
+    {
+      "t": 1.5,
+      "activeTweens": 2
+    },
+    {
+      "t": 2,
+      "activeTweens": 1
+    },
+    {
+      "t": 2.5,
+      "activeTweens": 2
+    },
+    {
+      "t": 3,
+      "activeTweens": 4
+    },
+    {
+      "t": 3.5,
+      "activeTweens": 7
+    },
+    {
+      "t": 4,
+      "activeTweens": 5
+    },
+    {
+      "t": 4.5,
+      "activeTweens": 4
+    },
+    {
+      "t": 5,
+      "activeTweens": 2
+    },
+    {
+      "t": 5.5,
+      "activeTweens": 1
+    },
+    {
+      "t": 6,
+      "activeTweens": 1
+    },
+    {
+      "t": 6.5,
+      "activeTweens": 1
+    },
+    {
+      "t": 7,
+      "activeTweens": 1
+    },
+    {
+      "t": 7.5,
+      "activeTweens": 4
+    },
+    {
+      "t": 8,
+      "activeTweens": 7
+    },
+    {
+      "t": 8.5,
+      "activeTweens": 6
+    },
+    {
+      "t": 9,
+      "activeTweens": 4
+    },
+    {
+      "t": 9.5,
+      "activeTweens": 3
+    },
+    {
+      "t": 10,
+      "activeTweens": 2
+    },
+    {
+      "t": 10.5,
+      "activeTweens": 3
+    },
+    {
+      "t": 11,
+      "activeTweens": 5
+    },
+    {
+      "t": 11.5,
+      "activeTweens": 6
+    },
+    {
+      "t": 12,
+      "activeTweens": 3
+    },
+    {
+      "t": 12.5,
+      "activeTweens": 1
+    },
+    {
+      "t": 13,
+      "activeTweens": 0
+    },
+    {
+      "t": 13.5,
+      "activeTweens": 0
+    },
+    {
+      "t": 14,
+      "activeTweens": 0
+    },
+    {
+      "t": 14.5,
+      "activeTweens": 0
+    },
+    {
+      "t": 15,
+      "activeTweens": 1
+    },
+    {
+      "t": 15.5,
+      "activeTweens": 4
+    },
+    {
+      "t": 16,
+      "activeTweens": 6
+    },
+    {
+      "t": 16.5,
+      "activeTweens": 5
+    },
+    {
+      "t": 17,
+      "activeTweens": 5
+    },
+    {
+      "t": 17.5,
+      "activeTweens": 3
+    },
+    {
+      "t": 18,
+      "activeTweens": 2
+    },
+    {
+      "t": 18.5,
+      "activeTweens": 1
+    },
+    {
+      "t": 19,
+      "activeTweens": 1
+    },
+    {
+      "t": 19.5,
+      "activeTweens": 1
+    },
+    {
+      "t": 20,
+      "activeTweens": 2
+    },
+    {
+      "t": 20.5,
+      "activeTweens": 3
+    },
+    {
+      "t": 21,
+      "activeTweens": 4
+    },
+    {
+      "t": 21.5,
+      "activeTweens": 4
+    },
+    {
+      "t": 22,
+      "activeTweens": 2
+    },
+    {
+      "t": 22.5,
+      "activeTweens": 0
+    },
+    {
+      "t": 23,
+      "activeTweens": 1
+    },
+    {
+      "t": 23.5,
+      "activeTweens": 1
+    }
+  ],
+  "staggers": [],
+  "elements": {
+    "div.topline": {
+      "firstAppears": 0.2,
+      "lastAnimates": 16.24,
+      "tweenCount": 5,
+      "props": [
+        "y",
+        "opacity",
+        "x"
+      ],
+      "endsVisible": false,
+      "finalPosition": {
+        "x": 96,
+        "y": 72,
+        "w": 1728,
+        "h": 26
+      }
+    },
+    "div.eyebrow": {
+      "firstAppears": 0.35,
+      "lastAnimates": 16.63,
+      "tweenCount": 5,
+      "props": [
+        "x",
+        "opacity",
+        "y",
+        "scaleX",
+        "transformOrigin"
+      ],
+      "endsVisible": false,
+      "finalPosition": {
+        "x": 96,
+        "y": 342,
+        "w": 464,
+        "h": 29
+      }
+    },
+    "h1.title": {
+      "firstAppears": 0.48,
+      "lastAnimates": 1.26,
+      "tweenCount": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 96,
+        "y": 389,
+        "w": 864,
+        "h": 199
+      }
+    },
+    "img.scene-image": {
+      "firstAppears": 0.55,
+      "lastAnimates": 19.18,
+      "tweenCount": 5,
+      "props": [
+        "scale"
+      ],
+      "endsVisible": false,
+      "finalPosition": {
+        "x": 1014,
+        "y": 211,
+        "w": 826,
+        "h": 718
+      }
+    },
+    "div.image-frame.hero-image": {
+      "firstAppears": 0.58,
+      "lastAnimates": 1.4,
+      "tweenCount": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 1030,
+        "y": 225,
+        "w": 794,
+        "h": 690
+      }
+    },
+    "p.subtitle": {
+      "firstAppears": 0.82,
+      "lastAnimates": 1.44,
+      "tweenCount": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 96,
+        "y": 614,
+        "w": 680,
+        "h": 84
+      }
+    },
+    "div.promise-row": {
+      "firstAppears": 1.18,
+      "lastAnimates": 1.7,
+      "tweenCount": 1,
+      "props": [
+        "scale",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 95,
+        "y": 744,
+        "w": 865,
+        "h": 36
+      }
+    },
+    "#transition-1": {
+      "firstAppears": 2.9,
+      "lastAnimates": 3.7,
+      "tweenCount": 1,
+      "props": [
+        "opacity"
+      ],
+      "endsVisible": false,
+      "finalPosition": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    "div.image-frame.ingredient-image": {
+      "firstAppears": 3.55,
+      "lastAnimates": 4.27,
+      "tweenCount": 1,
+      "props": [
+        "scale",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 96,
+        "y": 132,
+        "w": 919,
+        "h": 880
+      }
+    },
+    "h2.title": {
+      "firstAppears": 3.92,
+      "lastAnimates": 17.04,
+      "tweenCount": 4,
+      "props": [
+        "x",
+        "opacity",
+        "y"
+      ],
+      "endsVisible": false,
+      "finalPosition": {
+        "x": 1091,
+        "y": 667,
+        "w": 718,
+        "h": 79
+      }
+    },
+    "p.body-copy": {
+      "firstAppears": 4.3,
+      "lastAnimates": 17.25,
+      "tweenCount": 2,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "endsVisible": false,
+      "finalPosition": {
+        "x": 1091,
+        "y": 768,
+        "w": 718,
+        "h": 36
+      }
+    },
+    "div.note-box": {
+      "firstAppears": 4.56,
+      "lastAnimates": 5.14,
+      "tweenCount": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 1091,
+        "y": 857,
+        "w": 353,
+        "h": 109
+      }
+    },
+    "#transition-2": {
+      "firstAppears": 7.2,
+      "lastAnimates": 8,
+      "tweenCount": 1,
+      "props": [
+        "opacity"
+      ],
+      "endsVisible": false,
+      "finalPosition": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    "p.process-claim": {
+      "firstAppears": 8.22,
+      "lastAnimates": 8.8,
+      "tweenCount": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 1419,
+        "y": 114,
+        "w": 405,
+        "h": 178
+      }
+    },
+    "div.image-frame.product-shot": {
+      "firstAppears": 8.45,
+      "lastAnimates": 9.23,
+      "tweenCount": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 96,
+        "y": 336,
+        "w": 852,
+        "h": 676
+      }
+    },
+    "span.process-stamp": {
+      "firstAppears": 9,
+      "lastAnimates": 9.55,
+      "tweenCount": 1,
+      "props": [
+        "scale",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 1637,
+        "y": 826,
+        "w": 163,
+        "h": 163
+      }
+    },
+    "#transition-3": {
+      "firstAppears": 10.7,
+      "lastAnimates": 11.5,
+      "tweenCount": 1,
+      "props": [
+        "opacity"
+      ],
+      "endsVisible": false,
+      "finalPosition": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    "div.rule": {
+      "firstAppears": 11.72,
+      "lastAnimates": 12.32,
+      "tweenCount": 1,
+      "props": [
+        "scaleX"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 96,
+        "y": 256,
+        "w": 1694,
+        "h": 1
+      }
+    },
+    "article.category-card": {
+      "firstAppears": 11.86,
+      "lastAnimates": 12.83,
+      "tweenCount": 1,
+      "props": [
+        "y",
+        "opacity",
+        "rotation"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 96,
+        "y": 323,
+        "w": 506,
+        "h": 689
+      }
+    },
+    "#transition-4": {
+      "firstAppears": 15.25,
+      "lastAnimates": 16.05,
+      "tweenCount": 1,
+      "props": [
+        "opacity"
+      ],
+      "endsVisible": false,
+      "finalPosition": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    "div.image-frame.feature-image": {
+      "firstAppears": 15.98,
+      "lastAnimates": 16.7,
+      "tweenCount": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 96,
+        "y": 215,
+        "w": 782,
+        "h": 680
+      }
+    },
+    "div.feature-price": {
+      "firstAppears": 17.1,
+      "lastAnimates": 17.65,
+      "tweenCount": 1,
+      "props": [
+        "scale",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 941,
+        "y": 633,
+        "w": 864,
+        "h": 60
+      }
+    },
+    "span.feature-point": {
+      "firstAppears": 17.4,
+      "lastAnimates": 18.02,
+      "tweenCount": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 942,
+        "y": 721,
+        "w": 281,
+        "h": 60
+      }
+    },
+    "#transition-5": {
+      "firstAppears": 19.85,
+      "lastAnimates": 20.65,
+      "tweenCount": 1,
+      "props": [
+        "opacity"
+      ],
+      "endsVisible": false,
+      "finalPosition": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    "div.brand-lockup": {
+      "firstAppears": 20.48,
+      "lastAnimates": 21.2,
+      "tweenCount": 1,
+      "props": [
+        "scale",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 841,
+        "y": 261,
+        "w": 237,
+        "h": 185
+      }
+    },
+    "h2.final-title": {
+      "firstAppears": 20.76,
+      "lastAnimates": 21.5,
+      "tweenCount": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 490,
+        "y": 484,
+        "w": 940,
+        "h": 94
+      }
+    },
+    "p.final-sub": {
+      "firstAppears": 21.18,
+      "lastAnimates": 21.68,
+      "tweenCount": 1,
+      "props": [
+        "y",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 660,
+        "y": 603,
+        "w": 600,
+        "h": 78
+      }
+    },
+    "div.final-rule": {
+      "firstAppears": 21.48,
+      "lastAnimates": 22.03,
+      "tweenCount": 1,
+      "props": [
+        "scaleX"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 893,
+        "y": 723,
+        "w": 135,
+        "h": 4
+      }
+    },
+    "p.final-meta": {
+      "firstAppears": 21.8,
+      "lastAnimates": 22.4,
+      "tweenCount": 1,
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "endsVisible": true,
+      "finalPosition": {
+        "x": 820,
+        "y": 782,
+        "w": 281,
+        "h": 24
+      }
+    },
+    "div.scene-content": {
+      "firstAppears": 23.25,
+      "lastAnimates": 23.9,
+      "tweenCount": 1,
+      "props": [
+        "opacity"
+      ],
+      "endsVisible": false,
+      "finalPosition": {
+        "x": 96,
+        "y": 72,
+        "w": 1728,
+        "h": 940
+      }
+    }
+  },
+  "deadZones": [
+    {
+      "start": 13,
+      "end": 15,
+      "duration": 2,
+      "note": "No animation for 2.0s. Intentional hold or missing entrance?"
+    }
+  ],
+  "snapshots": [
+    {
+      "t": 0,
+      "visibleElements": 12,
+      "animatingNow": [],
+      "elements": [
+        {
+          "id": "root",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-1",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-2",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-3",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-4",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-5",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-6",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-1",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-2",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-3",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-4",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-5",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "t": 6,
+      "visibleElements": 11,
+      "animatingNow": [
+        "img.scene-image"
+      ],
+      "elements": [
+        {
+          "id": "root",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-1",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-2",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-3",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-4",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-5",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-6",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-2",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-3",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-4",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-5",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "t": 12,
+      "visibleElements": 9,
+      "animatingNow": [
+        "h2.title",
+        "div.rule",
+        "article.category-card"
+      ],
+      "elements": [
+        {
+          "id": "root",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-1",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-2",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-3",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-4",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-5",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-6",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-4",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-5",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "t": 18,
+      "visibleElements": 8,
+      "animatingNow": [
+        "img.scene-image",
+        "span.feature-point"
+      ],
+      "elements": [
+        {
+          "id": "root",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-1",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-2",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-3",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-4",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-5",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-6",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "transition-5",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "t": 23.9,
+      "visibleElements": 7,
+      "animatingNow": [
+        "div.scene-content"
+      ],
+      "elements": [
+        {
+          "id": "root",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-1",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-2",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-3",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-4",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-5",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        },
+        {
+          "id": "scene-6",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "opacity": 1
+        }
+      ]
+    }
+  ]
+}
